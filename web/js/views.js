@@ -176,9 +176,12 @@ ${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1
 </article></div>`;
 }
 
+const EXAMPLES = ["درویش", "مروت", "قناعت", "خلعت", "کیمیا"]; // words of Saadi for the dictionary
 export function search({ lang, query }) {
   const t = WORDS[lang];
-  return `<section class="paper full"><h1>${t.searchTitle}</h1><form id="search" role="search"><label for="q">${t.searchLabel}</label><div class="search-row"><input id="q" type="search" dir="auto" autocomplete="off" value="${esc(query)}"><button class="button red">${t.searchGo}</button></div></form><div id="explained"></div><p id="status" role="status"></p><div id="results"></div></section>`;
+  return `<section class="paper full"><h1>${t.searchTitle}</h1><form id="search" role="search"><label for="q">${t.searchLabel}</label><div class="search-row"><input id="q" type="search" dir="auto" autocomplete="off" value="${esc(query)}"><button class="button red">${t.searchGo}</button></div></form><div id="explained"></div><p id="status" role="status"></p><div id="results"></div>
+<details class="moein"${query ? "" : " open"}><summary><h2>${t.moeinTitle}</h2></summary>${t.moeinText.map((p) => `<p>${p}</p>`).join("")}
+<p>${t.moeinTry} ${EXAMPLES.map((w) => `<a lang="fa" href="#/search/${encodeURIComponent(w)}">${w}</a>`).join(" ")}</p></details></section>`;
 }
 
 export const titleResults = (items, lang) => `<h2>${WORDS[lang].titles}</h2><ul class="found">${items.map((i) => `<li><a href="${i.href}">${esc(i.title)}</a></li>`).join("")}</ul>`;

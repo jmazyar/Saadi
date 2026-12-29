@@ -43,7 +43,7 @@ img { max-width: 100%; height: auto; }
 .hero { position: relative; }
 .hero img { display: block; width: 100%; aspect-ratio: 1900 / 820; object-fit: cover; }
 [dir="rtl"] .hero img { transform: scaleX(-1); }
-.hero-text { position: absolute; inset-block: 0 20%; inset-inline-start: var(--side); width: 29%; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+.hero-text { position: absolute; inset-block-start: 3%; inset-inline-start: var(--side); width: 29%; display: flex; flex-direction: column; gap: clamp(8px, 1.2vw, 24px); }
 .hero h1 { font-size: clamp(50px, 6.2vw, 92px); line-height: 1; font-weight: 800; color: #fff7e2; }
 .hero h1:lang(fa) { font-size: clamp(44px, 5.4vw, 76px); line-height: 1.9; }
 .hero p { margin: 0; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.5; max-width: 22em; }
@@ -117,6 +117,7 @@ aside ol { list-style: none; margin: 0; padding: 0; } aside li a { display: bloc
 .belongs { display: flex; align-items: center; gap: 14px; margin: 12px 0; padding: 8px 14px 8px 8px; background: #ead9bb; text-decoration: none; } .belongs strong { display: block; font-size: 20px; }
 [dir="rtl"] .belongs { padding: 8px 8px 8px 14px; } .belongs:hover strong { text-decoration: underline; }
 
+.moein { margin-top: 32px; padding: 14px 20px; max-width: 48em; background: #f6ecd2; border-block: 3px solid var(--gold); } .moein h2 { display: inline; font-size: 24px; } .moein summary { padding: 0; } .moein p { margin: 12px 0 0; } .moein a { margin-inline-end: 10px; }
 #search { margin: 16px 0; } #search label { display: block; margin-bottom: 6px; }
 .search-row { display: flex; gap: 10px; max-width: 640px; } #q { flex: 1; min-width: 0; min-height: 46px; padding: 6px 14px; font: inherit; border: 1.5px solid #8a6a30; border-radius: 4px; background: #fffaf0; color: var(--ink); }
 .found { list-style: none; margin: 0; padding: 0; max-width: 860px; } .found a { display: block; padding: 12px 0; border-bottom: 1px solid #cdb27a; text-decoration: none; } .found a:hover { background: #ead9bb; }

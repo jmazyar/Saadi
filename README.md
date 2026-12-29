@@ -2,7 +2,7 @@
 
 <div dir="rtl">
 
-**سعدی شیرازی** (سدهٔ هفتم هجری) از بزرگ‌ترین شاعران و نویسندگان ایران است. در شیراز به دنیا آمد، در بغداد درس خواند، سال‌ها سفر کرد و پس از بازگشت، دیده‌ها و آموخته‌هایش را در دو کتاب گرد آورد: **بوستان** (۶۵۵ ق) به شعر و **گلستان** (۶۵۶ ق) به نثر آمیخته با شعر. هر دو پر از حکایت‌های کوتاه دربارهٔ پادشاهان و درویشان، دوستی، عدل، فروتنی، قناعت و خاموشی‌اند و بیشترشان با پندی پایان می‌یابند.
+**سعدی شیرازی** (سدهٔ هفتم خورشیدی) از بزرگ‌ترین شاعران و نویسندگان ایران است. در شیراز به دنیا آمد، در بغداد درس خواند، سال‌ها سفر کرد و پس از بازگشت، دیده‌ها و آموخته‌هایش را در دو کتاب گرد آورد: **بوستان** (۶۳۶ خورشیدی) به شعر و **گلستان** (۶۳۷ خورشیدی) به نثر آمیخته با شعر. هر دو پر از حکایت‌های کوتاه دربارهٔ پادشاهان و درویشان، دوستی، عدل، فروتنی، قناعت و خاموشی‌اند و بیشترشان با پندی پایان می‌یابند.
 
 > بنی‌آدم اعضای یکدیگرند  
 > که در آفرینش ز یک گوهرند
@@ -28,7 +28,7 @@ This app tells the best-known of these stories in simple words, with their advic
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/home.webp" height="360" alt="The first page in Persian: Saadi talks with a young friend on a carpet in a garden">
+  <img src="assets/screenshots/home.webp" height="360" alt="The first page in Persian: Saadi with a book, a candle and a moth, before a garden at night">
   <img src="assets/screenshots/phone.webp" height="360" alt="The story of the raindrop on a phone">
 </p>
 

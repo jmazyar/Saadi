@@ -156,11 +156,40 @@ test("clicking a word of prose or verse shows its meaning, and Escape closes it"
   await page.waitForSelector(".meaning .entry");
 });
 
+test("a tap outside closes the meaning of a word, a tap inside does not, and another word takes its place", async () => {
+  await open("#/story/raindrop/original", { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const tap = (n) => page.locator(".couplet span").nth(n).evaluate((e) => {
+    e.scrollIntoView({ block: "center" });
+    const r = document.createRange(); r.setStart(e.firstChild, 0); r.setEnd(e.firstChild, 2);
+    const b = r.getBoundingClientRect(); return [b.x + b.width / 2, b.y + b.height / 2];
+  }).then(([x, y]) => page.touchscreen.tap(x, y));
+  const word = page.locator("#meaning h2");
+  await tap(0);
+  await page.waitForSelector("#meaning[open]");
+  const first = await word.innerText();
+  await page.locator("#meaning .word-text").tap();
+  assert.ok(await page.locator("#meaning[open]").count(), "still open");
+  await tap(2);
+  await page.waitForFunction((w) => document.querySelector("#meaning h2").innerText !== w, first);
+  await page.locator(".word-hint").evaluate((e) => e.scrollIntoView({ block: "center" }));
+  await page.locator(".word-hint").tap();
+  await page.waitForSelector("#meaning:not([open])", { state: "attached" });
+});
+
 test("the search page explains a word from the complete Moein dictionary", async () => {
   await open(`#/search/${encodeURIComponent("درویش")}`);
   await page.waitForSelector(".meaning .entry");
   assert.match(await page.locator(".meaning").innerText(), /معین/);
   assert.match(await page.locator(".meaning").innerText(), /تهیدست/);
+});
+
+test("the search page tells about the Moein dictionary, and steps back when something is searched", async () => {
+  await open("#/search");
+  assert.match(await page.locator(".moein[open]").innerText(), /محمد معین/);
+  await page.click(".moein a >> nth=0");
+  await page.waitForSelector(".meaning .entry");
+  assert.equal(await page.locator(".moein[open]").count(), 0);
+  assert.equal(await page.locator(".moein").count(), 1);
 });
 
 test("arrow keys turn the page, the other way round in Persian", async () => {

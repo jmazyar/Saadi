@@ -2,7 +2,7 @@
 export default {
   name: "Saadi", stories: "Stories", advice: "Advice", gulistan: "Gulistan", bustan: "Bustan", search: "Search", skip: "Skip to the text", language: "Language",
   comma: ",", title: "Saadi", sub: "Small stories with good advice, from the Rose Garden and the Orchard, written in Shiraz more than 750 years ago.",
-  heroAlt: "Old Saadi sits on a carpet in a garden full of flowers and talks with a young friend, while a man in red brings a cushion",
+  heroAlt: "Saadi sits on a carpet at night with an open book and watches a moth fly round a candle; behind the terrace lies a garden with cypresses and blossoming trees under the moon",
   start: "Read the stories", install: "Install the app",
   daily: "Advice for today", another: "Another one", readStory: "Read its story",
   famous: "Where to begin", allStories: "All stories",
@@ -25,6 +25,11 @@ export default {
   translation: { g: "English: Edward Rehatsek, 1888.", b: "English: A. Hart Edwards, 1911. He translated a selection and made some parts shorter." },
   oldText: "The books are more than seven centuries old. Some passages, for example on women, slaves, war, other faiths or love between men and youths, show the views of that time.",
   meaning: "Meaning", wordHint: "Tap a word of the Persian text to see its meaning in Persian.", aName: "This is the name of a person or a place.", noMeaning: "This word is not in the dictionary. It may be a name, an old form or an Arabic word.", findWord: "Find it in the books", fromMoein: "From the Moein dictionary", close: "Close",
+  moeinTitle: "About the Moein dictionary", moeinTry: "For example:",
+  moeinText: [
+    "The Farhang-e Farsi, which everyone calls the Moein dictionary, is the work of Mohammad Moein (1918–1971), a scholar born in Rasht, professor at the University of Tehran, and one of those who worked with Ali-Akbar Dehkhoda on his great dictionary. It came out in Tehran in six volumes between 1963 and 1973, and is still one of the best-known dictionaries of Persian.",
+    "Here you find about 36,000 of its entries: how a word is said, what kind of word it is, and its meanings, all in Persian. Most names of people and places are not included. It is a great help with Saadi, because it has many old and Arabic words too. The text comes from a free data set and may differ from the printed book in places.",
+  ],
   searchTitle: "Search and dictionary", searchLabel: "A name or words, in Persian or English. For a Persian word you also see its meaning in the complete Moein dictionary.", searchGo: "Search", searching: "Searching both books…",
   moreWords: (n) => (n === "1" ? "1 more word that begins like this" : `${n} more words that begin like this`),
   found: (n, more) => (n === "0" ? "Nothing found. Try fewer words or another spelling." : `${n}${more ? "+" : ""} ${n === "1" ? "place" : "places"} found`), titles: "Stories and titles", texts: "In the books",

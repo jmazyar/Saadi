@@ -1,130 +1,124 @@
-"""Makes the wide picture of the first page, out/hero.png (2200 x 949), from two old pages in the public domain.
+"""Makes the wide picture of the first page, out/hero.png (2200 x 949), from the paintings of the app.
 
     python3 pages/hero.py
 
-Right: Saadi talks with a young friend in a garden by night (Herat, 1427), with the lost paint of the carpet and the robes filled in.
-Left: the blue flower border of an album page, quiet at the top, where the title of the app stands.
+Right: Saadi at night with his book, the candle and the moth (the story "candle"). The wall behind him goes on to the left as the wall of a
+terrace, before the garden of the story "cradle" and a wide night sky, where the title of the app stands.
 """
-import sys
 from pathlib import Path
 
 import cv2
 import numpy as np
 
-sys.path.insert(0, str(Path(__file__).parent.parent))
-from pages import HERE, fresh, read
-
-GARDEN = "File:The poet Sa'di converses by night with a young friend in a garden. Miniature from Gulistan Sa'di. Herat, 1427. Chester Beatty Library, Dublin. f.3r.jpg"
-BORDER = "File:Quatrain in nastaliq signed by Ali (Museum of Islamic Art, Ident. No. I 4598, fol. 07 verso).jpg"
-W, H, SPLIT, STRIP = 2200, 949, 846, 66
+HERE = Path(__file__).resolve().parent
+W, H, LEFT, TOP = 2200, 949, 1176, 400  # LEFT, TOP: where the candle picture lies on the wide one, and its first row there
+WALL, FLOOR, TILES = 915, 1132, 1167  # rows of the candle picture: upper edge of the wall, the stone floor, the tiles in front
 
 
-def area(im, poly):
-    m = np.zeros(im.shape[:2], np.uint8)
-    cv2.fillPoly(m, [np.array(poly)], 255)
-    return m > 0
+def painting(name):
+    return cv2.imread(str(HERE / f"{name}-painted.webp")).astype(np.float32)
 
 
-def grow(m, n):
-    return cv2.dilate(m.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))) > 0
+def shape(size, polygon, soft=1.2):
+    mask = np.zeros(size[:2], np.uint8)
+    cv2.fillPoly(mask, [np.round(np.array(polygon) * 16).astype(np.int32)], 255, cv2.LINE_AA, 4)
+    return cv2.GaussianBlur(mask.astype(np.float32) / 255, (0, 0), soft)
 
 
-def blend(im, new, m):
-    a = cv2.GaussianBlur(m.astype(np.float32), (5, 5), 0)[..., None]
-    return np.clip(im * (1 - a) + new * a, 0, 255).astype(np.uint8)
+def beside_sky(im):
+    """How much of each point is not the plain blue of the sky."""
+    far = np.abs(cv2.GaussianBlur(im, (3, 3), 0) - (150, 36, 4)).max(2)
+    return np.clip((far - 26) / 34, 0, 1)
 
 
-def pale(im):
-    """Bare paper: light and hardly coloured, unlike the gold lines."""
-    return (im[..., 0] > 92) & (im[..., 1] > 105) & (im[..., 2] > 130)
+def lay(page, im, mask, x, y, scale=1.0):
+    if scale != 1:
+        how = cv2.INTER_AREA if scale < 1 else cv2.INTER_CUBIC
+        im, mask = (cv2.resize(v, None, fx=scale, fy=scale, interpolation=how) for v in (im, mask))
+    x, y = round(x), round(y)
+    h, w = im.shape[:2]
+    a, b, c, d = max(0, x), max(0, y), min(W, x + w), min(H, y + h)
+    part = np.clip(mask[b - y:d - y, a - x:c - x, None], 0, 1)
+    page[b:d, a:c] = page[b:d, a:c] * (1 - part) + im[b - y:d - y, a - x:c - x] * part
 
 
-def weave(im, poly, step, times):
-    """Bare places in a pattern that repeats get the same place of another repeat."""
-    lost = grow(pale(im), 7)
-    todo, new = lost & area(im, poly), im.copy()
-    done = np.zeros_like(todo)
-    for n in times:
-        t = np.float32([[1, 0, -round(step[0] * n)], [0, 1, -round(step[1] * n)]])
-        size = im.shape[1], im.shape[0]
-        there = cv2.warpAffine(im, t, size)
-        bad = cv2.warpAffine((lost | ~area(im, poly)).astype(np.uint8), t, size, borderValue=1) > 0
-        use = todo & ~done & ~bad
-        new[use] = there[use]
-        done |= use
-    return blend(im, plain(new, todo & ~done), todo)
+def sky():
+    """Plain sky with the grain of the painted one, a little darker to the left."""
+    piece = painting("raindrop")[190:440, 20:260]
+    piece = np.clip(piece - cv2.GaussianBlur(piece, (0, 0), 30), -14, 14)
+    row = np.hstack([piece, piece[:, ::-1]] * 5)[:, :W]
+    grain = np.vstack([row, row[::-1]] * 2)[:H]
+    return np.array((148, 37, 5), np.float32) * (.8 + .2 * np.clip(np.arange(W) / 1000, 0, 1))[None, :, None] + grain
 
 
-def plain(im, m, wide=41):
-    """Fills even paint from around it, with the grain of the old paint."""
-    keep = (~m).astype(np.float32)
-    s = cv2.GaussianBlur(keep, (0, 0), wide / 4) + 1e-4
-    calm = cv2.GaussianBlur(im * keep[..., None], (0, 0), wide / 4) / s[..., None]
-    grain = cv2.GaussianBlur(np.random.default_rng(1).normal(0, 1, m.shape).astype(np.float32), (3, 3), 0)[..., None] * 9
-    out = im.copy()
-    out[m] = np.clip(calm + grain, 0, 255).astype(np.uint8)[m]
-    return out
+def garden(cradle):
+    """The palace garden without the people, mirrored."""
+    im, mask = cradle[:826, :640].copy(), np.ones((826, 640), np.float32)
+    bed = cv2.resize(im[676:826, 402:640], (270, 150), interpolation=cv2.INTER_CUBIC)  # flowers where the mother sits
+    lost = shape(im.shape, [(100, 830), (118, 775), (150, 715), (190, 684), (250, 680), (300, 735), (322, 800), (322, 830)], 2)[676:, 60:330, None]
+    im[676:, 60:330] = im[676:, 60:330] * (1 - lost) + bed * lost
+    mask[:, :] = np.maximum(beside_sky(im), np.arange(826)[:, None] > 480)
+    for y, x0, x1 in ((404, 388, 640), (426, 455, 525), (413, 565, 604)):  # the blossoms over the young man
+        mask[:y, x0:x1] = 0
+    return im[:, ::-1], mask[:, ::-1]
 
 
-def cloth(im, poly, test, wide=61, hands=(), like=None):
-    inside = area(im, poly)
-    for h in hands:
-        inside &= ~area(im, h)
-    m = grow(test(im) & inside, 7) & inside
-    # colours of the neighbours outside the cloth must not run in
-    part = plain(im, m | ~inside | (~like(im) if like else False), wide)
-    return blend(im, part, m)
-
-
-def garden():
-    im = read(GARDEN)
-    # the brown border of the carpet: below, left, above; then its lower gold line
-    im = weave(im, [(454, 1674), (575, 1620), (1296, 1703), (1326, 1690), (1341, 1640), (1341, 1794)], (68, 9.4), (-1, -2, -3, -4, -5, -6, -7, -8, 1, 2, 3))
-    im = weave(im, [(642, 1254), (712, 1262), (708, 1345), (640, 1500), (575, 1625), (456, 1672), (536, 1460), (588, 1387)], (-32, 60), (1, 2, 3, 4, 5, -1, -2, -3))
-    im = weave(im, [(852, 1278), (1078, 1308), (1040, 1386), (855, 1364)], (68, 8), (1, 2, -1, -2, 3, -3))
-    im = weave(im, [(454, 1674), (1341, 1793), (1341, 1814), (430, 1692)], (68, 9.4), (-1, -2, -3, -4, -5))
-    tan = lambda p: (p[..., 2] > 105) & (p[..., 0] > 62)
-    green = [(712, 1262), (764, 1236), (770, 1290), (803, 1328), (826, 1300), (832, 1256), (849, 1262), (852, 1370), (880, 1440), (935, 1510), (925, 1545), (850, 1568), (710, 1562), (706, 1400)]
-    im = cloth(im, green, tan, like=lambda p: p[..., 1] > p[..., 2], hands=[[(792, 1476), (815, 1474), (850, 1520), (850, 1545), (826, 1545), (790, 1520)], [(886, 1474), (912, 1476), (944, 1512), (944, 1530), (915, 1525), (888, 1495)]])
-    red = [(1095, 1238), (1134, 1284), (1163, 1268), (1168, 1342), (1186, 1470), (1178, 1512), (1140, 1540), (1045, 1528), (1022, 1490), (1022, 1475), (1046, 1400), (1048, 1340), (1076, 1300)]
-    im = cloth(im, red, lambda p: (p[..., 2] > 118) | (p[..., 1] > 62))
-    im = cloth(im, [(1180, 1228), (1219, 1268), (1238, 1362), (1274, 1488), (1212, 1493), (1178, 1342)], lambda p: p[..., 2] > 62)
-    # a rubbed place in the middle of the carpet
-    t = np.float32([[1, 0, -13], [0, 1, -153]])
-    return blend(im, cv2.warpAffine(im, t, (im.shape[1], im.shape[0])), area(im, [(915, 1402), (1000, 1404), (1028, 1410), (1012, 1462), (1010, 1484), (962, 1488), (925, 1470), (898, 1440)]))
-
-
-def panel():
-    im = read(BORDER)
-    k = im.shape[1] / 768
-    cut = lambda x0, y0, x1, y1: im[round(y0 * k):round(y1 * k), round(x0 * k):round(x1 * k)]
-    w = SPLIT - STRIP
-    s = w / (650 * k)
-    f = cv2.resize(cut(64, 1043 - H / s / k, 714, 1043), (w, H), interpolation=cv2.INTER_AREA).astype(np.float32)
-    # the ground without flowers and without the writing in the middle
-    ground = (f.max(2) < 96) & (f[..., 0] > f[..., 2] + 14)
-    z = 780 / 650
-    x0, y0, x1, y1 = (round(v) for v in ((246 - 64) * z, H - (1043 - 334) * z, (527 - 64) * z, H - (1043 - 764) * z))
-    ground[max(0, y0):y1, x0:x1] = False
-    g = ground.astype(np.float32)
-    blue = cv2.GaussianBlur(f * g[..., None], (0, 0), 70) / (cv2.GaussianBlur(g, (0, 0), 70)[..., None] + 1e-4)
-    box = np.zeros((H, w), np.float32)
-    box[max(0, y0):y1, x0:x1] = 1
-    f += (blue - f) * np.maximum(box, cv2.GaussianBlur(box, (0, 0), 14) * ground)[..., None]
-    y = np.linspace(0, 1, H)[:, None, None]
-    f = blue + (f - blue) * (.2 + .8 * np.clip((y - .52) / .2, 0, 1)) + np.random.default_rng(2).normal(0, 2, (H, w, 1))
-    band = cut(723, 60, 764, 1040)
-    b = cv2.resize(band, (STRIP, round(band.shape[0] * STRIP / band.shape[1])), interpolation=cv2.INTER_AREA)[:H]
-    b[:, :3] = b[:, -3:] = (40, 120, 170)
-    return np.hstack([np.clip(f, 0, 255).astype(np.uint8), b])
+def terrace(candle):
+    """One panel of the wall with a strip of flowers, again and again, and the stones before it."""
+    unit = np.hstack([candle[WALL:FLOOR, 146:221], candle[WALL:FLOOR, 178:221][:, ::-1]])
+    stones = candle[FLOOR:TILES + 1, 2:248]
+    row = lambda part: np.hstack([part] * (LEFT // part.shape[1] + 2))[:, -LEFT:]
+    return np.vstack([row(unit), row(stones)])
 
 
 def main():
-    g = fresh(garden(), .5)
-    x1, y0 = 1338, 882
-    w = W - SPLIT
-    g = cv2.resize(g[y0:y0 + round(H * x1 / w), :x1], (w, H), interpolation=cv2.INTER_CUBIC)
-    cv2.imwrite(str(HERE / "out/hero.png"), np.hstack([panel(), g]))
+    candle, cradle, page = painting("candle"), painting("cradle"), sky()
+    ground = WALL - TOP
+
+    moon = candle[208:302, 762:842]
+    lay(page, moon, beside_sky(moon), 800, 44, 1.1)
+
+    # the garden behind the wall
+    k = .67  # small enough to leave the sky before it for the title
+    bushes = painting("thief")[424:592, 232:424]
+    mask = beside_sky(bushes)
+    mask[:70, :142] = 0  # leaves of the plane tree
+    lay(page, bushes, mask, LEFT - 640 * k - 122, ground - 99, .62)
+    shrub = candle[676:916, 304:480]
+    mask = beside_sky(shrub)
+    mask[:208, :27] = 0  # the candle
+    lay(page, shrub, mask, LEFT - 640 * k - 68, ground - 240 * .66, .66)
+    im, mask = garden(cradle)
+    lay(page, im, mask, LEFT - 640 * k + 4, ground - 825 * k, k)
+    tree = cradle[222:826, 296:410]  # a cypress before the end of the garden
+    outline = [(60, 6), (72, 60), (92, 150), (104, 300), (106, 420), (96, 500), (74, 545), (70, 600), (52, 600), (50, 545), (22, 505), (9, 420), (14, 300), (28, 150), (48, 50)]
+    green = np.clip((tree[..., 1] - tree[..., 0] - 4) / 12, 0, 1)  # not the hills beside it
+    lay(page, tree, shape(tree.shape, outline) * cv2.GaussianBlur(green, (0, 0), .8), LEFT - 640 * k - 38, ground - 602 * .59, .59)
+
+    # the wall, the stones and the tiles with the doves
+    wall = terrace(candle)
+    page[ground:ground + len(wall), :LEFT] = wall
+    y, k, first = TILES - TOP, 1.25, 1390
+    floor = cv2.resize(cradle[first:], None, fx=k, fy=k, interpolation=cv2.INTER_CUBIC)[:H - y]
+    page[y:, :floor.shape[1]] = floor
+    for part in ([(174, 1396), (178, 1372), (185, 1359), (195, 1356), (203, 1361), (210, 1367), (203, 1371), (202, 1396)],
+                 [(6, 1396), (12, 1376), (24, 1362), (38, 1361), (52, 1370), (56, 1396)]):
+        lay(page, cradle, shape(cradle.shape, part, .7), 0, y - first * k, k)
+
+    # Saadi in his pavilion
+    edge = np.vstack([candle[:905, 122:146][:, ::-1], np.hstack([candle[905:, 138:146][:, ::-1], candle[905:, 0:16][:, ::-1]])])
+    saadi, mask = np.hstack([edge, candle]), np.ones((1536, 1048), np.float32)
+    mask[FLOOR:, :24] = 0
+    mask[TILES + 1:] *= 1 - shape((1536, 1048), [(0, TILES), (24 + 91, TILES), (24 + 88, 1172), (24, 1280), (24, 1536), (0, 1536)], .8)[TILES + 1:]
+    lay(page, saadi, mask, LEFT - 24, -TOP)
+    for x in range(LEFT - 60, LEFT):  # the edge of the carpet goes on in its own direction
+        for row in range(1275, TOP + H):
+            u, v = x - LEFT + 62, row - 74
+            if u + (v - 1172) * .845 > 90 and u >= 0:
+                page[row - TOP, x] = candle[v, u]
+    dove = [(901, 1347), (908, 1340), (917, 1336), (929, 1341), (937, 1358), (948, 1396), (912, 1396), (910, 1354)]
+    lay(page, cradle, shape(cradle.shape, dove, .7), 0, y - first * 1.25, 1.25)
+    cv2.imwrite(str(HERE.parent / "out/hero.png"), np.clip(page, 0, 255).astype(np.uint8))
 
 
 if __name__ == "__main__":
