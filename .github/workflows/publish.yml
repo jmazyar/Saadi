@@ -1,11 +1,8 @@
 name: Publish
 
-# Every push to main runs the tests and puts the app online on GitHub Pages
+# Started by hand from the Actions tab. It runs the tests and puts the app online on GitHub Pages
 # (needs Settings → Pages → Source: GitHub Actions, once). If a test fails, the site stays as it is.
-# It can also be started by hand from the Actions tab, for example to take new screenshots.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
     inputs:
       screenshots:
