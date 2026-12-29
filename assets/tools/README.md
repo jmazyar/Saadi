@@ -2,6 +2,10 @@
 
 These make the data and the pictures of the app. The app itself does not need them: their results are in `web/`.
 
+## Story pages (`story-pages.mjs`)
+
+`node assets/tools/story-pages.mjs FOLDER` makes a plain page for every story in both languages, one for every part of the books (Persian with the old English translation), lists of them and `sitemap.xml`, for search engines. The Publish workflow runs it; the pages are not kept in the repository.
+
 ## Texts (`text/`)
 
 Python 3, nothing else to install.

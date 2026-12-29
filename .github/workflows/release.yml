@@ -148,6 +148,9 @@ jobs:
           # The sum of every file, so that installed apps load only what has changed.
           (cd web && find . -type f -printf '%P\n' | sort | xargs -d '\n' sha1sum |
             jq -R -n '[inputs | {(.[42:]): .[:40]}] | add' > ../files.json && mv ../files.json .)
+      # After the sums: these pages are for search engines, and the installed app does not save them.
+      - name: Make the pages of the stories and the books, and the sitemap
+        run: node assets/tools/story-pages.mjs web
       # Before the release: if this fails, the workflow can simply be run again.
       - name: Upload the GitHub Pages site
         uses: actions/upload-pages-artifact@v5

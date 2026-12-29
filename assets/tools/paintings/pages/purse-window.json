@@ -1,0 +1,37 @@
+{
+ "page": "File:The king takes pity on the beggar, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di. 1427.jpg",
+ "crop": [
+  1318,
+  2723,
+  3084,
+  5404
+ ],
+ "panel": "tr",
+ "fresh": 0.4,
+ "border": "rose",
+ "credit": {
+  "title": "The king takes pity on the beggar, from Prince Baysunghur's Gulistan of Sa'di",
+  "date": "1427",
+  "place": "Chester Beatty Library, Dublin",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_king_takes_pity_on_the_beggar,_from_Prince_Baysunghur's_Rose_Garden_(Gulistan)_by_Sa`di._1427.jpg"
+ },
+ "patch": [
+  [
+   2498,
+   4214,
+   3045,
+   5234,
+   535,
+   0
+  ],
+  [
+   3020,
+   4480,
+   3150,
+   4660,
+   0,
+   -270
+  ]
+ ]
+}

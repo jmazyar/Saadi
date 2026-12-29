@@ -40,6 +40,12 @@ test("starts in Persian, right to left; English can be chosen and is remembered"
   assert.equal(await page.getAttribute("html", "lang"), "en");
 });
 
+test("a plain story page opens the app in its own language", async () => {
+  await open("?lang=en#/story/boat");
+  assert.equal(await page.getAttribute("html", "lang"), "en");
+  assert.equal(await page.evaluate(() => location.search + location.hash), "#/story/boat");
+});
+
 test("the first page gives advice, and another one on a click", async () => {
   await open();
   const text = () => page.locator("#daily .advice-text").innerText();

@@ -1,6 +1,6 @@
 // en.js — every word of the interface, in English.
 export default {
-  name: "Saadi", stories: "Stories", advice: "Advice", gulistan: "Gulistan", bustan: "Bustan", other: "Others", search: "Search", skip: "Skip to the text", language: "Language",
+  name: "Saadi", siteTitle: "Saadi’s stories | Gulistan and Bustan in simple words, with the full text", stories: "Stories", advice: "Advice", gulistan: "Gulistan", bustan: "Bustan", other: "Others", search: "Search", skip: "Skip to the text", language: "Language",
   comma: ",", title: "Saadi", sub: "Small stories with good advice, above all from the Rose Garden and the Orchard, written in Shiraz more than 750 years ago.",
   heroAlt: "Saadi sits on a carpet at night with an open book and watches a moth fly round a candle; behind the terrace lies a garden with cypresses and blossoming trees under the moon",
   start: "Read the stories", install: "Install the app",

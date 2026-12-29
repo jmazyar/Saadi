@@ -20,9 +20,13 @@ const saved = {
   set(key, value) { try { localStorage.setItem(`saadi.${key}`, JSON.stringify(value)); } catch { /* not kept */ } },
 };
 const state = {
-  lang: Object.hasOwn(WORDS, saved.get("lang")) ? saved.get("lang") : "fa", // Persian is the main language of the app
+  lang: [new URLSearchParams(location.search).get("lang"), saved.get("lang")].find((l) => Object.hasOwn(WORDS, l)) ?? "fa", // Persian is the main language of the app
   view: ["both", "en", "fa"].includes(saved.get("view")) ? saved.get("view") : "",
 };
+if (location.search) { // ?lang=en comes from the plain pages of the stories (assets/tools/story-pages.mjs)
+  saved.set("lang", state.lang);
+  history.replaceState(history.state, "", location.pathname + location.hash);
+}
 let turn = 0; // counts page changes, so a slow page never replaces a newer one
 let shown; // the page on the screen
 let daily; // the story whose advice is on the first page
@@ -87,7 +91,7 @@ async function show({ keepPlace = false } = {}) {
   $("#top").innerHTML = views.header({ lang, page: tab });
   $("#foot").innerHTML = views.footer({ lang, version: VERSION });
   main.innerHTML = html;
-  document.title = title === t.name ? t.name : `${title} · ${t.name}`;
+  document.title = title === t.name ? t.siteTitle : `${title} · ${t.name}`;
   if (shown !== undefined && !keepPlace) main.focus({ preventScroll: true });
   shown = page;
   after?.();

@@ -54,6 +54,11 @@ const STORIES = [
   "full-vessel", "luqman", "cat", "secret", "cradle", "watchman", "gold-brick", "service", "ant", "ayaz", "glow-worm", "lute", "vulture",
 ];
 const LATER = [
+  "zahhak-reading", "hormuz-viziers", "fortress-news", "purse-window", "shepherds-duty", "dhul-nun-tears", "silent-physician",
+  "alexander-secret", "kaaba-threshold", "baalbek-sermon", "when-i-forget", "robbers-of-greece", "boxer-abroad", "cave-and-kings-table",
+  "frozen-stones", "snow-water", "window-of-majnun", "maghrib-school", "tomb-green-grass", "balkh-escort", "branch-cutter",
+  "ghur-donkeys", "sword-of-kindness", "harvest-on-fire", "majnun-message", "mat-on-the-waves", "judge-turban", "salih-cold-mosque",
+  "shroud-speech",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));

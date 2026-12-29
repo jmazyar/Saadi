@@ -265,12 +265,12 @@ en.blurb: A father divides his land between two sons. One wants a good name, and
 en.verse: “His belief was wrong and his plan was weak, for what he sought in cruelty lay in justice. A man was cutting at the foot of the branch on which he sat. The owner of the garden looked and saw him. ‘If this man does wrong,’ he said, ‘he does it not to me but to himself.’”
 en.advice: What the unjust hope to gain by cruelty is found in justice. Whoever hurts the weak saws off the branch he is sitting on.
 en.today: Ask yourself today who carries your weight for you, and make that person’s load a little lighter.
-en.alt: A man on a tree saws at the branch he sits on, and the garden’s owner points up at him
+en.alt: In a blossoming garden a man cuts at the very branch he sits on, while the gardener below watches in wonder and two men talk.
 fa.title: دو برادر، دو پادشاهی
 fa.blurb: پدری سرزمینش را میان دو پسر بخش می‌کند. یکی نام نیک می‌خواهد و دیگری مال.
 fa.advice: آنچه ستمگر در ستم می‌جوید در عدل است. کسی که ناتوان را می‌آزارد، شاخه‌ای را می‌برد که خودش بر آن نشسته است.
 fa.today: امروز از خودت بپرس بار تو بر دوش کیست و کمی از بار او کم کن.
-fa.alt: مردی بر درختی نشسته و همان شاخه‌ای را که بر آن است می‌برد و صاحب باغ به او اشاره می‌کند
+fa.alt: در باغی پرشکوفه مردی شاخه‌ای را می‌برد که خود بر آن نشسته است؛ باغبان با شگفتی نگاهش می‌کند و دو مرد گفت‌وگو می‌کنند.
 scene: In a walled garden a man in a bright coat sits on a high branch and saws it through between himself and the trunk. The owner of the garden, an old man with a staff, looks up and points at him to a companion.
 In a land in the west there were two brothers, sons of one father. Both were brave, strong, handsome and clever with the sword. The father saw that both were eager for battle. He was afraid that they would draw their swords on each other, and so he divided the land and gave each his part. Then he died.
 Each went his own way. One chose justice, to win a good name. He gave money, cared for the poor, built houses, fed his soldiers well and made a shelter where the needy could spend the night. His treasury grew empty and his army grew full. Shouts of joy rose like thunder. A man as rich as Korah could walk through that land without fear, and in his days no heart was hurt, not even by a rose petal.
@@ -500,12 +500,12 @@ en.blurb: The king of Ghur takes the villagers’ donkeys by force. One night, l
 en.verse: “Why are you angry with me and with no one else? I said it to your face, and all the people say it behind your back. If these words were hard for you, then do no more of what is hard to hear. Learn about your own ways from an enemy. In a friend’s eyes everything you do is good.”
 en.advice: Praise to your face is worth nothing while people curse you at home. Listen to your critics, for bitter medicine is what helps the sick.
 en.today: Think of a criticism that annoyed you, and look honestly for the part of it that is true.
-en.alt: An old farmer kneels before the throne and speaks fearlessly, while the king holds a sword over him
+en.alt: In a village a man in blue swings a branch at a dark donkey, while two poor men walk past below.
 fa.title: شاهی که نفرین خودش را شنید
 fa.blurb: پادشاه غور خر روستاییان را به زور می‌گیرد. شبی تنها و گمشده می‌شنود دربارهٔ او چه می‌گویند.
 fa.advice: ستایش رو در رو ارزشی ندارد وقتی مردم در خانه نفرینت می‌کنند. به عیب‌جو گوش بده، چون بیمار را داروی تلخ سود می‌دهد.
 fa.today: خرده‌ای را که از تو گرفته‌اند و رنجانده‌ات به یاد بیاور و صادقانه ببین کجایش راست است.
-fa.alt: روستایی پیری پیش تخت زانو زده و بی‌باک سخن می‌گوید و شاه شمشیری بالای سرش گرفته است
+fa.alt: در روستایی، مردی آبی‌پوش با شاخهٔ درخت خری سیاه را می‌زند و پایین‌تر دو مرد فقیر راه می‌روند.
 scene: At a feast in a garden pavilion the king of Ghur holds a drawn sword above an old farmer who kneels before the throne with tied hands and speaks to him without fear. The guests hold their cups still and stare.
 One of the kings of Ghur took the villagers’ donkeys by force. Under heavy loads and without fodder the poor beasts died in a day or two. One day the king went hunting, lost his men behind the game, and had to spend the night in a village.
 There he heard an old man speak to his son. “Do not take the donkey to town in the morning. That wretch, whom I would rather see in a coffin than on a throne, does the devil’s orders. Nobody has found peace in this land under him.” “The way is long, and I cannot walk it,” said the boy. “Then take a big stone,” said his father, “and hit the donkey on the head, legs and sides till it is hurt. That vile man will have no use for a lame one. Khidr broke the boat in the same way, to save it from a tyrant.”
@@ -1003,12 +1003,12 @@ en.blurb: A jealous king sends a man to kill Hatim, and on the way a friendly st
 en.verse: “I found him generous and wise, and in manliness I saw him above myself. The load of his kindness bent my back in two. He killed me with the sword of goodness and favour.”
 en.advice: Generosity conquers even the man who comes with a sword. A good name is real when the deeds go along with it.
 en.today: Say something good about a person whose success makes you a little jealous.
-en.alt: A young man bows his head and offers his neck, while an armed stranger throws his sword away and falls to his knees
+en.alt: The king of Yemen sits in orange at a feast with musicians and guests around him on a flowered carpet.
 fa.title: حاتم و مردی که برای کشتنش آمد
 fa.blurb: شاهی حسود مردی را برای کشتن حاتم می‌فرستد و در راه جوانی مهربان آن مرد را مهمان می‌کند.
 fa.advice: بخشندگی حتی کسی را که با شمشیر آمده شکست می‌دهد. نام نیک وقتی راست است که کار هم با آن همراه باشد.
 fa.today: از کسی که موفقیتش کمی حسودت می‌کند به نیکی یاد کن.
-fa.alt: جوانی سر خم کرده و گردنش را پیش آورده و مردی مسلح شمشیرش را انداخته و به زانو افتاده است
+fa.alt: پادشاه یمن با جامهٔ نارنجی در بزمی نشسته و نوازندگان و مهمانان بر فرشی پرگل دور او هستند.
 scene: At dawn before a black desert tent young Hatim, in a simple white and green robe, bows his head and holds out his empty hands. The armed messenger has thrown down his sword and quiver and kneels to kiss the ground before him.
 A king in Yemen was so generous that people called him a cloud of kindness, for his hand rained silver. But nobody could speak of Hatim before him without making him furious. “How long must I hear of that windbag?” he would say. “He has no land, no power and no treasure!”
 Once he gave a royal feast. Someone began to speak of Hatim, and another joined in his praise. Envy turned to hatred in the king. “As long as Hatim lives, I shall never be famous for goodness,” he thought, and he sent a man to kill him.
@@ -1303,12 +1303,12 @@ en.blurb: A candle burns the hem of a dancer’s robe, and a son who left home e
 en.verse: “Since my friend called me his own, I have no acquaintance left with anyone else. By his truth, since God showed me his beauty, all else that I have seen has seemed a dream to me. He who turned his face from people is not lost, for he has found again the self that he had lost.”
 en.advice: Whoever truly loves no longer speaks of himself. The one who has found God has not lost himself but found himself.
 en.today: For one hour today, do not begin any sentence with “I”.
-en.alt: A dancer looks down in alarm at a small flame on the hem of her long robe, beside a tall candle; the guests watch
+en.alt: At a garden feast by night a dancer moves near a covered candle while guests and musicians watch.
 fa.title: رقصنده و شمع
 fa.blurb: شمعی دامن رقصنده‌ای را می‌سوزاند و پسری که از خانه رفته می‌گوید چرا گم نشده است.
 fa.advice: کسی که به‌راستی دوست دارد، دیگر از خودش دم نمی‌زند. آن که خدا را یافته گم نشده، بلکه خودش را پیدا کرده است.
 fa.today: امروز یک ساعت هیچ جمله‌ای را با «من» آغاز نکن.
-fa.alt: رقصنده‌ای کنار شمعی بلند، نگران به شعلهٔ کوچکی بر دامن بلندش نگاه می‌کند و مهمانان تماشا می‌کنند
+fa.alt: در جشنی شبانه در باغ، رقصنده‌ای نزدیک شمعی پوشیده می‌رقصد و مهمانان و نوازندگان نگاه می‌کنند.
 scene: At an evening gathering a grown woman in a long red and gold robe stops in the middle of her dance and looks down at a small flame on her hem beside a tall candle. A lute player lifts his hand from the strings, and one of the guests speaks to her calmly.
 A musician played, and someone as lovely as a fairy began to dance. So many burning hearts stood around that the flame of a candle caught the dancer’s hem.
 The dancer was upset and angry. “What does it matter?” said one of those who loved her. “The fire has burned the edge of your robe, my friend. It has burned my whole harvest at one stroke.” If you love, says Saadi, do not speak of yourself.
@@ -1537,12 +1537,12 @@ en.blurb: Someone thinks that Majnun has forgotten Leyli, and offers to take her
 en.verse: “To be far away is no proof of patience, for often distance cannot be helped. Do not speak my name before my friend. It would be a pity to have my name where she is.”
 en.advice: Do not think that someone has stopped loving because he stays away. In true love nothing is left of one’s own name.
 en.today: Write to someone who is far away and of whom you often think.
-en.alt: Thin Majnun sits under a tree in the desert among gazelles, and turns away as a traveller speaks to him
+en.alt: Thin Majnun sits in the desert among gazelles, a lion and a leopard and talks with a man in red who has come to see him.
 fa.title: از مجنون دربارهٔ لیلی پرسیدند
 fa.blurb: کسی گمان می‌کند مجنون لیلی را فراموش کرده و می‌خواهد پیامش را ببرد.
 fa.advice: اگر کسی دور مانده، گمان نکن دیگر دوست ندارد. در عشق راستین از نام خود چیزی نمی‌ماند.
 fa.today: برای کسی که دور است و بسیار به یادش هستی چیزی بنویس.
-fa.alt: مجنون لاغر زیر درختی در بیابان میان آهوان نشسته و از رهگذری که با او حرف می‌زند رو برگردانده است
+fa.alt: مجنون لاغر در بیابان میان آهوان و شیر و پلنگ نشسته و با مردی سرخ‌پوش که به دیدنش آمده گفت‌وگو می‌کند.
 scene: Under a lonely tree in the desert sits Majnun, thin, with long hair and a worn blue cloth wrapped around him, gazelles resting at his side. A well-dressed traveller with a staff leans towards him, and Majnun lifts his hand to refuse, tears on his cheeks. Far off stand the tents of Leyli’s tribe.
 Someone said to Majnun: “Good man, what has happened, that you no longer come to the camp of the tribe? Has your passion for Leyli gone? Have your thoughts changed, and is there no longing left?”
 When the poor man heard this, he wept bitterly. “Sir, leave me alone,” he said. “My heart is sick and sore already. Do not rub salt in the wound. To be far away does not mean that I can bear it. Often distance cannot be helped.”
@@ -1590,12 +1590,12 @@ en.blurb: A boatman leaves an old man on the shore because he has no money, but 
 en.verse: “You came lame, on a piece of wood, and I on foot. The ship brought you, and God brought me. When a child is in the hands of a swimmer, it is not afraid, though the Tigris is wide.”
 en.advice: Whoever is lost in God is held by him, like a child in the arms of a swimmer. But do not try the sea if you stumble on dry land.
 en.today: Do without fear one thing in which somebody you trust is holding you.
-en.alt: An old dervish stands calmly on a small prayer mat on the blue waves while Saadi stares at him from a sailing ship
+en.alt: An old dervish sits on his prayer rug on the dark water and floats beside a sailing ship full of astonished travellers.
 fa.title: سجاده بر روی دریا
 fa.blurb: کشتیبان پیری بی‌پول را در ساحل جا می‌گذارد، اما پیر فقط می‌خندد.
 fa.advice: کسی را که در خدا غرق است خدا نگه می‌دارد، مثل کودکی در دست شناگر. اما تو که در خشکی می‌لغزی، پا بر دریا نگذار.
 fa.today: امروز کاری را که در آن کسی مورد اعتمادت هوایت را دارد، بی‌ترس انجام بده.
-fa.alt: درویشی پیر آرام بر سجاده‌ای کوچک روی موج‌های آبی ایستاده و سعدی از کشتی بادبانی خیره نگاهش می‌کند
+fa.alt: درویشی پیر روی سجاده‌اش بر آب تیره نشسته و کنار کشتی بادبانی می‌رود و مسافران با شگفتی نگاهش می‌کنند.
 scene: On a dark blue sea with curling white waves an old dervish in a patched robe stands calmly on a small red prayer mat. Beside him sails a wooden ship with dark-skinned sailors at the oars, and Saadi leans over the rail with his finger at his lips in wonder.
 By chance Saadi and an old man from Faryab came to a great water in the west. Saadi had one dirham, so the sailors took him on board. They left the dervish behind. The black crew drove the ship along like smoke, for the captain did not fear God.
 Saadi wept for his companion. But the old man laughed out loud at his tears. “Do not be sad for me, wise friend,” he said. “He who moves the ship will bring me too.”
@@ -1856,12 +1856,12 @@ en.blurb: A man in an old coat is sent to the lowest seat, just before the schol
 en.verse: “Is clear water any different if its jug is of gold or of clay? A man needs reason and brains in his head. I need no fine turban like yours. Nobody is worth anything because his head is big. A pumpkin has a big head too, and no brains.”
 en.advice: Clothes and rank do not make a person worth more. An ass in a satin cloth is still an ass.
 en.today: Listen today to the person in the room whom nobody asks for an opinion.
-en.alt: In a splendid court a scholar in a worn coat pushes away the big white turban that an usher holds out to him
+en.alt: Judges sit under a high tiled arch while a servant in red holds out a turban to a scholar who is walking away.
 fa.title: دانشمند ژنده‌پوش و قاضی
 fa.blurb: مردی کهنه‌جامه را به پایین مجلس می‌فرستند، درست پیش از آن که دانشمندان در بحث درمانند.
 fa.advice: جامه و مقام ارزش کسی را بالا نمی‌برد. خر اگر جل اطلس هم بپوشد باز خر است.
 fa.today: امروز به حرف کسی گوش بده که در جمع هیچ‌کس نظرش را نمی‌پرسد.
-fa.alt: در مجلسی باشکوه، دانشمندی با جامه‌ای کهنه دستار بزرگ سفیدی را که پرده‌دار پیش آورده پس می‌زند
+fa.alt: قاضیان زیر ایوانی بلند و کاشی‌کاری‌شده نشسته‌اند و خدمتکاری سرخ‌پوش دستاری را به سوی دانشمندی می‌برد که دارد می‌رود.
 scene: In a splendid tiled hall the judge sits bareheaded and embarrassed on his cushion. In the middle a scholar in a worn, patched coat pushes away with both hands the huge white turban that a bowing usher holds out to him, while the other scholars stare with their fingers at their lips.
 A poor scholar in an old coat sat down in the front row in a judge’s hall. The judge gave him a sharp look, and the usher took him by the sleeve. “Get up! Do you not know that this place is too high for you? Sit lower down, or go away, or stand. Do not play the lion if you have no claws.”
 The wise man saw that luck was against him. He sighed like smoke from a fire and sat down lower. Then the scholars began to argue. They stretched their necks and shouted yes and no, like fighting cocks with beak and claw. One was beside himself with anger, and another beat the floor with both hands. They got into a knot which nobody could untie.
@@ -2073,12 +2073,12 @@ en.blurb: A king walks through the city in disguise and overhears what two freez
 en.verse: “Today I have opened the door of peace. Do not close the door in my face tomorrow. If you are fortunate, take this road. If you want honour, take the hand of the poor.”
 en.advice: Whoever wants to be welcome tomorrow must open the door to the poor today. Only the seed we sow now will bear fruit.
 en.today: Listen to a complaint about yourself today without defending yourself.
-en.alt: Two shivering beggars sit in a mosque at night, and a king with half his face covered listens from behind a pillar with his servant
+en.alt: In a splendid tiled hall a ruler sits on a cushion and listens to an old dervish in a blue cloak, with a young man seated beside him.
 fa.title: ملک صالح و دو درویش در مسجد سرد
 fa.blurb: پادشاهی ناشناس در شهر می‌گردد و می‌شنود که دو گدای سرمازده در بهشت با او چه خواهند کرد.
 fa.advice: کسی که می‌خواهد فردا در به رویش باز باشد، باید امروز در را به روی درویش باز کند. تنها تخمی میوه می‌دهد که امروز بکاری.
 fa.today: امروز گله‌ای را که از تو دارند بشنو و از خودت دفاع نکن.
-fa.alt: دو درویش لرزان شب در مسجد نشسته‌اند و پادشاهی با نیمهٔ روی پوشیده همراه غلامش از پشت ستون گوش می‌دهد
+fa.alt: در تالاری باشکوه و کاشی‌کاری‌شده، پادشاهی روی تشکی نشسته و به درویش پیری با شال آبی گوش می‌دهد و جوانی کنار او نشسته است.
 scene: In a dark tiled mosque before dawn two beggars in thin rags huddle together under an arch, one speaking angrily with raised hand. Behind a pillar stands King Salih in a plain cloak, half his face wrapped in a scarf in the Arab way, with one servant holding a small lantern.
 Malik Salih was one of the kings of Syria. At dawn he used to go out with a servant and wander through the bazaars and lanes, with half his face covered in the Arab way. He had a sharp eye and he loved the poor.
 One day he found two dervishes lying in a mosque. They had not slept all the cold night, and they waited for the sun like lizards. “There will be a judgment day too,” one of them was saying. “If these proud kings, who live for games and pleasure, are let into paradise with us poor people, I will not lift my head from my grave. Paradise is ours, because we wear the chains of sorrow today. If Salih comes near the wall of that garden, I will knock his brains out with my shoe!”
@@ -3755,12 +3755,12 @@ en.blurb: A mourner tears his clothes, and a sharp-minded man imagines the dead 
 en.verse: “Do not writhe so much in grief and pain for me, for I packed for the journey only a day or two before you. Have you perhaps forgotten your own death, that my death has made you so weak and sore?”
 en.advice: Death comes to us all. Do not only weep for the dead. Think of your own journey and use this moment.
 en.today: Remember somebody who has died, and do one thing in the way they did it well.
-en.alt: Mourners in dark blue weep beside a covered bier, and a calm old man lifts his hand to speak to one who is tearing at his collar
+en.alt: Men and women mourn in the courtyard of a house; some hide their faces and some raise their hands to their heads.
 fa.title: اگر مرده زبان داشت
 fa.blurb: سوگواری گریبان می‌درد و مردی تیزهوش می‌گوید مرده چه پاسخی می‌داد.
 fa.advice: مرگ به سراغ همه می‌آید. تنها بر مرده گریه نکن. به فکر سفر خودت باش و قدر همین دم را بدان.
 fa.today: کسی را که از دنیا رفته به یاد بیاور و یک کار را همان‌طور انجام بده که او خوب انجام می‌داد.
-fa.alt: سوگواران با جامهٔ نیلی کنار تابوتی پوشیده می‌گریند و پیری آرام دست بلند کرده و با مردی که گریبان می‌درد سخن می‌گوید
+fa.alt: مردان و زنان در حیاط خانه‌ای سوگواری می‌کنند؛ بعضی چهره پوشانده‌اند و بعضی دست بر سر گذاشته‌اند.
 scene: In a courtyard with a cypress, mourners in dark blue stand round a bier covered with a patterned cloth. One man tears at his collar in grief, and a calm white-bearded man raises his hand and speaks to him.
 Fate cut the thread of a man’s life, and another tore his collar with grief at his death.
 A sharp-minded man heard the cries and wailing. “If the dead man had hands,” he said, “he would tear his shroud because of you people. He would say: ‘Do not twist yourself in pain for me. I left only a day or two before you. Have you forgotten your own death, that mine hurts you so?’”
