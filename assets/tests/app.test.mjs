@@ -210,7 +210,8 @@ test("the search page tells about the Moein dictionary, and steps back when some
 test("arrow keys turn the page, the other way round in Persian", async () => {
   await open("#/story/boat");
   await page.keyboard.press("ArrowLeft");
-  await page.waitForFunction(() => location.hash === "#/story/children-of-adam");
+  const next = stories[stories.findIndex((s) => s.id === "boat") + 1].id;
+  await page.waitForFunction((id) => location.hash === `#/story/${id}`, next);
   await page.selectOption("#language", "en");
   await page.waitForSelector('html[dir="ltr"]');
   await page.evaluate(() => document.activeElement.blur());
