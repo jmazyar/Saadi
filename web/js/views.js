@@ -3,13 +3,15 @@ import { WORDS, LANGUAGES } from "./words.js";
 import { esc, num } from "./html.js";
 
 const REPO = "https://github.com/jmazyar/Saadi";
+/** The books by the names of their pages; the first letter begins the names of their chapters. */
+export const BOOKS = ["gulistan", "bustan", "other"];
 const band = '<div class="band" aria-hidden="true"></div>';
 
 export function header({ lang, page }) {
   const t = WORDS[lang];
   const link = (name) => `<a href="#/${name}"${page === name ? ' aria-current="page"' : ""}>${t[name]}</a>`;
   return `<a class="brand" href="#/"><img src="icons/mark-96.png" alt="" width="44" height="44"><strong>${t.name}</strong></a>
-<nav aria-label="${t.name}">${["stories", "advice", "gulistan", "bustan", "search"].map(link).join("")}</nav>
+<nav aria-label="${t.name}">${["stories", "advice", ...BOOKS, "search"].map(link).join("")}</nav>
 <select id="language" aria-label="${t.language}">${Object.entries(LANGUAGES).map(([id, name]) => `<option value="${id}" lang="${id}"${id === lang ? " selected" : ""}>${name}</option>`).join("")}</select>`;
 }
 
@@ -21,16 +23,29 @@ export function footer({ lang, version }) {
   return `<span>${t.by}</span>${credit(t.persianText, t.persianBy)}${credit(t.englishText, t.englishBy)}${credit(t.dictionary, t.dictionaryBy)}${credit(t.simpleText, t.simpleBy)}${credit(t.pictures, t.picturesBy)}<a href="${REPO}">GitHub</a><a href="https://github.com/sponsors/jmazyar">${t.sponsor}</a><span>${t.version} ${esc(version)}</span>`;
 }
 
-/** A story with its painting. */
-const storyCard = (story, lang) => `<a class="card" href="#/story/${story.id}"><img src="img/${story.id}-small.avif" alt="" width="440" height="616" loading="lazy">
+const BORDERS = ["lapis", "medallions", "rose", "green", "plain", "grey"];
+/** Where a story has no painting yet: a page as in the old manuscripts, its verse inside a painted border. */
+function leaf(story, index) {
+  const [first] = story.verse;
+  const words = Array.isArray(first) ? first : [first];
+  return `<span class="leaf" aria-hidden="true" style="background-image:url(img/leaf-${BORDERS[index.stories.indexOf(story) % BORDERS.length]}.avif)"><span lang="fa" dir="rtl"${words.join("").length > 90 ? ' class="long"' : ""}>${words.map((half) => `<span>${esc(half)}</span>`).join("")}</span></span>`;
+}
+/** The small picture of a story: its painting, or its verse. */
+const small = (story, index, width, height) => (story.painted ? `<img src="img/${story.id}-small.avif" alt="" width="${width}" height="${height}" loading="lazy">` : leaf(story, index));
+
+/** A story with its picture. */
+const storyCard = (story, index, lang) => `<a class="card" href="#/story/${story.id}">${small(story, index, 440, 616)}
 <small>${WORDS[lang].themes[story.theme]}</small><strong>${esc(story.title)}</strong><span>${esc(story.blurb)}</span></a>`;
 
 /** The Persian words of Saadi: couplets, or a sentence of his prose. */
 const saadi = (verse) => `<div class="persian" dir="rtl" lang="fa">${verse.map((v) => (Array.isArray(v) ? couplet(v) : `<p class="saying">${esc(v)}</p>`)).join("")}</div>`;
 const couplet = ([a, b], attributes = "") => `<p class="couplet"${attributes}><span>${esc(a)}</span> <span>${esc(b)}</span></p>`;
 
+const divisor = (a, b) => (b ? divisor(b, a % b) : a);
+/** A step of at least `from` that has no common divisor with `length`, so that going on by it every item has its turn. */
+export const stride = (from, length) => (divisor(from, length) === 1 ? from : stride(from + 1, length));
 /** The advice of a day: the same for everyone, and another one each day. */
-export const storyOfDay = (stories, date = new Date()) => stories[(Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 864e5) * 7) % stories.length];
+export const storyOfDay = (stories, date = new Date()) => stories[(Math.floor(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 864e5) * stride(7, stories.length)) % stories.length];
 
 export function dailyAdvice(story, lang) {
   const t = WORDS[lang];
@@ -48,10 +63,10 @@ export function home({ index, lang, today }) {
 <div class="hero-text"><h1>${t.title}</h1><p>${t.sub}</p><div class="buttons">
 <a class="button gold" href="#/stories">${t.start}</a><button type="button" class="button line-button" data-install>${t.install}</button></div></div></section>${band}
 <section class="daily" id="daily" aria-live="polite">${dailyAdvice(today, lang)}</section>
-<section class="paper"><h2>${t.famous}</h2><div class="cards">${FAMOUS.map((id) => storyCard(index.stories.find((s) => s.id === id), lang)).join("")}</div>
+<section class="paper"><h2>${t.famous}</h2><div class="cards">${FAMOUS.map((id) => storyCard(index.stories.find((s) => s.id === id), index, lang)).join("")}</div>
 <p class="after"><a class="button red" href="#/stories">${t.allStories} (${num(index.stories.length, lang)})</a></p></section>
 <section class="green"><h2>${t.themesTitle}</h2><ul class="themes">${index.themes.map((id) => `<li><a href="#/advice/${id}"><strong>${t.themes[id]}</strong><span>${t.themeText[id]}</span></a></li>`).join("")}</ul></section>
-<section class="paper"><h2>${t.booksTitle}</h2><div class="two-books">${bookCard("g", "gulistan")}${bookCard("b", "bustan")}</div></section>${band}
+<section class="paper"><h2>${t.booksTitle}</h2><div class="two-books">${BOOKS.map((page) => bookCard(page[0], page)).join("")}</div></section>${band}
 <section class="offline"><div><h2>${t.offTitle}</h2><p>${t.offText}</p></div><div class="buttons"><button type="button" class="button gold" data-install>${t.install}</button></div></section>`;
 }
 
@@ -59,18 +74,22 @@ const filter = (page, now, items) => `<p class="filter">${items.map(([id, text])
 
 export function stories({ index, lang, only }) {
   const t = WORDS[lang];
-  const list = index.stories.filter((s) => !only || s.theme === only || s.place[0] === only[0] && only in { gulistan: 1, bustan: 1 });
-  return `<section class="paper full"><h1>${t.stories}</h1>${filter("stories", only, [["", t.bothBooks], ["gulistan", t.gulistan], ["bustan", t.bustan], ...index.themes.map((id) => [id, t.themes[id]])])}
-<div class="cards small">${list.map((s) => storyCard(s, lang)).join("")}</div></section>`;
+  const list = index.stories.filter((s) => !only || s.theme === only || s.section.chapter.id === only || s.place[0] === only[0] && BOOKS.includes(only));
+  const chapters = index.chapters.filter((c) => list.some((s) => s.section.chapter === c));
+  return `<section class="paper full"><h1>${t.stories}</h1>${filter("stories", only, [["", t.all], ...BOOKS.map((page) => [page, t[page]]), ...index.themes.map((id) => [id, t.themes[id]])])}
+${chapters.map((c) => `<h2 class="of-chapter"><small>${t.books[c.id[0]][0]}</small> ${chapterName(c, lang)}</h2><div class="cards small">${list.filter((s) => s.section.chapter === c).map((s) => storyCard(s, index, lang)).join("")}</div>`).join("")}</section>`;
 }
 
+const SOME = 6; // how many advices of each theme, and stories of each chapter, stand where all themes or chapters are together:
+const some = (list) => (list.length > SOME ? [...list.filter((s) => s.painted), ...list.filter((s) => !s.painted)].slice(0, SOME) : list); // those with a painting first
 export function advice({ index, lang, only }) {
   const t = WORDS[lang];
+  const of = (id) => index.stories.filter((s) => s.theme === id);
   return `<section class="paper full"><h1>${t.adviceTitle}</h1><p class="intro">${t.adviceText}</p>
 ${filter("advice", only, [["", t.all], ...index.themes.map((id) => [id, t.themes[id]])])}
-${index.themes.filter((id) => !only || id === only).map((id) => `<section class="theme"><h2>${t.themes[id]}</h2><p class="intro">${t.themeText[id]}</p>${index.stories.filter((s) => s.theme === id).map((s) => `<article class="counsel">
-<a href="#/story/${s.id}" tabindex="-1" aria-hidden="true"><img src="img/${s.id}-small.avif" alt="" width="110" height="154" loading="lazy"></a>
-<div><p class="advice-text">${esc(s.advice)}</p>${saadi(s.verse.slice(0, 1))}<p class="today"><b>${t.today}</b> ${esc(s.today)}</p><p><a href="#/story/${s.id}">${esc(s.title)}</a></p></div></article>`).join("")}</section>`).join("")}</section>`;
+${index.themes.filter((id) => !only || id === only).map((id) => `<section class="theme"><h2>${t.themes[id]}</h2><p class="intro">${t.themeText[id]}</p>${(only ? of(id) : some(of(id))).map((s) => `<article class="counsel">
+<a href="#/story/${s.id}" tabindex="-1" aria-hidden="true">${small(s, index, 110, 154)}</a>
+<div><p class="advice-text">${esc(s.advice)}</p>${saadi(s.verse.slice(0, 1))}<p class="today"><b>${t.today}</b> ${esc(s.today)}</p><p><a href="#/story/${s.id}">${esc(s.title)}</a></p></div></article>`).join("")}${only || of(id).length <= SOME ? "" : `<p class="after"><a class="button red" href="#/advice/${id}">${t.allOf} ${t.themes[id]} (${num(of(id).length, lang)})</a></p>`}</section>`).join("")}</section>`;
 }
 
 /** The title of a section in lists: what it tells, or its first words where it has only a number. */
@@ -84,7 +103,7 @@ ${index.books[id].map((c) => {
     const mine = index.stories.filter((s) => s.section.chapter === c);
     return `<div class="chapter" id="chapter-${c.id}"><div><h2><a href="#/read/${c.sections[0].id}">${chapterName(c, lang)}</a></h2>
 <details><summary>${num(c.sections.length, lang)} ${t.parts(c.sections.length)}</summary><ol class="parts">${c.sections.map((s) => `<li><a href="#/read/${s.id}">${listed(s, lang)}</a>${lang === "en" && !s.start.en ? ` <i>${t.onlyPersian}</i>` : ""}</li>`).join("")}</ol></details></div>
-<div class="chapter-stories">${mine.map((s) => `<a class="mini" href="#/story/${s.id}"><img src="img/${s.id}-small.avif" alt="" width="60" height="84" loading="lazy"><span><strong>${esc(s.title)}</strong><span>${esc(s.blurb)}</span></span></a>`).join("")}</div></div>`;
+<div class="chapter-stories">${some(mine).map((s) => `<a class="mini" href="#/story/${s.id}">${small(s, index, 60, 84)}<span><strong>${esc(s.title)}</strong><span>${esc(s.blurb)}</span></span></a>`).join("")}${mine.length > SOME ? `<a class="button red-line" href="#/stories/${c.id}">${t.chapterStories} (${num(mine.length, lang)})</a>` : ""}</div></div>`;
   }).join("")}<p class="source">${t.translation[id]} ${t.oldText}</p></section>`;
 }
 
@@ -94,7 +113,7 @@ export function text(section, { lang, view }) {
   const note = (words) => `<p class="note" lang="${lang}" dir="auto">${words}</p>`;
   const persian = section.persian.length ? section.persian.map((b, i) => (Array.isArray(b) ? couplet(b, ` id="p${i}"`) : `<p class="prose" id="p${i}">${esc(b)}</p>`)).join("") : note(t.noPersian);
   const mark = (p) => esc(p).replace(/\s?\[(\d+)\]/g, "<sup>$1</sup>").replaceAll("\n", "<br>");
-  const english = section.english.length ? section.english.map((p, i) => `<p id="pe${i}"${p.includes("\n") ? ' class="poem"' : ""}>${mark(p)}</p>`).join("") : note(t.noEnglish);
+  const english = section.english.length ? section.english.map((p, i) => `<p id="pe${i}"${p.includes("\n") ? ' class="poem"' : ""}>${mark(p)}</p>`).join("") : note(section.id[0] === "o" ? t.notTranslated : t.noEnglish);
   const notes = view !== "fa" && section.notes ? `<details class="notes" lang="en" dir="ltr"><summary lang="${lang}" dir="auto">${t.notes}</summary>${Object.entries(section.notes).map(([n, x]) => `<p><sup>${n}</sup> ${esc(x)}</p>`).join("")}</details>` : "";
   return `<div class="row">${view === "en" ? "" : `<div class="persian" dir="rtl" lang="fa">${persian}</div>`}${view === "fa" ? "" : `<div class="english" dir="ltr" lang="en">${english}</div>`}</div>${notes}`;
 }
@@ -138,7 +157,7 @@ export function pictures({ index, lang }) {
   const t = WORDS[lang];
   const item = (id, file, href, title) => `<li><img src="img/${file}.avif" alt="" width="60" height="84" loading="lazy"><div><a href="${href}">${esc(title)}</a><p>${pictureSource(index.pictures[id], lang)}</p></div></li>`;
   return `<section class="paper full"><h1>${t.pictures}</h1><p class="intro">${t.picturesText}</p>
-<ul class="pictures">${item("hero", "hero-small", "#/", t.firstPage)}${index.stories.map((s) => item(s.id, `${s.id}-small`, `#/story/${s.id}`, s.title)).join("")}</ul></section>`;
+<ul class="pictures">${item("hero", "hero-small", "#/", t.firstPage)}${index.stories.filter((s) => s.painted).map((s) => item(s.id, `${s.id}-small`, `#/story/${s.id}`, s.title)).join("")}</ul></section>`;
 }
 
 /** A story: in simple words, or (with `section`) as Saadi wrote it. */
@@ -152,7 +171,7 @@ export function story({ index, story: s, section, lang, view }) {
 <p class="buttons"><a class="button red" href="#/story/${s.id}/original">${t.readOriginal}</a></p><p class="source">${t.simpleNote}</p>`;
   const original = () => `${heading(s, view, lang)}<p class="blurb">${esc(s.blurb)}</p>${wordHint(lang, view)}${text(section, { lang, view })}${view === "fa" ? "" : `<p class="source">${t.translation[s.place[0]]}</p>`}`;
   return `<div class="reader" style="--ground:${s.colour}">
-<figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption>${pictureSource(index.pictures[s.id], lang)}</figcaption></figure>
+<figure>${s.painted ? `<img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption>${pictureSource(index.pictures[s.id], lang)}</figcaption>` : leaf(s, index)}</figure>
 <article><div class="tools"><nav class="seg" aria-label="${t.how}">${choice("", t.simple, !section)}${choice("/original", t.original, section)}</nav>${section ? viewSwitch(lang, view) : `<a class="tag" href="#/stories/${s.theme}">${t.themes[s.theme]}</a>`}<a href="#/read/${s.place}">${t.inBook}</a></div>
 ${section ? original() : simple()}
 ${turn({ before: index.stories[at - 1], after: index.stories[at + 1], prev: t.prevStory, next: t.nextStory, href: (x) => `#/story/${x.id}${end}` })}<p class="swipe-hint">${t.swipe}</p>
@@ -162,14 +181,14 @@ ${turn({ before: index.stories[at - 1], after: index.stories[at + 1], prev: t.pr
 export function section({ index, at, section: s, lang, view }) {
   const t = WORDS[lang];
   const info = index.sections[at];
-  const c = info.chapter, id = c.id[0], page = id === "g" ? "gulistan" : "bustan";
+  const c = info.chapter, id = c.id[0], page = BOOKS.find((b) => b[0] === id);
   const same = (x) => (x?.id[0] === id ? x : undefined);
   const mine = index.stories.filter((x) => x.section === info);
-  return `<div class="reader in-book" style="--ground:${id === "g" ? "#6a2233" : "#14504f"}">
+  return `<div class="reader in-book" style="--ground:${{ g: "#6a2233", b: "#14504f", o: "#1c2f5a" }[id]}">
 <aside><h2><a href="#/${page}">${t.books[id][0]}</a></h2><h3>${chapterName(c, lang)}</h3><ol>${c.sections.map((x) => `<li><a href="#/read/${x.id}"${x === info ? ' aria-current="page"' : ""}>${listed(x, lang)}</a></li>`).join("")}</ol></aside>
 <article><div class="tools">${viewSwitch(lang, view)}<a class="only-small" href="#/${page}">${t.chapters}</a></div>
 <p class="where">${t.books[id][0]}${t.comma} ${chapterName(c, lang)}</p>${heading(s, view, lang)}
-${mine.map((x) => `<a class="belongs" href="#/story/${x.id}"><img src="img/${x.id}-small.avif" alt="" width="60" height="84"><span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
+${mine.map((x) => `<a class="belongs" href="#/story/${x.id}">${small(x, index, 60, 84)}<span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
 ${wordHint(lang, view)}${text(s, { lang, view })}
 ${view === "fa" ? "" : `<p class="source">${t.translation[id]}</p>`}
 ${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1]), prev: t.prev, next: t.next, href: (x) => `#/read/${x.id}` })}<p class="swipe-hint">${t.swipe}</p>

@@ -3,7 +3,8 @@
     python3 pictures.py [--alts DIR]
 
 It reads the recipes of the pictures (../paintings/pages/ID.json; hero-credit.json is the picture of the first page).
-"painted" pictures are new ones, made with AI. A picture without a "credit" is left out: the app says that it was drawn for it.
+It also writes the list of the later paintings into web/sw.js, for offline use.
+"painted" pictures are new ones, made with AI. A story without a recipe is left out: the app shows its verse in a painted border.
 --alts DIR also takes the descriptions of the pictures, DIR/ID.json = {"en", "fa"}, into src/stories; run export.py after it.
 """
 import json
@@ -57,7 +58,13 @@ def take_alts(folder):
 if __name__ == "__main__":
     if "--alts" in sys.argv:
         take_alts(Path(sys.argv[sys.argv.index("--alts") + 1]))
-    ids = [i for path in ("gulistan.txt", "bustan.txt") for i in re.findall(r"^## (\S+)", (STORIES / path).read_text(), re.M)]
+    ids = [i for path in ("gulistan.txt", "bustan.txt", "other.txt") for i in re.findall(r"^## (\S+)", (STORIES / path).read_text(), re.M)]
     found = pictures(ids)
     (HERE / "../../../web/data/pictures.json").write_text(json.dumps(found, ensure_ascii=False, separators=(",", ":")))
+    sw = HERE / "../../../web/sw.js"
+    code = sw.read_text()
+    whole = set(re.findall(r'"([^"]+)"', re.search(r"const STORIES = \[(.*?)\];", code, re.S)[1]))
+    later = [i for i in ids if i in found and i not in whole]
+    rows = [", ".join(f'"{i}"' for i in later[n:n + 7]) for n in range(0, len(later), 7)]
+    sw.write_text(re.sub(r"const LATER = \[.*?\];", lambda _: "const LATER = [\n" + "".join(f"  {r},\n" for r in rows) + "];", code, flags=re.S))
     print(len(found), "credits; without one:", " ".join(i for i in ["hero", *ids] if i not in found) or "none")

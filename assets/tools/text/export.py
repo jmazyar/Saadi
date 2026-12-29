@@ -4,6 +4,7 @@
 
 src/chapters.txt   the titles of the chapters
 src/bustan.txt     the English title of every poem of the Bustan, and which parts of the translation belong to it
+src/other.txt      the tales from Saadi's other works, and where they stand
 src/stories/*.txt  the stories in simple words, with their advice, in English and Persian
 """
 import json
@@ -151,9 +152,15 @@ def books():
             title, _, parts = line.partition(" = ")
             now.append((title, parts.split()))
     index = []
+    others = {}
+    for line in (SRC / "other.txt").read_text().splitlines():
+        if line.startswith("## "):
+            others[line[3:]] = now = []
+        elif line and line[0] != "#":
+            now.append([x.strip() for x in line.split("|")])
     for cid, en, fa in titles:
         n = int(cid[1:])
-        poems = ganjoor["gulistan" if cid[0] == "g" else "bustan"][n]["poems"]
+        poems = [] if cid[0] == "o" else ganjoor["gulistan" if cid[0] == "g" else "bustan"][n]["poems"]
         sections = []
         def add(sid, fa_title, en_title, fa_blocks, en_blocks):
             s = {"id": sid, "fa": fa_title, "en": en_title, "persian": fa_blocks, "english": en_blocks}
@@ -161,7 +168,13 @@ def books():
             if found:
                 s["notes"] = {str(x): notes[x] for x in found}
             sections.append(s)
-        if cid[0] == "b":
+        if cid[0] == "o":
+            for i, (number, which, fa_title, en_title) in enumerate(others[cid], 1):
+                verses = ganjoor["other"][number]["verses"]
+                chosen = [v for part in which.split() for a, _, b in [part.partition("-")] for v in verses[int(a):int(b or a) + 1]]
+                blocks = persian({"title": en_title, "verses": chosen})
+                add(f"{cid}-{i}", fa_title, en_title, [re.sub(r"^[۰-۹]+\. ", "", b) if isinstance(b, str) else b for b in blocks], [])
+        elif cid[0] == "b":
             assert len(names[cid]) == len(poems), (cid, len(names[cid]), len(poems))
             for i, (poem, (title, parts)) in enumerate(zip(poems, names[cid]), 1):
                 assert not used & set(parts), parts
@@ -193,13 +206,13 @@ def books():
 
 
 # ---- the stories ----
-FIELDS = {"place", "theme", "colour", "verse", "quote", "en.title", "en.blurb", "en.verse", "en.advice", "en.today", "en.alt", "fa.title", "fa.blurb", "fa.advice", "fa.today", "fa.alt"}
+FIELDS = {"place", "theme", "colour", "verse", "quote", "en.title", "en.blurb", "en.verse", "en.advice", "en.today", "en.alt", "fa.title", "fa.blurb", "fa.advice", "fa.today", "fa.alt", "scene"}
 
 
 def stories(index):
     places = {s[0]: c["id"] for c in index for s in c["sections"]}
     order, texts = [], {"en": {}, "fa": {}}
-    for path in ("gulistan.txt", "bustan.txt"):
+    for path in ("gulistan.txt", "bustan.txt", "other.txt"):
         for part in re.split(r"^## ", (SRC / "stories" / path).read_text(), flags=re.M)[1:]:
             sid, *lines = part.strip().split("\n")
             s = {"en": [], "fa": []}
@@ -209,7 +222,7 @@ def stories(index):
                     s[m[1]] = m[2]
                 else:
                     s["fa" if re.search("[\u0600-\u06ff]", line) else "en"].append(line)
-            lost = FIELDS - s.keys() - {"verse", "quote"}
+            lost = FIELDS - s.keys() - {"verse", "quote", "scene"}
             assert not lost and len(s["en"]) == len(s["fa"]) > 1 and ("verse" in s) != ("quote" in s), (sid, lost, len(s["en"]), len(s["fa"]))
             blocks = next(x for x in json.loads((DATA / "book" / f"{places[s['place']]}.json").read_text())["sections"] if x["id"] == s["place"])["persian"]
             if "verse" in s:  # couplets, counted from 0; they are taken from the book itself
@@ -219,7 +232,7 @@ def stories(index):
             else:  # a sentence of the prose: it must stand there as written
                 at = next(i for i, b in enumerate(blocks) if isinstance(b, str) and s["quote"] in bare(b))
                 verse = [s["quote"]]
-            order.append({"id": sid, "place": s["place"], "theme": s["theme"], "colour": s["colour"], "verse": verse, "at": at})
+            order.append({"id": sid, "en": s["en.title"], "fa": s["fa.title"], "place": s["place"], "theme": s["theme"], "colour": s["colour"], "verse": verse, "at": at})
             for lang in texts:
                 texts[lang][sid] = {k: s[f"{lang}.{k}"] for k in ("title", "blurb", "advice", "today", "alt")} | {"text": s[lang]} | ({"verse": s["en.verse"]} if lang == "en" else {})
     for lang, t in texts.items():

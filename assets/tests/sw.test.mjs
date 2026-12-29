@@ -22,7 +22,8 @@ test("every file the app loads is kept for offline use", () => {
     ...filesIn("js/", /\.js$/), ...filesIn("js/words/", /\.js$/), ...filesIn("data/", /\.json$/), ...filesIn("data/stories/", /\.json$/), ...filesIn("css/", /\.css$/), ...filesIn("fonts/", /\.woff2$/),
     ...filesIn("icons/", /\.(svg|png)$/), ...filesIn("img/", /\.(svg|avif)$/), ...filesIn("data/book/", /\.json$/),
   ];
-  assert.deepEqual(needed.filter((f) => !files.has(f)), [], "add these to FILES in web/sw.js");
+  const small = (f) => f.startsWith("img/") && files.has(f.replace(".avif", "-small.avif")); // a large painting that is saved when it is opened
+  assert.deepEqual(needed.filter((f) => !files.has(f) && !small(f)), [], "add these to FILES in web/sw.js");
 });
 
 test("the page asks early for the files that every page needs, and only for files that exist", () => {

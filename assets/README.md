@@ -16,4 +16,6 @@ node assets/serve.mjs        # from the top folder, or: cd web && python3 -m htt
 
 To run the tests: `cd assets && npm ci && npx playwright install chromium && npm test`.
 
-To publish a new version, run the **Publish** workflow from the Actions tab. It runs the tests, makes a release with the offline ZIP and updates the site. Before the first run, set **Settings → Pages → Source** to **GitHub Actions**.
+More checks, for when they are useful: `npm run accessibility` looks for hindrances for people who use a screen reader or a keyboard, `npm run live` checks the published site, also offline, and `npm run screenshots` takes the pictures of the main README.
+
+To publish a new version, run the **Publish** workflow from the Actions tab. It runs the tests, makes a release and updates the site. Before the first run, set **Settings → Pages → Source** to **GitHub Actions**.

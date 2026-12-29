@@ -208,7 +208,7 @@ King Tughril and the watchman = 96
 The thief and the beggar = 97
 The naked man’s complaint
 The blow and the gift = 98
-The wise donkey = 99
+The one left behind = 99
 The scholar and the drunkard = 100
 On cures and causes
 On God’s help
@@ -225,8 +225,8 @@ The golden brick = 107
 The two enemies
 The daughter who wiped away the dust
 The bird in the cage = 108
-The ring sold for a date = 109
-The man who raised a wolf = 110
+The ring sold for a date = 109 110
+The man handed to his enemy
 The cheat and the devil = 111
 The child lost in the crowd = 112
 The man who burned his harvest = 113
@@ -237,7 +237,7 @@ The prisoners in Abyssinia
 The night prayer = 114
 The grave of a child
 ## b10
-Raise your hands in prayer = 115
-The prayer of a man in need = 116
+Raise your hands in prayer = 115 116
+The man who was called ugly
 The idol worshipper = 117
 The drunkard in the mosque

@@ -45,17 +45,18 @@ const FILES = [
   "data/stories/en.json",
   "data/stories/fa.json",
 ];
-// A painting for each story, in two sizes, and the chapters of the two books.
+// The paintings of the stories, in two sizes. Those of the later stories are many: the small ones are saved at once,
+// the large ones when their story is opened. (assets/tools/text/pictures.py writes the second list.)
 const STORIES = [
-  "clay", "white-lie", "boat", "children-of-adam", "salt", "wrestler", "two-brothers", "thief", "prayer",
-  "thorn-cutter", "pearls", "barefoot", "merchant", "loss", "muezzin", "old-traveller", "mother", "craft",
-  "wolf-cub", "sleeping-tyrant", "manners", "two-dervishes", "astrologer", "parrot",
-  "herdsman", "famine", "well", "abraham", "dog", "fox", "hatim", "candle", "raindrop", "ashes", "dog-bite",
-  "full-vessel", "luqman", "cat", "secret", "cradle", "watchman", "gold-brick",
-  "service", "ant", "ayaz", "glow-worm", "lute", "vulture",
+  "clay", "white-lie", "boat", "children-of-adam", "salt", "wrestler", "two-brothers", "thief", "prayer", "thorn-cutter", "pearls",
+  "barefoot", "merchant", "loss", "muezzin", "old-traveller", "mother", "craft", "wolf-cub", "sleeping-tyrant", "manners", "two-dervishes",
+  "astrologer", "parrot", "herdsman", "famine", "well", "abraham", "dog", "fox", "hatim", "candle", "raindrop", "ashes", "dog-bite",
+  "full-vessel", "luqman", "cat", "secret", "cradle", "watchman", "gold-brick", "service", "ant", "ayaz", "glow-worm", "lute", "vulture",
 ];
-FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]));
-FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`));
+const LATER = [
+];
+FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
+FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));
 
 // On a very slow connection, the saved copy is used after this long instead of waiting on.
 const NETWORK_WAIT_MS = 3000;

@@ -6,6 +6,7 @@ Persian: Ganjoor. English: the Gulistan from the Internet Classics Archive (Edwa
 Project Gutenberg (A. Hart Edwards, 1911). Dictionary: the Moein data set on Hugging Face (CC0).
 """
 import json
+import re
 import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -47,5 +48,6 @@ if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     for name, url in FILES.items():
         (OUT / name).write_bytes(load(url))
-    (OUT / "ganjoor.json").write_text(json.dumps({"gulistan": book(1665), "bustan": book(123)}, ensure_ascii=False))
+    other = dict.fromkeys(re.findall(r"^(\d+) \|", (OUT.parent / "src/other.txt").read_text(), re.M))
+    (OUT / "ganjoor.json").write_text(json.dumps({"gulistan": book(1665), "bustan": book(123), "other": {n: poem(n) for n in other}}, ensure_ascii=False))
     print("Saved in", OUT)

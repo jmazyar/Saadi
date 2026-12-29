@@ -9,13 +9,14 @@ import { lookUp, lookUpComplete } from "../../web/js/dictionary.js";
 const web = new URL("../../web/", import.meta.url);
 const json = (path) => JSON.parse(readFileSync(new URL(path, web), "utf8"));
 const index = json("data/index.json");
+const credits = json("data/pictures.json");
 const books = new Map(index.chapters.map((c) => [c.id, json(`data/book/${c.id}.json`)]));
 const sections = new Map([...books.values()].flatMap((c) => c.sections).map((s) => [s.id, s]));
 
-test("both books are there, and the list matches the chapters", () => {
-  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`)));
+test("the books are there, and the list matches the chapters", () => {
+  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`), ["o1", "o2", "o3", "o4"]));
   for (const c of index.chapters) assert.deepEqual(c.sections.map((s) => s[0]), books.get(c.id).sections.map((s) => s.id));
-  assert.equal(sections.size, 510);
+  assert.equal(sections.size, 541);
 });
 
 test("every part has a title in both languages and a text", () => {
@@ -32,17 +33,20 @@ test("known tales stand beside their translation", () => {
   const has = (id, fa, en) => { const s = sections.get(id); assert.match(s.persian.flat().join(" "), fa); assert.match(s.english.join(" "), en); };
   has("g1-7", /کشتی/, /boat/);
   has("g1-10", /بنی.?آدم/, /sons of Adam/);
+  has("b9-12", /بچهٔ گرگ/, /wolf-cub/);
+  has("b10-1", /مناجات شوریده/, /prayer of one distracted/);
   assert.equal(index.stories.find((s) => s.id === "fox").place[0], "b");
 });
 
 test("every story is whole in both languages: text, advice, something to do, and Saadi’s own words", () => {
-  assert.equal(index.stories.length, 48);
+  assert.equal(new Set(index.stories.map((s) => s.id)).size, index.stories.length);
+  assert.equal(new Set(index.stories.map((s) => s.place)).size, index.stories.length, "a tale is told twice");
   for (const lang of ["fa", "en"]) {
     const texts = json(`data/stories/${lang}.json`);
     assert.deepEqual(Object.keys(texts).sort(), index.stories.map((s) => s.id).sort());
     for (const [id, s] of Object.entries(texts)) {
       for (const key of ["title", "blurb", "advice", "today", "alt"]) assert.ok(s[key]?.trim(), `${lang} ${id}: ${key}`);
-      assert.ok(s.text.length >= 3, `${lang} ${id} is short`);
+      assert.ok(s.text.length >= 2, `${lang} ${id} is short`);
       if (lang === "en") assert.ok(s.verse?.trim(), `${id}: the meaning of the verse`);
     }
   }
@@ -56,17 +60,17 @@ test("the words quoted under a story stand at the place it leads to", () => {
   }
 });
 
-test("every story has its painting in two sizes, a colour and a theme with a name", () => {
+test("every story has its painting in two sizes or none, a colour and a theme with a name", () => {
   for (const s of index.stories) {
-    for (const end of ["", "-small"]) assert.ok(existsSync(new URL(`img/${s.id}${end}.avif`, web)), `${s.id}${end}.avif`);
+    for (const end of ["", "-small"]) assert.equal(existsSync(new URL(`img/${s.id}${end}.avif`, web)), s.id in credits, `${s.id}${end}.avif`);
     assert.match(s.colour, /^#[0-9a-f]{6}$/);
     for (const t of Object.values(WORDS)) assert.ok(t.themes[s.theme] && t.themeText[s.theme], s.theme);
   }
 });
 
 test("every picture says where it is from: a named old page with a licence and a link, or painted for the app", () => {
-  const credits = json("data/pictures.json");
-  assert.deepEqual(Object.keys(credits).sort(), ["hero", ...index.stories.map((s) => s.id)].sort());
+  const ids = new Set(["hero", ...index.stories.map((s) => s.id)]);
+  assert.deepEqual(Object.keys(credits).filter((id) => !ids.has(id)), []);
   for (const [id, { painted, cuts, ...credit }] of Object.entries(credits)) {
     if (painted) continue;
     for (const c of [credit, ...cuts]) {

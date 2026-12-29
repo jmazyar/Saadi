@@ -1,5 +1,6 @@
 // Browser tests of the app. Run with:  cd assets && npm test
 import { test, before, after, afterEach } from "node:test";
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 import { startServer } from "../serve.mjs";
@@ -22,6 +23,9 @@ async function open(hash = "", { lang, ...options } = {}) {
 }
 afterEach(async () => { if (page) { await page.context().close(); page = null; assert.deepEqual(errors, []); } });
 
+const read = (name) => JSON.parse(readFileSync(new URL(`../../web/data/${name}.json`, import.meta.url), "utf8"));
+const { stories } = read("index"), credits = read("pictures");
+
 test("starts in Persian, right to left; English can be chosen and is remembered", async () => {
   await open("", { locale: "en-US" });
   assert.equal(await page.getAttribute("html", "lang"), "fa");
@@ -40,11 +44,19 @@ test("the first page gives advice, and another one on a click", async () => {
   await open();
   const text = () => page.locator("#daily .advice-text").innerText();
   const seen = new Set([await text()]);
-  for (let i = 0; i < 47; i++) { await page.click("[data-another]"); seen.add(await text()); }
-  assert.equal(seen.size, 48, "each story has its turn");
+  for (let i = 1; i < stories.length; i++) { await page.click("[data-another]"); seen.add(await text()); }
+  assert.equal(seen.size, stories.length, "each story has its turn");
   await page.click("#daily .gold");
   await page.waitForSelector(".tale p");
   assert.ok(seen.has(await page.locator(".wisdom .advice-text").innerText()));
+});
+
+test("a story without a painting shows its verse in a painted border", async () => {
+  const story = stories.find((s) => !credits[s.id]);
+  if (!story) return; // every story has its painting
+  await open(`#/story/${story.id}`);
+  assert.ok((await page.locator("figure .leaf").innerText()).includes([story.verse[0]].flat()[0]));
+  assert.equal(await page.locator("figure img, figcaption").count(), 0);
 });
 
 test("a story ends with its advice, which leads to the place in the book", async () => {
@@ -80,14 +92,17 @@ test("in English a story opens with both texts", async () => {
 
 test("the stories and the advice can be cut down to a book or a theme", async () => {
   await open("#/stories");
-  assert.equal(await page.locator(".card").count(), 48);
+  assert.equal(await page.locator(".card").count(), stories.length);
   await page.click('.filter a[href="#/stories/bustan"]');
-  await page.waitForFunction(() => document.querySelectorAll(".card").length === 24);
+  await page.waitForFunction((n) => document.querySelectorAll(".card").length === n, stories.filter((s) => s.place[0] === "b").length);
   await page.goto(`${url}#/advice`);
   await page.waitForSelector(".counsel");
-  assert.equal(await page.locator(".counsel").count(), 48);
+  assert.equal(await page.locator(".theme").count(), 8);
   await page.click('.filter a[href="#/advice/kindness"]');
-  await page.waitForFunction(() => document.querySelectorAll(".theme").length === 1);
+  await page.waitForFunction((n) => document.querySelectorAll(".theme").length === 1 && document.querySelectorAll(".counsel").length === n, stories.filter((s) => s.theme === "kindness").length);
+  await page.goto(`${url}#/gulistan`);
+  await page.click('.chapter-stories a[href="#/stories/g1"]');
+  await page.waitForFunction((n) => document.querySelectorAll(".card").length === n, stories.filter((s) => s.place.startsWith("g1-")).length);
 });
 
 test("both books list their chapters, and lead from part to part", async () => {
@@ -256,7 +271,7 @@ test("a picture names the old page it is from, or says that it was painted with 
   await page.locator("#foot .credit summary").last().click();
   await page.click('#foot a[href="#/pictures"]');
   await page.waitForSelector(".pictures");
-  assert.equal(await page.locator(".pictures li").count(), 49, "the first page and every story");
+  assert.equal(await page.locator(".pictures li").count(), Object.keys(credits).length, "the first page and every story with a painting");
   assert.equal(await page.locator('.pictures a[rel="noopener"]').count(), 2);
 });
 

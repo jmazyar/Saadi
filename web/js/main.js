@@ -1,7 +1,7 @@
 // main.js — starts the app: reads the address, shows the page for it, and answers clicks.
 //
 // Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures
-//             #/gulistan  #/bustan  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
+//             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
 import { VERSION } from "./version.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
@@ -56,10 +56,10 @@ async function show({ keepPlace = false } = {}) {
     const index = await loadIndex(lang);
     if (mine !== turn) return;
     if (page === "") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); }
-    else if (page === "stories" && (!id || id === "gulistan" || id === "bustan" || index.themes.includes(id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
+    else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
     else if (page === "pictures") { html = views.pictures({ index, lang }); title = t.pictures; }
-    else if (page === "gulistan" || page === "bustan") { html = views.book({ index, lang, id: page[0] }); title = t[page]; }
+    else if (views.BOOKS.includes(page)) { html = views.book({ index, lang, id: page[0] }); title = t[page]; }
     else if (page === "search") { html = views.search({ lang, query: id }); title = t.searchTitle; after = () => runSearch(index, id, mine).then(() => { if (back && mine === turn && scrollY < back.y) scrollTo(0, back.y); }); }
     else if (page === "story") {
       const story = index.stories.find((s) => s.id === id);
@@ -70,7 +70,7 @@ async function show({ keepPlace = false } = {}) {
       }
     } else if (page === "read") {
       const at = index.sectionAt.get(id);
-      tab = { g: "gulistan", b: "bustan" }[id[0]];
+      tab = views.BOOKS.find((b) => b[0] === id[0]);
       if (at !== undefined) {
         html = views.section({ index, at, section: await loadSection(index.sections[at]), lang, view });
         title = index.sections[at].title;
@@ -114,7 +114,7 @@ async function runSearch(index, query, mine) {
   const test = matcher(query);
   const named = [
     ...index.stories.filter((s) => test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/story/${s.id}`, title: s.title })),
-    ...index.sections.filter((s) => s.id[0] === "b" && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
+    ...index.sections.filter((s) => s.id[0] !== "g" && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
   ];
   const explained = explain(query, mine); // beside the search: the complete dictionary is large, the books do not wait for it
   try {
@@ -147,6 +147,9 @@ async function explain(query, mine) {
   }
 }
 
+// Offline, a large painting that was never opened is not there; the small one is.
+main.addEventListener("error", ({ target }) => { if (target.matches?.("img.painting") && !target.src.endsWith("-small.avif")) target.src = target.src.replace(".avif", "-small.avif"); }, true);
+
 document.addEventListener("click", async (event) => {
   if (event.target.closest("a[href^='#']")) rememberPlace();
   const button = event.target.closest("button, #skip");
@@ -161,7 +164,7 @@ document.addEventListener("click", async (event) => {
     $(`[data-view="${view}"]`)?.focus({ preventScroll: true });
   } else if (another) {
     const { stories } = await loadIndex(state.lang);
-    daily = stories[(stories.findIndex((s) => s.id === another) + 11) % stories.length]; // 11 and 48 have no common divisor: every one has its turn
+    daily = stories[(stories.findIndex((s) => s.id === another) + views.stride(11, stories.length)) % stories.length];
     $("#daily").innerHTML = views.dailyAdvice(daily, state.lang);
     $("[data-another]").focus({ preventScroll: true });
   } else if ("retry" in button.dataset) show();

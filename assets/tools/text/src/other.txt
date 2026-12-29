@@ -1,0 +1,36 @@
+# The tales in Saadi's other works. Each part: number of the text at Ganjoor | which of its paragraphs and half-lines, counted from 0 | Persian title | English title
+## o1
+77007 | 31-32 | شمع و صبح | The candle and the dawn
+77007 | 33-35 | بلبل و مور | The nightingale and the ant
+77008 | 17 | زانوی دردمند | The aching knee
+77008 | 18 | توبهٔ بندهٔ حبشی | The Abyssinian’s repentance
+77009 | 10 | بایزید و ندای نیم‌شب | Bayazid and the voice in the night
+77010 | 8 | نوح و خانهٔ دو در | Noah and the house with two doors
+77010 | 9 | ابراهیم ادهم و کاروانسرا | Ibrahim Adham and the inn
+77010 | 10 | تعمیر بام | Mending the roof
+77010 | 14-15 | سه وصیت عمر بن عبدالعزیز | Three counsels of Umar ibn Abd al-Aziz
+77011 | 8 | ابراهیم خواص و دختر پادشاه | Ibrahim Khawass and the king’s daughter
+77011 | 9 | مرغ و تیر | The bird and the arrow
+77011 | 10 | اشتر بازرگان و گاو عصار | The merchant’s camel and the oil-miller’s ox
+77011 | 12 | خواب جنید | Junayd in a dream
+77011 | 14 | برصیصای عابد | Barsisa the hermit
+## o2
+77002 | 5 | خرقهٔ شبانهٔ سلطان محمود | Sultan Mahmud’s cloak at night
+77002 | 7 | بهلول و خلیفه | Bahlul and the caliph
+77002 | 19 | زر یتیم | The orphan’s gold
+77002 | 29 | شبلی و شطرنج شاه | Shibli and the king’s chess
+77002 | 36 | خواب انوشیروان | Nushirvan in a dream
+77002 | 41 | ذوالنون و عامل ستمگر | Dhul-Nun and the cruel governor
+77002 | 44 | شکستن خمخانه | The broken wine cellar
+77003 | 10 | عامل راستکار و اسکندر | The honest official and Alexander
+77003 | 11 | امروز بترس | Fear today
+77003 | 12 | خیانت به یک دینار | One stolen dinar
+77003 | 19 | بازرگان و طبلهٔ جواهر | The merchant and the box of jewels
+77003 | 57 | زنجیر انوشیروان | Nushirvan’s chain of bells
+## o3
+28304 | 0-37 | پیر صدوپنجاه‌ساله | The man of a hundred and fifty
+28314 | 0-75 | شاه و حکیم | The king and the doctor
+## o4
+77006 | 1-42 | پنج پرسش صاحب‌دیوان | The vizier’s five questions
+77006 | 44 46-61 | سعدی و آباقا | Saadi and Abaqa Khan
+77006 | 63-74 | شمس‌الدین تازیکوی | Shams al-Din Tazikuy and the dates

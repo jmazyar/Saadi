@@ -1,7 +1,7 @@
 name: Publish
 
 # Started by hand from the Actions tab. It runs the tests, then publishes a new version:
-# a GitHub release with the offline ZIP, and the app on GitHub Pages
+# a GitHub release, and the app on GitHub Pages
 # (needs Settings → Pages → Source: GitHub Actions, once).
 on:
   workflow_dispatch:
@@ -153,16 +153,13 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: web/
-      - name: Create the release with the offline ZIP
+      - name: Create the release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ needs.plan.outputs.tag }}
           HEAD: ${{ needs.plan.outputs.head }}
         run: |
-          cp -r web offline
-          cp LICENSE README.md offline/
-          (cd offline && zip -q -r ../Saadi-web.zip .)
-          gh release create "$TAG" Saadi-web.zip --target "$HEAD" \
+          gh release create "$TAG" --target "$HEAD" \
             --title "Saadi $TAG" --notes-file .github/release-description.md --latest
 
   deploy:
