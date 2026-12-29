@@ -1,0 +1,13 @@
+{
+ "page": "raindrop-painted.webp",
+ "painted": true,
+ "crop": [
+  0,
+  0,
+  1024,
+  1530
+ ],
+ "panel": "tl",
+ "fresh": 0,
+ "border": "medallions"
+}

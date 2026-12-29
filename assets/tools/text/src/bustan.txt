@@ -1,0 +1,243 @@
+# Every poem of the Bustan: English title = the sections of the old English translation that belong to it, counted from 0.
+# The translation leaves many poems out. Those have no number.
+## b0
+In praise of God = P0
+In praise of the Prophet
+Why this book was written = P1
+In praise of King Abu Bakr = P2 0
+In praise of Prince Muhammad
+The man who rode a leopard
+## b1
+Nushirvan’s advice to his son = 1 2
+The stranger who became vizier = 3
+On sparing the weak
+The king in a plain coat = 4
+Darius and the herdsman = 5
+On hearing the oppressed
+The beggar under the arch
+The pearl in the king’s ring = 6
+King Tukla and the holy man = 7
+The Sultan of Rum weeps
+The cruel governor and the holy man
+On caring for the poor
+The famine in Damascus = 10
+The fire in Baghdad
+On justice and tyranny
+The two princes, just and unjust
+The peace of the poor = 8
+The skull that spoke
+On good and bad deeds
+The bully in the well = 11
+Hajjaj and the good man
+On kindness to one’s people
+The king’s illness and the prayer
+The world does not stay
+The dying lord of Egypt
+Qizil Arslan’s castle = 9
+Alp Arslan’s heir
+The king of Ghur and the villager
+Ma’mun and the slave girl
+The honest dervish and the tyrant
+The poor boxer and the skull
+Advice to one who will not hear
+On plans and war
+On caring for soldiers in peace
+On using tried men
+Keep the pen and the sword
+On caution with enemies
+On setting enemies against each other
+On leaving a door open to peace
+On an enemy who submits
+On keeping one’s plans secret
+## b2
+On giving while you can = 12
+On kindness to orphans = 23
+Abraham and the fire-worshipper
+Do good to good and bad alike
+The holy man and the trickster
+The miser’s generous son
+The dishonest baker = 13
+The pilgrim who was proud of his prayers
+The officer’s fast = 14
+The poor man who paid with himself = 15
+The thirsty dog = 16
+On the turns of fortune
+The beggar and the hard-hearted rich man = 17
+Shebli and the ant
+Win hearts with kindness
+The young man and his sheep
+The fox without legs = 18
+The host who gave only prayers = 19
+Hatim’s horse = 20
+Hatim and the man sent to kill him = 21
+Hatim’s daughter
+Hatim and the old man’s sugar
+The donkey in the mud
+The proud man and the blind beggar
+The lost child found at night
+The prince’s lost ruby
+The miser and his careless son
+The coin that saved a life
+Shade on the Day of Judgment
+The wasps in the roof = 22
+## b3
+The joy of those who love God = 24
+How strong human love is = 25
+The love of God
+The beggar who loved a prince
+The dancer and the candle = 26 27
+The beauty of Samarkand
+The thirsty man
+The beggar at the mosque door = 28
+Prayer without an answer = 29
+A father’s word in Nishapur
+The bride’s complaint
+The patient who loved his doctor
+The iron fist and the lion
+The two cousins
+Majnun is asked about Leyli
+Mahmud and Ayaz = 30
+The old man who crossed the sea on a prayer mat
+God and the world
+The village chief and the firefly = 31 32
+The robe of honour
+The patient lover
+On music and ecstasy
+The young flute player
+The moth is told to give up = 33
+The candle and the moth = 34
+## b4
+Made of dust = 35
+The raindrop = 36
+The young man who swept himself out = 37
+Bayazid and the ashes = 38 39
+Jesus, the holy man and the sinner
+The poor scholar and the judge = 40
+The prince of Ganja repents
+The honey seller = 41
+The wise man and the drunkard = 42
+The dog bite = 43
+The master and his rude servant = 44
+Ma’ruf and the sick guest = 45
+The rude beggar = 46
+King Saleh and the two poor men
+The proud student of the stars = 47
+The runaway servant’s soft answer = 49
+The barking in the ruin = 48
+Hatim who pretended to be deaf = 50
+The holy man of Tabriz and the thief
+Patience for a friend’s sake = 51
+Luqman taken for a slave = 52
+Junayd and the old dog
+The lute broken on a holy man’s head
+Patience under insults
+Ali is corrected
+Umar steps on a beggar’s foot
+The kind man in a dream
+Dhu’l-Nun and the drought
+## b5
+Fortune is God’s gift = 53
+The soldier of Isfahan = 54
+The archer of Ardabil
+The doctor and the villager = 55
+The donkey’s skull = 56
+The lost coin = 57
+The son and his father’s stick
+The poor man and his wife = 58
+The ugly face and the powder = 59
+The vulture and the kite = 60
+The weaver’s apprentice
+The young camel = 61
+On honesty and show = 62
+The child who pretended to fast
+The hypocrite falls from a ladder
+## b6
+Contentment makes rich = 63
+The ivory comb
+The greedy man before the king = 64
+The bitter medicine = 65
+The glutton in the palm tree = 66
+The Sufi’s two coins
+The sugar cane seller
+The gift of silk = 67
+Bread and onions = 68
+The cat who wanted more = 69
+The baby’s first teeth = 70
+The small house = 71
+The sheikh who became king = 72
+On patience in poverty = 73
+Ease after hardship
+## b7
+Rule yourself first = 74
+On the worth of silence = 75
+The king’s secret = 76
+The silent man of Egypt = 77
+The rude word and the torn collar = 78
+Azud and the singing birds
+The broken lute
+The man who joined a quarrel
+Silence and too many words
+Dawud and the drunken Sufi
+On speaking ill of others = 79 80 81
+The envious fellow student = 82
+Even Hajjaj must not be slandered
+A joke and an evil word
+The fast of a child = 83
+The Sufi who never fought = 84 85
+When it is allowed to speak of faults = 86
+The thief and the cheating grocer
+The tale-bearer = 87
+Fereydun and his wise vizier = 88
+On wives and husbands = 89
+The young husband complains
+On raising children = 90
+The party in my street
+On bad company
+The merchant and his servant
+Hippocrates and the dervish
+No one escapes people’s tongues
+Sa’di is corrected = 91
+## b8
+Every hair is a gift = 92
+The mother and the cradle = 93
+How the body is made
+The prince and the Greek doctor
+On thanking God for the world = 94
+On the weak and the healthy = 95
+King Tughril and the watchman = 96
+The thief and the beggar = 97
+The naked man’s complaint
+The blow and the gift = 98
+The wise donkey = 99
+The scholar and the drunkard = 100
+On cures and causes
+On God’s help
+The idol of Somnath = 101
+## b9
+Seventy years have gone = 102
+The old man among the young = 103
+The old man and the doctor
+Use your youth = 104
+Asleep in the desert = 105
+Grief for the dead = 106
+Jamshid’s silk shroud
+The golden brick = 107
+The two enemies
+The daughter who wiped away the dust
+The bird in the cage = 108
+The ring sold for a date = 109
+The man who raised a wolf = 110
+The cheat and the devil = 111
+The child lost in the crowd = 112
+The man who burned his harvest = 113
+Ashamed before a man, not before God
+Zuleikha covers her idol
+The clean cat
+The prisoners in Abyssinia
+The night prayer = 114
+The grave of a child
+## b10
+Raise your hands in prayer = 115
+The prayer of a man in need = 116
+The idol worshipper = 117
+The drunkard in the mosque

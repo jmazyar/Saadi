@@ -1,0 +1,599 @@
+## herdsman
+place: b1-5
+theme: justice
+colour: #2f5a3a
+verse: 10 15
+en.title: The king and the herdsman
+en.blurb: King Dara almost shoots a man who works for him, because he does not know his face.
+en.verse: “This is the rule of life for the great: you must know who each of those below you is. There is fear for a throne and a kingdom where the king’s wisdom is less than the shepherd’s.”
+en.advice: If people depend on you, know them. Whoever leads others must be able to tell a friend from an enemy.
+en.today: Learn the name of someone who often helps you and whom you hardly know.
+en.alt: King Dara sits on a spotted horse with his bow; the herdsman holds out his hands to him in a meadow full of horses
+fa.title: شاه و گله‌بان
+fa.blurb: دارا نزدیک است خدمتگزار خودش را با تیر بزند، چون چهره‌اش را نمی‌شناسد.
+fa.advice: اگر کسانی به تو وابسته‌اند، آنان را بشناس. راهبر باید دوست را از دشمن بازشناسد.
+fa.today: نام کسی را بپرس که بارها به تو کمک کرده و درست نمی‌شناسی‌اش.
+fa.alt: دارا با کمانش بر اسبی خال‌دار نشسته است و گله‌بان در چمنزاری پر از اسب دست‌هایش را به سوی او گشوده است
+On a hunting day King Dara was separated from his men. A man came running towards him. “This must be an enemy,” thought the king. “I shall stop him with an arrow from far away.” He drew his bow.
+“Lord of Iran!” cried the man. “May the evil eye be far from you! I am the one who looks after your horses. I am here in this meadow in your service.”
+The king’s heart grew calm again, and he laughed. “An angel helped you, foolish man. I had already drawn the string to my ear.”
+The herdsman laughed too. “One should not hide good advice from one’s master,” he said. “It is not wise when a king cannot tell an enemy from a friend. You have seen me many times and asked me about the horses and the pasture. Now I come to greet you with love, and you do not know me. I can pick out any one horse from a hundred thousand. I keep my herd with sense and care. Keep yours in the same way.”
+روز شکار، دارا از سپاهیانش جدا ماند. مردی دوان‌دوان به سویش آمد. شاه با خود گفت: «این باید دشمن باشد. از دور با تیر می‌زنمش.» و کمانش را کشید.
+مرد فریاد زد: «ای خداوند ایران، چشم بد از تو دور! من آنم که اسب‌های تو را پرورش می‌دهم. در این مرغزار به خدمت تو هستم.»
+دل شاه آرام گرفت و خندید: «سروش به یاری‌ات آمد، ای نادان. زه را تا گوشم کشیده بودم.»
+گله‌بان هم خندید و گفت: «نباید پند را از ولی‌نعمت پنهان کرد. خوب نیست که شاه دشمن را از دوست نشناسد. بارها مرا دیده‌ای و از اسب‌ها و چراگاه پرسیده‌ای. حالا با مهر به پیشوازت آمده‌ام و مرا نمی‌شناسی. من می‌توانم از صد هزار اسب هر کدام را که بخواهی بیرون بیاورم. من گله‌ام را با خرد نگه می‌دارم. تو هم گلهٔ خودت را همین‌گونه نگه دار.»
+
+## famine
+place: b1-13
+theme: kindness
+colour: #7a3a1c
+verse: 15 16
+en.title: The famine in Damascus
+en.blurb: A rich man has grown thin in a year of hunger, although he has plenty to eat.
+en.verse: “A man may stand on the shore, my friend, but he has no peace while his friends are drowning. It is not my own need that has made my face pale. The sorrow of the needy has made it so.”
+en.advice: To be safe is not enough while others go under. A healthy heart feels the hunger of others.
+en.today: Give something, even if it is small, to people who are in need.
+en.alt: Among bare trees Saadi meets a thin, richly dressed friend, who points to hungry people by the wall
+fa.title: قحطی در دمشق
+fa.blurb: در سال قحطی مردی توانگر لاغر شده است، با آن که نان فراوان دارد.
+fa.advice: تا دیگران غرق می‌شوند، در ساحل بودن بس نیست. دل سالم گرسنگی دیگران را حس می‌کند.
+fa.today: به نیازمندان چیزی ببخش، هرچند اندک.
+fa.alt: سعدی میان درختان خشک به دوستی لاغر و خوش‌جامه رسیده است که گرسنگانِ پای دیوار را نشان می‌دهد
+One year there was such a famine in Damascus that lovers forgot their love. No rain fell, and the old springs ran dry. The only water left was the tears of orphans. The trees stood bare as beggars. The locusts had eaten the gardens, and the people ate the locusts.
+In those days a friend came to meet Saadi. He was only skin and bones, although he was a man of rank with gold and property. “My good friend,” asked Saadi, “what trouble has come upon you?”
+“Where is your reason?” the other cried. “Do you not see how terrible things have become? No rain comes from the sky, and no cry of the poor reaches it.”
+“But you have nothing to fear,” said Saadi. “Others die because they have nothing. You have plenty. What does a duck care about the flood?” The man looked at him sadly, as a wise man looks at a fool. “How can I be happy,” he said, “when I see that the poor have not eaten? Every bite turns to poison in my mouth.”
+سالی در دمشق چنان قحطی شد که عاشقان عشق را فراموش کردند. باران نبارید و چشمه‌های کهن خشکید. آبی نماند جز اشک یتیمان. درخت‌ها چون درویشان برهنه بودند. ملخ باغ‌ها را خورده بود و مردم ملخ‌ها را.
+در آن روزها دوستی پیش سعدی آمد. تنها پوستی بر استخوانش مانده بود، با آن که مردی توانگر و بلندپایه بود. سعدی پرسید: «ای یار نیک‌خو، چه گرفتاری‌ای برایت پیش آمده؟»
+دوستش فریاد زد: «عقلت کجاست؟ نمی‌بینی سختی به کجا رسیده؟ نه بارانی از آسمان می‌آید و نه فریاد مردم به آسمان می‌رسد.»
+سعدی گفت: «تو که باکی نداری. دیگری از نداری می‌میرد و تو داری. مرغابی را از توفان چه باک؟» مرد رنجیده نگاهش کرد، چون نگاه دانا به نادان، و گفت: «چگونه شاد باشم وقتی می‌بینم درویش چیزی نخورده است؟ هر لقمه در دهانم زهر می‌شود.»
+
+## well
+place: b1-20
+theme: justice
+colour: #3a3a3a
+verse: 9 12
+en.title: The bully in the well
+en.blurb: A man who hurt everybody falls into a well and calls for help all night.
+en.verse: “If you do evil, do not hope for good. A tamarisk never bears grapes. When you scatter seed, expect only the fruit of that seed.”
+en.advice: We harvest what we sow. Whoever does evil should not hope for good.
+en.today: Put right one thing in which you were unfair to someone.
+en.alt: A strong man kneels under a plane tree and looks down a hole; deep in the rock below sits a man in chains
+fa.title: مردم‌آزار در چاه
+fa.blurb: مردی که همه را می‌آزرد در چاه می‌افتد و همهٔ شب کمک می‌خواهد.
+fa.advice: هر چه بکاریم همان را درو می‌کنیم. کسی که بد می‌کند نباید چشم نیکی داشته باشد.
+fa.today: یکی از بی‌انصافی‌هایی را که در حق کسی کرده‌ای جبران کن.
+fa.alt: مردی نیرومند زیر درخت چنار زانو زده و به درون چاه نگاه می‌کند؛ در تهِ چاه مردی زنجیرشده نشسته است
+There was an officer so cruel that even a lion was afraid of him. One day he fell into a well. The man who wished evil on others now met evil himself, and nobody was more helpless than he.
+All night he cried and moaned and could not sleep. At last someone came, threw a stone down on his head, and said: “Did you ever answer anyone’s cry, that you ask for help today?”
+“You sowed nothing but cruelty. Now see what you have harvested! Who will put balm on your wound, when so many hearts still suffer from the wounds you gave them? You dug pits in our way, and in the end you fell into one yourself.”
+Two kinds of people dig wells, says Saadi. One digs so that the thirsty can drink. The other digs so that people fall in.
+مأموری بود چنان ستمگر که شیر نر هم از او می‌ترسید. روزی در چاهی افتاد. کسی که بد مردم را می‌خواست حالا خودش بد دید و کسی بیچاره‌تر از او نبود.
+همهٔ شب ناله کرد و نخوابید. سرانجام کسی آمد، سنگی بر سرش زد و گفت: «تو هرگز به فریاد کسی رسیدی که امروز فریادرس می‌خواهی؟»
+«جز تخم نامردمی نکاشتی. ببین چه برداشتی! چه کسی بر زخم تو مرهم بگذارد، وقتی دل‌ها هنوز از زخم تو می‌نالند؟ سر راه ما چاه می‌کندی و سرانجام خودت در چاه افتادی.»
+سعدی می‌گوید دو گروه چاه می‌کنند. یکی می‌کند تا تشنه‌ای آب بنوشد و دیگری می‌کند تا مردم در آن بیفتند.
+
+## abraham
+place: b2-3
+theme: kindness
+colour: #8a4a1c
+verse: 16 17
+en.title: Abraham’s guest
+en.blurb: Abraham sends away an old man who prays to fire, and a voice from heaven speaks.
+en.verse: “I have given him food and life for a hundred years, and you could not bear him for a moment. If he bows down before the fire, why do you draw back your generous hand?”
+en.advice: Kindness does not ask what someone believes. God feeds all people, and we should not be harder than he is.
+en.today: Be friendly to someone who thinks or lives differently from you.
+en.alt: Two people sit on a carpet before a tent in the desert while a white-bearded old man comes riding up on a mule
+fa.title: مهمان ابراهیم
+fa.blurb: ابراهیم پیرمردی آتش‌پرست را می‌راند و سروشی از آسمان می‌رسد.
+fa.advice: مهربانی نمی‌پرسد کسی به چه باور دارد. خدا به همه روزی می‌دهد و ما نباید از او سخت‌گیرتر باشیم.
+fa.today: با کسی که جور دیگری می‌اندیشد یا زندگی می‌کند مهربان باش.
+fa.alt: دو نفر در بیابان جلوی چادر روی فرش نشسته‌اند و پیرمردی سپیدریش سوار بر استر از راه می‌رسد
+For a whole week no traveller had come to the guest house of Abraham, the friend of God. He was so kind that he did not like to eat in the morning unless some poor person came in from the road. So he went out and looked in every direction.
+In the desert he saw a man, all alone like a willow, his hair white with age. Abraham greeted him warmly. “Light of my eyes,” he said, “do me the kindness of sharing my bread and salt.” The old man said yes, and the servants gave him a place of honour.
+They all began the meal in the name of God, but the old man said nothing. “You are old,” said Abraham. “Should you not name the Lord when you eat his bread?” “I do not follow that way,” answered the guest. “I never heard it from my old master, who prays to fire.” Then Abraham knew that he was a fire-worshipper, and he drove him away with contempt, because to the pure an unbeliever was unclean.
+An angel came down from God with stern words: “Abraham, for a hundred years I have given him his bread and his life, and you found him too much for one moment!”
+یک هفته بود که رهگذری به مهمانسرای ابراهیم خلیل نیامده بود. او چنان مهربان بود که صبح چیزی نمی‌خورد، مگر آن که بینوایی از راه برسد. پس بیرون رفت و به هر سو نگاه کرد.
+در بیابان مردی را دید، تنها چون درخت بید، با مویی سپید از پیری. به گرمی خوشامد گفت: «ای نور چشمم، بزرگواری کن و نان و نمک مرا بپذیر.» پیرمرد پذیرفت و خدمتکاران او را با احترام نشاندند.
+همه به نام خدا آغاز به خوردن کردند و پیرمرد چیزی نگفت. ابراهیم گفت: «تو سالخورده‌ای. نباید وقتی روزی می‌خوری نام خداوندِ روزی را ببری؟» گفت: «این راه من نیست. از پیر آتش‌پرستم چنین چیزی نشنیده‌ام.» ابراهیم دانست که او آتش‌پرست است و به خواری او را راند، چون بی‌ایمان در چشم پاکان پلید بود.
+سروشی از سوی خدا آمد و سرزنش‌کنان گفت: «ای ابراهیم، من صد سال به او روزی و جان دادم و تو یک دم تابش را نیاوردی!»
+
+## dog
+place: b2-11
+theme: kindness
+colour: #6b4a1c
+verse: 5 8
+en.title: The thirsty dog
+en.blurb: A man makes a bucket out of his hat and a rope out of his turban.
+en.verse: “Kindness was not lost on a dog. How could it be lost on a good human being? Everyone carries a load according to his strength. To an ant, a locust’s leg is heavy.”
+en.advice: No kindness is too small, and no creature is too low for it. Help with what you have at hand.
+en.today: Do something good for an animal, a plant or a stranger.
+en.alt: Beside a well in the desert a man gives a thirsty dog water; his white turban is the rope
+fa.title: سگ تشنه
+fa.blurb: مردی کلاهش را دلو می‌کند و دستارش را ریسمان.
+fa.advice: هیچ مهربانی‌ای کوچک نیست و هیچ جانداری آن‌قدر خوار نیست که سزاوارش نباشد. با هر چه در دست داری کمک کن.
+fa.today: برای جانوری، گیاهی یا رهگذری ناشناس کار خوبی انجام بده.
+fa.alt: مردی در بیابان کنار چاهی به سگی تشنه آب می‌دهد و دستار سفیدش ریسمان شده است
+In the desert a man found a dog that was dying of thirst. There was hardly any life left in it.
+There was a well, but nothing to draw water with. So the good man used his cap as a bucket and tied his turban to it for a rope. He rolled up his sleeves, set to work, and gave the weak animal a little water.
+The Prophet told people about this man, and said that God had forgiven him his sins.
+Do as much good as your hand can do, says Saadi. A small coin that you earned with your own hands is worth more than a heap of gold given out of a treasury.
+مردی در بیابان سگی را یافت که از تشنگی در حال مرگ بود و رمقی در تنش نمانده بود.
+چاهی بود، اما چیزی برای کشیدن آب نبود. مرد نیک کلاهش را دلو کرد و دستارش را چون ریسمان به آن بست. آستین بالا زد و به سگ ناتوان کمی آب داد.
+پیامبر از این مرد خبر داد و گفت خدا گناهانش را بخشید.
+سعدی می‌گوید هر چه از دستت برمی‌آید نیکی کن. سکه‌ای کوچک که با رنج دست خود به دست آورده‌ای، از بخشیدن گنجی از زر باارزش‌تر است.
+
+## fox
+place: b2-17
+theme: effort
+colour: #1f5a3a
+verse: 10 11 14
+en.title: The lion and the fox without legs
+en.blurb: A man sees how a helpless fox is fed, and decides to sit down and wait too.
+en.verse: “Go, be a tearing lion, you pretender! Do not throw yourself down like a lame fox. Work so that something is left over from you, as from a lion. Why be like a fox, fed on leavings? Eat by the strength of your own arm as long as you can, for your effort will be weighed in your own scale.”
+en.advice: Trust in God is no excuse for doing nothing. Be the one who feeds others, not the one who waits to be fed.
+en.today: Do yourself what you have been waiting for others to do.
+en.alt: A lion brings down a black bull among blue hills and flowering trees while a small fox crouches below and waits
+fa.title: شیر و روباهِ بی‌دست‌وپا
+fa.blurb: مردی می‌بیند روباهی ناتوان چگونه سیر می‌شود و او هم می‌نشیند و منتظر می‌ماند.
+fa.advice: توکل بهانهٔ بیکاری نیست. کسی باش که به دیگران نان می‌رساند، نه کسی که منتظر نان دیگران است.
+fa.today: کاری را که منتظری دیگران بکنند خودت انجام بده.
+fa.alt: شیری در میان تپه‌های آبی و درختان پرشکوفه گاو سیاهی را بر زمین زده و روباه کوچکی پایین‌تر نشسته و منتظر است
+A man saw a fox that had no use of its legs. He wondered at the ways of God. “How does it stay alive?” he asked himself. “How does it find food without legs?”
+Just then a lion came with a jackal in its claws. The lion ate, and the fox filled its stomach with what was left. The next day it happened again. God had sent the fox its daily bread.
+The man’s eyes were opened, or so he thought. “From now on I shall sit in a corner like an ant,” he said. “Even elephants do not get their food by strength.” He put his chin on his chest and waited for his bread to come from the unseen.
+Nobody looked after him, neither stranger nor friend. He became so thin that he was only veins, bones and skin, like a harp. When he was almost fainting, a voice came to him from the wall of the prayer niche: “Go, be a lion, you pretender, and not a lame fox! Take the hand of the old and the poor. Do not throw yourself down and cry: take my hand!”
+مردی روباهی دید که دست و پا نداشت. در کار خدا ماند و با خود گفت: «این چگونه زنده است؟ بی دست و پا از کجا می‌خورد؟»
+در همین فکر بود که شیری با شغالی در چنگ رسید. شیر آن را خورد و روباه از آنچه مانده بود سیر شد. روز دیگر باز همین پیش آمد و خدا روزی روباه را رساند.
+مرد گمان کرد چشمش باز شده است. گفت: «از این پس مثل مور در گوشه‌ای می‌نشینم. پیل‌ها هم روزی‌شان را به زور نخورده‌اند.» سر در گریبان فرو برد و منتظر ماند که روزی از غیب برسد.
+نه بیگانه غمش را خورد و نه دوست. چنان لاغر شد که چون چنگ رگ و استخوان و پوستی از او ماند. وقتی از ناتوانی نزدیک بود از هوش برود، از دیوار محراب آوازی شنید: «برو شیر باش، ای دغل، نه روباه شل! دست درویش پیر را بگیر، نه آن که خود را بیندازی و بگویی دستم را بگیرید.»
+
+## hatim
+place: b2-19
+theme: kindness
+colour: #7c1f2c
+verse: 20 21
+en.title: Hatim’s horse
+en.blurb: The Sultan of Rum tests Hatim by asking for his famous horse. The request comes too late.
+en.verse: “I did not think it right, by my own custom, that a guest should sleep with a heart wounded by hunger. What I need is a good name in the world. Let the famous horse be gone.”
+en.advice: A guest is worth more than the finest thing we own. A good name lasts when the famous horse is gone.
+en.today: Offer something of yours before anyone has to ask for it.
+en.alt: On a rainy night Hatim serves his guests in a tent, and an empty bridle hangs beside an old servant
+fa.title: اسب حاتم
+fa.blurb: سلطان روم برای آزمودن حاتم اسب نامدارش را می‌خواهد. این خواهش دیر می‌رسد.
+fa.advice: مهمان از بهترین چیزی که داریم باارزش‌تر است. اسب نامدار می‌رود و نام نیک می‌ماند.
+fa.today: پیش از آن که کسی بخواهد، چیزی از خودت به او پیشنهاد کن.
+fa.alt: در شبی بارانی حاتم در خیمه از مهمانانش پذیرایی می‌کند و لگامی خالی کنار خدمتکاری پیر آویخته است
+Hatim Tai had a black horse as fast as smoke. It ran like a flood over the plains, and the wind was left behind like dust. People told the Sultan of Rum: “No man is as generous as Hatim, and no horse is like his.”
+“A claim without proof is worth nothing,” the Sultan told his vizier. “I shall ask Hatim for that horse. If he gives it, I shall know that he is truly great. If he refuses, his fame is the sound of an empty drum.” He sent a wise messenger with ten men.
+They reached Hatim’s camp in pouring rain. He spread a table for them, killed a horse to feed them, and filled their laps with sugar and their hands with gold. The next day the messenger told him what the Sultan wanted.
+Hatim was beside himself and bit his hand with sorrow. “Good man, why did you not tell me this before? That swift horse is what I roasted for you last night! In the rain and the flood nobody could reach my herds, and no other horse stood at my door. How could I let my guests go to sleep hungry?” Then he gave them money, robes and other horses. When the Sultan heard of it, he praised Hatim a thousand times. Good character, says Saadi, is born in a person and cannot be acquired.
+حاتم طایی اسبی سیاه داشت، تند چون دود. مانند سیل از دشت‌ها می‌گذشت و باد چون گرد از پی‌اش جا می‌ماند. به سلطان روم گفتند: «هیچ‌کس در بخشندگی چون حاتم نیست و هیچ اسبی چون اسب او نیست.»
+سلطان به وزیرش گفت: «ادعای بی‌گواه ارزشی ندارد. آن اسب را از حاتم می‌خواهم. اگر داد، می‌دانم بزرگ است. اگر نداد، آوازه‌اش بانگ طبل توخالی است.» و فرستاده‌ای دانا را با ده مرد روانه کرد.
+زیر باران تند به خیمه‌گاه حاتم رسیدند. حاتم سفره انداخت، اسبی کشت تا سیرشان کند و دامنشان را از شکر و دستشان را از زر پر کرد. روز دیگر فرستاده گفت سلطان چه می‌خواهد.
+حاتم پریشان شد و از حسرت دستش را گزید: «ای مرد نیک‌نام، چرا پیش از این نگفتی؟ من آن اسب بادپا را دیشب برای شما کباب کردم! در باران و سیل نمی‌شد به چراگاه رسید و جز آن اسبی بر در خیمه‌ام نبود. چگونه می‌گذاشتم مهمانم گرسنه بخوابد؟» سپس به آنان پول و جامه و اسب‌های دیگر داد. وقتی سلطان شنید، هزار آفرین بر او گفت. سعدی می‌گوید خوی نیک در سرشت آدمی است و به دست آوردنی نیست.
+
+## candle
+place: b3-25
+theme: love
+colour: #1c1c4a
+verse: 6 7
+en.title: The candle and the moth
+en.blurb: A moth asks the candle why it weeps. The candle answers with a story of its own.
+en.verse: “You run away, untried, before a single flame. I stand here until I am wholly burned. If the fire of love has burned your wing, look at me: it has burned me from head to foot.”
+en.advice: Whoever wants to love must burn to the end and give up his own wishes. Only death frees him from the burning.
+en.today: Give up one wish of your own today for someone you love.
+en.alt: At night a moth flies close to the flame of a tall candle, and a wakeful old man on a carpet listens
+fa.title: شمع و پروانه
+fa.blurb: پروانه از شمع می‌پرسد چرا گریه می‌کند و شمع سرگذشت خودش را می‌گوید.
+fa.advice: کسی که عاشقی می‌خواهد باید تا پایان بسوزد و از خواست خود دست بشوید. تنها مرگ او را از سوختن می‌رهاند.
+fa.today: امروز برای کسی که دوستش داری از یک خواست خودت بگذر.
+fa.alt: شب است و پروانه‌ای نزدیک شعلهٔ شمعی بلند پر می‌زند و پیرمردی بیدار بر قالی گوش می‌دهد
+“I remember a night when I could not sleep,” says Saadi. “I heard the moth say to the candle: ‘I am a lover. If I burn, that is right. But why do you weep and burn?’”
+“My poor friend,” said the candle, “my sweet companion, the honey, has gone from me.” In those days candles were made of beeswax. “Since that sweetness left me, there has been fire on my head, as there was in the heart of Farhad when he lost Shirin.”
+While it spoke, a flood of tears ran down its yellow cheeks. “Love is not your business,” it told the moth. “You have neither the patience nor the strength to stand. You flee from one small flame. I stay until I am burned to the end.”
+The night was not yet over when someone with a lovely face put the candle out. The smoke rose from its head, and it said: “This is how love ends, my child.” Do not weep at the grave of one whom the beloved has killed, says Saadi. Be glad, for he has been accepted.
+سعدی می‌گوید: «شبی را به یاد دارم که خوابم نبرد. شنیدم پروانه به شمع می‌گفت: من عاشقم و اگر بسوزم رواست. تو چرا گریه می‌کنی و می‌سوزی؟»
+شمع گفت: «ای یار بیچارهٔ من، یار شیرینم، عسل، از من جدا شد.» آن روزها شمع را از موم زنبور می‌ساختند. «از وقتی آن شیرینی از من رفت، مثل فرهاد که شیرین را از دست داد، آتش بر سر دارم.»
+همچنان که می‌گفت، سیل اشک بر رخسار زردش می‌دوید. به پروانه گفت: «عشق کار تو نیست. نه صبر داری و نه توان ایستادن. تو از یک شعله می‌گریزی و من می‌مانم تا یکسره بسوزم.»
+هنوز شب به پایان نرسیده بود که پری‌چهره‌ای شمع را خاموش کرد. دود از سرش برخاست و گفت: «پایان عشق این است، ای پسر.» سعدی می‌گوید بر گور کسی که کشتهٔ دوست است گریه مکن. شاد باش، که دوست او را پذیرفته است.
+
+## raindrop
+place: b4-2
+theme: humility
+colour: #14505a
+verse: 4 5
+en.title: The raindrop and the sea
+en.blurb: A raindrop is ashamed of being so small, and becomes a pearl.
+en.verse: “It became high because it made itself low. It knocked at the door of nothingness until it came to be. The wise are humble: the branch full of fruit bends its head to the ground.”
+en.advice: Those who know how small they are can grow. A branch full of fruit hangs low.
+en.today: Say “I do not know” or “I was wrong” once today, when it is true.
+en.alt: A raindrop falls from curling clouds towards the sea, where an open shell holds a shining pearl
+fa.title: قطرهٔ باران و دریا
+fa.blurb: قطره‌ای باران از کوچکی خود شرمنده می‌شود و مرواریدی می‌گردد.
+fa.advice: کسی که می‌داند چه کوچک است می‌تواند بزرگ شود. شاخهٔ پربار سر به زیر دارد.
+fa.today: امروز یک بار، آنجا که درست است، بگو «نمی‌دانم» یا «اشتباه کردم».
+fa.alt: قطره‌ای باران از ابرهای پیچان به سوی دریا می‌چکد و در صدفی گشوده مرواریدی می‌درخشد
+A drop of rain fell from a cloud. When it saw how wide the sea was, it felt ashamed.
+“Where the sea is, what am I?” it said. “If the sea exists, then truly I do not.”
+Because it looked at itself with such humble eyes, a shell took it into its arms and cared for it with all its heart.
+In time heaven raised it so high that it became a famous pearl, fit for a king.
+قطره‌ای باران از ابری چکید. وقتی پهنای دریا را دید شرمنده شد.
+گفت: «جایی که دریاست من کیستم؟ اگر او هست، به‌راستی من نیستم.»
+چون خود را با چشم فروتنی دید، صدفی او را در آغوش گرفت و به جان پرورد.
+سرانجام روزگار او را به جایی رساند که مرواریدی نامدار شد، سزاوار شاهان.
+
+## ashes
+place: b4-4
+theme: humility
+colour: #4a4a5a
+verse: 5 6
+en.title: A bowl of ashes
+en.blurb: On a feast morning someone empties a bowl of ashes over a holy man’s head.
+en.verse: “Greatness is not in fame and words. Height is not in claims and conceit. Humility lifts up your head to honour, and pride throws you into the dust.”
+en.advice: Humility lifts you up, and pride throws you into the dust. Do not look for God in someone who sees only himself.
+en.today: When someone does you a small wrong today, do not make a sour face.
+en.alt: A woman empties a bowl of ashes from a window onto the turban of a holy man, who stands calmly in the doorway below
+fa.title: تشتی خاکستر
+fa.blurb: صبح عید از خانه‌ای تشتی خاکستر بر سر بایزید می‌ریزند.
+fa.advice: فروتنی تو را سربلند می‌کند و تکبر به خاکت می‌اندازد. خدابینی را از آدم خودبین مخواه.
+fa.today: امروز اگر کسی کمی تو را رنجاند، روی در هم نکش.
+fa.alt: زنی از پنجره کاسه‌ای خاکستر را بر دستار پارسایی می‌ریزد که آرام در درگاهِ پایین ایستاده است
+It was early on a feast morning. Bayazid, the great holy man, came out of the bath house, clean and fresh.
+From one of the houses somebody emptied a bowl of ashes without looking, and all of it fell on his head. His turban and his hair were covered with it.
+Bayazid was not angry. He passed his hands over his face, as people do when they give thanks. “My soul,” he said, “I deserve the fire. Should I make a sour face because of a few ashes?”
+سحرگاه عید بود. بایزید، پارسای بزرگ، پاکیزه از گرمابه بیرون آمد.
+از خانه‌ای کسی بی‌خبر تشتی خاکستر بیرون ریخت و همه بر سر او فرود آمد. دستار و مویش پر از خاکستر شد.
+بایزید خشمگین نشد. به شکرانه دست بر چهره‌اش کشید و گفت: «ای نفس، من سزاوار آتشم. از کمی خاکستر روی در هم بکشم؟»
+
+## dog-bite
+place: b4-10
+theme: humility
+colour: #5a3a2a
+verse: 5 6
+en.title: The dog bite
+en.blurb: A little girl asks her father why he did not bite the dog back.
+en.verse: “Even if a sword strikes my head, I could never put my teeth into the leg of a dog. One can be bad to bad people, but a human being cannot act like a dog.”
+en.advice: One can be hard on bad people, but a human being must not act like a dog.
+en.today: Answer one rude word with a calm one.
+en.alt: Before a tent a little girl scolds her father, who laughs although his leg is bandaged; the dog slinks away
+fa.title: سگی که پا را گزید
+fa.blurb: دخترکی از پدرش می‌پرسد چرا سگ را گاز نگرفته است.
+fa.advice: با ناکسان می‌توان تندی کرد، اما آدمی نباید مثل سگ رفتار کند.
+fa.today: یک سخن تند را با آرامش پاسخ بده.
+fa.alt: پیش خیمه دخترکی پدرش را سرزنش می‌کند و پدر با پای بسته می‌خندد؛ سگ در دوردست می‌گریزد
+A dog bit the leg of a man who lived in the desert. It bit so hard that poison dripped from its teeth, and the poor man could not sleep that night for pain.
+He had a little daughter. She was angry with him and scolded him: “Father, did you not have teeth too?”
+The unhappy man had been weeping. Now he had to laugh. “My dear little one,” he said, “I was stronger than the dog. But I was sorry for my own mouth and teeth.”
+سگی پای مردی بیابان‌نشین را گزید. چنان خشمگین گزید که زهر از دندانش می‌چکید و بیچاره آن شب از درد نخوابید.
+دختر کوچکی داشت. دختر بر او خشم گرفت و گفت: «پدر، مگر تو دندان نداشتی؟»
+مرد که گریه کرده بود به خنده افتاد و گفت: «دلبندم، من از سگ نیرومندتر بودم، اما دریغم آمد از دهان و دندان خودم.»
+
+## full-vessel
+place: b4-15
+theme: humility
+colour: #1a2a5a
+verse: 4 5
+en.title: The full jug
+en.blurb: A proud student of the stars travels far to a great teacher, and learns nothing.
+en.verse: “You think that you are full of wisdom. How can a jug that is full take in any more? You are full of claims, and so you leave empty. Come empty, and you will be filled with meaning.”
+en.advice: Nobody can teach a person who already knows everything. Come with an empty jug.
+en.today: Listen to someone today without thinking about your answer.
+en.alt: An old astronomer points to a jug that runs over, and a proud young man looks away
+fa.title: کوزهٔ پُر
+fa.blurb: جوانی مغرور که کمی ستاره‌شناسی می‌داند نزد استادی بزرگ می‌رود و چیزی نمی‌آموزد.
+fa.advice: به کسی که همه چیز را می‌داند نمی‌توان چیزی آموخت. با کوزهٔ خالی بیا.
+fa.today: امروز به حرف کسی گوش بده بی آن که در فکر پاسخ باشی.
+fa.alt: ستاره‌شناسی پیر کوزه‌ای لبریز را نشان می‌دهد و جوانی مغرور سر بالا گرفته است
+A man knew a little about the stars, but his head was drunk with pride. He came from far away to Kushyar, the great astronomer. His heart was full of eagerness, and his head was full of himself.
+The wise man turned his eyes away from him and did not teach him a single letter.
+When he had learned nothing and was ready to go home, Kushyar spoke to him at last: “You believe that you are full of knowledge. A jug that is already full cannot hold anything more.”
+مردی کمی از ستاره‌شناسی می‌دانست، اما سرش از غرور مست بود. از راه دور نزد کوشیار، ستاره‌شناس بزرگ، آمد. دلش پر از شوق بود و سرش پر از خودبینی.
+دانا به او نگاه نکرد و یک حرف هم به او نیاموخت.
+وقتی بی‌بهره آمادهٔ بازگشت شد، کوشیار گفت: «تو گمان می‌کنی پر از دانشی. ظرفی که پر است دیگر چگونه پر شود؟»
+
+## luqman
+place: b4-21
+theme: justice
+colour: #5a2a1c
+verse: 10 11
+en.title: Luqman the wise, taken for a slave
+en.blurb: For a whole year a man makes the wise Luqman work in the clay, by mistake.
+en.verse: “Whoever has never suffered under the great does not feel for the weak and small. If the words of those above you seem hard to you, do not be harsh to those below you.”
+en.advice: Remember how it felt to be treated badly, and never treat others in that way.
+en.today: Be especially polite today to someone who is serving you.
+en.alt: A dark-skinned man carries a tray of clay among the workers who are building a house
+fa.title: لقمان حکیم به جای برده
+fa.blurb: مردی یک سال تمام لقمان حکیم را به اشتباه به کار گِل می‌گیرد.
+fa.advice: به یاد داشته باش بدرفتاری دیدن چه حالی دارد و هرگز با دیگران چنین مکن.
+fa.today: امروز با کسی که به تو خدمت می‌کند بیش از همیشه مؤدب باش.
+fa.alt: مردی سیه‌چرده در میان کارگرانی که خانه‌ای می‌سازند تغاری گِل می‌برد
+Luqman the wise was dark of skin, and he did not care for soft living. A man took him for his own runaway slave and put him to work in the mud. Luqman bore the harsh words and the blows, and in one year he built him a house.
+Then the slave who had run away came back. The man was terrified. He fell at Luqman’s feet and begged his pardon. Luqman laughed. “What use is that? For a year your cruelty has turned my heart to blood. How can I drive that out in one hour?”
+“But I forgive you, good man. What you gained did me no harm. You have your house, and I have more wisdom than before.”
+“I too have a slave, and sometimes I give him hard work. I shall never hurt him again, when I remember how hard it was in the mud.”
+لقمان حکیم سیه‌چرده بود و تن‌پرور نبود. مردی او را به جای بردهٔ گریختهٔ خود گرفت و به کار گِل گماشت. لقمان درشتی و ستم او را تاب آورد و در یک سال خانه‌ای برایش ساخت.
+آن‌گاه بردهٔ گریخته بازگشت. مرد هراسان شد، به پای لقمان افتاد و پوزش خواست. لقمان خندید: «پوزش چه سود دارد؟ یک سال از ستم تو جگرم خون شد. چگونه در یک ساعت از دل بیرونش کنم؟»
+«اما می‌بخشمت، ای نیک‌مرد. سود تو به من زیانی نرساند. تو خانه‌ات را داری و من حکمت بیشتری آموختم.»
+«من هم غلامی دارم که گاهی کار سخت به او می‌گویم. دیگر هرگز او را نمی‌آزارم، وقتی سختی کار گِل را به یاد می‌آورم.»
+
+## cat
+place: b6-10
+theme: contentment
+colour: #6a4a2a
+verse: 3 4
+en.title: The cat who wanted more
+en.blurb: An old woman’s cat goes to dine at the prince’s house.
+en.verse: “If I escape from the hand of this archer, I shall stay with the mice and the old woman’s ruin. Honey, my dear, is not worth the pain of the sting. It is better to be content with your own syrup.”
+en.advice: Honey is not worth the pain of the sting. God is not pleased with someone who is not content with the share that God gave him.
+en.today: Enjoy something simple at home that you usually do not notice.
+en.alt: A striped cat runs from the palace archers towards an old woman who opens her arms at the door of her hut
+fa.title: گربه‌ای که بیشتر می‌خواست
+fa.blurb: گربهٔ پیرزنی به مهمانسرای امیر می‌رود.
+fa.advice: عسل به زخم نیش نمی‌ارزد. خدا از بنده‌ای که به قسمت خود راضی نیست خشنود نیست.
+fa.today: از چیز ساده‌ای در خانه‌ات که همیشه نادیده می‌ماند لذت ببر.
+fa.alt: گربه‌ای راه‌راه از تیراندازان کاخ به سوی پیرزنی می‌گریزد که دم کلبه‌اش آغوش گشوده است
+A cat lived in the house of an old woman. Life was poor there, and the cat was in a sad state.
+So it ran off to the guest house of the prince, where the tables were full. But the sultan’s guards shot at it with their arrows.
+Blood dripped from its bones as it ran for its life. “If I get away from this archer,” it said, “then the mice and the old woman’s tumbledown house are good enough for me!”
+گربه‌ای در خانهٔ پیرزنی زندگی می‌کرد. آنجا روزگار سخت می‌گذشت و گربه حال بدی داشت.
+پس به مهمانسرای امیر دوید که سفره‌هایش رنگین بود. اما غلامان سلطان با تیر زدندش.
+خون از استخوانش می‌چکید و از ترس جان می‌دوید و می‌گفت: «اگر از دست این تیرزن جان به در ببرم، موش و ویرانهٔ پیرزن برایم بس است!»
+
+## secret
+place: b7-3
+theme: speech
+colour: #3a1c4a
+verse: 6 7
+en.title: The king’s secret
+en.blurb: King Takash tells his slaves a secret, and in a day the whole world knows it.
+en.verse: “Leave your jewels with the treasurers, but guard your secret yourself. Until you speak a word, you have power over it. Once it is spoken, it has power over you.”
+en.advice: Do not tell your secret to anyone. Once a word is spoken, it has power over you.
+en.today: If you are about to say something that not everyone should know, keep it to yourself today.
+en.alt: A king sits on his carpet while an executioner holds a kneeling man who looks up and pleads
+fa.title: راز شاه
+fa.blurb: تَکِش رازی به غلامانش می‌گوید و یک‌روزه همهٔ جهان آن را می‌داند.
+fa.advice: رازت را به هیچ‌کس مگو. سخن وقتی گفته شد، بر تو چیره می‌شود.
+fa.today: امروز اگر خواستی چیزی بگویی که نباید همه بدانند، آن را پیش خودت نگه دار.
+fa.alt: پادشاه بر فرش نشسته و جلاد مردی را گرفته که زانو زده و با التماس سر بلند کرده است
+King Takash told his slaves a secret. “This must not be repeated to anyone,” he said.
+For a year it stayed in their hearts before it came to their lips. Then in a single day it spread through the whole world.
+The king ordered the executioner to cut off their heads without mercy. One of the slaves begged for pardon. “Do not kill us,” he said. “The fault began with you.”
+“You did not close it at first, when it was only a spring. What use is it to build a dam now that it has become a flood? Do not tell the secret of your heart to anyone, for he will surely tell it to everyone.”
+تَکِش رازی به غلامانش گفت و سفارش کرد: «این را نباید به کسی بازگویید.»
+یک سال کشید تا راز از دلشان به زبانشان آمد. آن‌گاه در یک روز در همهٔ جهان پخش شد.
+شاه به جلاد فرمود بی‌دریغ سرشان را بزند. یکی از غلامان زنهار خواست و گفت: «ما را مکش که این گناه از تو آغاز شد.»
+«تو در آغاز که چشمه‌ای بیش نبود آن را نبستی. حالا که سیل شده بستنش چه سود دارد؟ راز دلت را به کسی مگو، که او بی‌گمان به همه خواهد گفت.»
+
+## cradle
+place: b8-2
+theme: gratitude
+colour: #5a2a52
+verse: 2 4
+en.title: The mother and the cradle
+en.blurb: A son will not listen to his mother, so she brings him his old cradle.
+en.verse: “Were you not crying, helpless and small, so that I could not sleep at night because of you? You are the one who was troubled by a single fly, and today you are a leader and strong.”
+en.advice: Do not forget who sat awake for you when you could not even drive away a fly. Your strength will not stay: in the grave you will be just as weak again.
+en.today: Thank someone for a thing that they did for you long ago.
+en.alt: A mother points to an empty painted cradle, and her tall son looks down at it, a hand on his heart
+fa.title: مادر و گهواره
+fa.blurb: پسری به سخن مادرش گوش نمی‌دهد و مادر گهوارهٔ کودکی‌اش را پیش او می‌آورد.
+fa.advice: فراموش نکن وقتی نمی‌توانستی مگسی را برانی چه کسی برایت بیدار ماند. این نیرو نمی‌ماند و در گور باز همان‌قدر ناتوان می‌شوی.
+fa.today: از کسی برای کاری که سال‌ها پیش برایت کرده تشکر کن.
+fa.alt: مادری گهواره‌ای خالی و رنگین را نشان می‌دهد و پسر بلندبالایش دست بر دل به آن می‌نگرد
+A young man would not listen to his mother, and her aching heart burned like fire.
+When nothing helped, she brought him his old cradle. “You whose love is weak and who have forgotten the past,” she said, “were you not once small, weeping and helpless? How many nights I did not sleep because of you!”
+“In this cradle you had no strength at all. You could not even drive a fly away from yourself. And now you are a leader and proud of your strong arm.”
+“One day you will lie in the grave and be just as weak again. Then you will not be able to keep off an ant.”
+جوانی از سخن مادرش سر پیچید و دل دردمند مادر چون آتش سوخت.
+مادر که بیچاره شد، گهوارهٔ کودکی‌اش را پیش او آورد و گفت: «ای سست‌مهرِ فراموشکار، مگر روزی کوچک و گریان و درمانده نبودی؟ چه شب‌ها که از دست تو نخوابیدم!»
+«در این گهواره هیچ نیرویی نداشتی. نمی‌توانستی مگسی را از خودت برانی. حالا سالار شده‌ای و به زور بازویت می‌نازی.»
+«روزی در گور باز همان‌قدر ناتوان می‌شوی و نمی‌توانی موری را از خودت دور کنی.»
+
+## watchman
+place: b8-7
+theme: justice
+colour: #1a2a4a
+verse: 11 17
+en.title: The watchman in the snow
+en.blurb: King Tughril promises his fur coat to a freezing watchman, goes inside and forgets.
+en.verse: “Your night goes by in pleasure and joy. What do you know of how the night goes by for us? A great camel carries you. What do you know of the one on foot, who suffers bitterly?”
+en.advice: A forgotten promise hurts more than none. When you are warm, think of those who stand in the cold.
+en.today: Do the thing that you promised to someone and forgot.
+en.alt: At night a man in a doorway holds his arms close to his chest, and a guard with a mace and a candle looks up at him
+fa.title: پاسبان در برف
+fa.blurb: طُغرل به پاسبانی یخ‌زده پوستینش را وعده می‌دهد، به درون می‌رود و فراموش می‌کند.
+fa.advice: وعدهٔ فراموش‌شده از وعده ندادن دردناک‌تر است. وقتی جایت گرم است، به یاد کسانی باش که در سرما ایستاده‌اند.
+fa.today: قولی را که به کسی داده‌ای و از یادت رفته امروز انجام بده.
+fa.alt: شب است و مردی در آستانهٔ در دست‌ها را به سینه فشرده و نگهبانی با گرز و شمع به او می‌نگرد
+One night in late autumn King Tughril passed a watchman, a man from India. Snow and rain were falling, and the poor man trembled like a star.
+The king’s heart was moved. “You shall have my fur coat,” he said. “Wait a moment at the edge of the roof. I shall send it out to you with a servant.” Then a cold wind blew, and the king went into his palace.
+Among his servants there was a Turkish page with a lovely face, to whom his heart was a little drawn. The sight of him pleased the king so much that he forgot the watchman altogether. The man had heard of a fur coat, but it never reached his shoulders. Was the cold not enough for him, that he had to suffer from waiting too?
+In the morning, when the king had slept without a care, the watchman said: “Perhaps you forgot the unlucky one, when your own luck was so good. Your night passed in joy. How should you know how ours passed?”
+شبی در پایان پاییز طُغرل از کنار پاسبانی هندی گذشت. برف و باران می‌بارید و بیچاره چون ستاره‌ای می‌لرزید.
+دل شاه به رحم آمد و گفت: «پوستینم را به تو می‌دهم. کمی کنار بام منتظر باش تا با غلامی بیرون بفرستم.» در همین هنگام بادی سرد وزید و شاه به کاخش رفت.
+در میان خدمتکارانش غلامی ترک و پری‌چهره بود که شاه اندکی به او دل بسته بود. از دیدارش چنان خوش شد که پاسبان را یکسره از یاد برد. نام پوستین به گوش بیچاره رسید، اما به دوشش نرسید. مگر رنج سرما برایش بس نبود که رنج انتظار هم بر آن افزوده شد؟
+بامداد، وقتی شاه آسوده خوابیده بود، پاسبان گفت: «شاید چون خودت نیک‌بخت بودی، تیره‌بخت را فراموش کردی. شب تو به شادی گذشت. از کجا بدانی بر ما چگونه گذشت؟»
+
+## gold-brick
+place: b9-8
+theme: contentment
+colour: #7a5a1c
+verse: 14 19
+en.title: The golden brick
+en.blurb: A holy man finds a brick of gold and loses his peace.
+en.verse: “Why do you tie your heart to this golden brick, when one day they will make a brick from your clay? Wipe the dust of carelessness from your eyes, for tomorrow you will be dust in the eye of the earth.”
+en.advice: While you think of profit, the treasure of your life is trampled underfoot. One day they will make bricks from you too.
+en.today: Give away or let go of one thing that you do not need.
+en.alt: A pious old man with a golden brick watches a man making clay bricks beside a cemetery; a palace floats in his dream
+fa.title: خشت زرّین
+fa.blurb: پارسایی خشتی از زر می‌یابد و آرامشش را از دست می‌دهد.
+fa.advice: تا در فکر سود و مالی، سرمایهٔ عمرت پایمال می‌شود. روزی از گِل تو هم خشت می‌زنند.
+fa.today: یکی از چیزهایی را که نیاز نداری ببخش یا رها کن.
+fa.alt: پیر پارسایی با خشتی زرین به مردی می‌نگرد که کنار گورستان خشت می‌زند؛ کاخ رؤیایش در ابر پیداست
+A brick of gold fell into the hands of a pious man. It turned his clever head, and his bright heart grew dark with greed.
+All night he made plans. “With this treasure I shall never be poor again. I need not bow to anyone. I shall build a house with marble floors and a roof of sweet wood, and a room for my friends that opens on a garden. I am tired of sewing patch on patch. From now on others shall cook for me, and I shall sleep on fine cloth.”
+These dreams made him foolish. He no longer prayed, and he neither ate nor slept. Drunk with his fancies he walked out into the fields. There, at the head of a grave, a man was mixing clay to make bricks from it.
+The old man stood still and thought for a while. “My foolish soul, take this advice,” he said. “Why do you set your heart on a golden brick, when one day they will make bricks from you? While you were thinking of profit, you trampled on the true treasure, your life.”
+خشتی زرّین به دست پارسایی افتاد. سر هوشمندش را خیره کرد و دل روشنش از آز تیره شد.
+همهٔ شب نقشه می‌کشید: «با این گنج دیگر هرگز تهیدست نمی‌شوم و پیش کسی خم نمی‌شوم. خانه‌ای می‌سازم با کف مرمر و سقف چوب خوش‌بو، و اتاقی برای دوستان که درش به باغ باز شود. از وصله بر وصله دوختن خسته شدم. از این پس دیگران برایم غذا می‌پزند و بر فرش نرم می‌خوابم.»
+این خیال‌ها عقلش را برد. نه دعایی ماند و نه خواب و خوراکی. سرمست از خیال به صحرا رفت. آنجا بر سر گوری مردی گِل می‌ساخت تا از آن خشت بزند.
+پیر کمی در اندیشه فرو رفت و گفت: «ای نفس کوته‌بین، پند بگیر. چرا به خشت زرّین دل می‌بندی، وقتی روزی از گِل تو خشت می‌زنند؟ تو در فکر سود و مال بودی و سرمایهٔ عمرت پایمال شد.»
+
+## service
+place: b1-9
+theme: kindness
+colour: #1c4a5a
+verse: 6 7
+en.title: The king who wanted to be a dervish
+en.blurb: King Tukla wants to leave his throne and pray. A wise man gets angry.
+en.verse: “The path is nothing but serving people. It is not in prayer beads, a prayer mat and a patched robe. Stay on your royal throne, and be a dervish in your pure character.”
+en.advice: The dervish’s path is nothing but serving people. You do not need to leave your work for it: serve where you stand, with a pure heart.
+en.today: Do one part of your ordinary work today as a service to someone.
+en.alt: A king in blue kneels before an old dervish in his cave under a great plane tree, while his men and horses wait
+fa.title: پادشاهی که می‌خواست درویش شود
+fa.blurb: تکله می‌خواهد تخت را رها کند و به عبادت بنشیند. دانایی برمی‌آشوبد.
+fa.advice: راه درویشی جز خدمت به مردم نیست. برای آن لازم نیست کارت را رها کنی: همان جا که هستی با دل پاک خدمت کن.
+fa.today: امروز یکی از کارهای همیشگی‌ات را به نیت خدمت به کسی انجام بده.
+fa.alt: پادشاهی آبی‌پوش زیر چناری بزرگ پیش درویشی پیر که در غار نشسته زانو زده است و همراهان و اسب‌هایش منتظرند
+In the old chronicles it is written that while King Tukla sat on the throne, nobody was hurt by anybody. If he had done nothing else, that alone would have put him ahead of other kings.
+But Tukla was not content. One day he said to a wise man: “My life has passed without any fruit. Rank and land and throne all pass away. I want to sit in a quiet corner and pray, and make good use of the few days that are left.”
+The wise man grew angry. “Enough, Tukla!” he cried. “The path is nothing but serving people. It is not in beads and mats and patched robes. Stay on your throne, and have the pure heart of a dervish.”
+“What you need are steps, not words,” he said. “The great ones of old wore the dervish’s robe too, but they wore it hidden under the king’s coat.”
+در تاریخ پادشاهان گذشته آمده است که وقتی تُکله بر تخت نشست، در روزگارش هیچ‌کس از دیگری آزار ندید. اگر جز این هم کاری نکرده بود، از شاهان دیگر پیش بود.
+اما تکله خرسند نبود. روزی به صاحبدلی گفت: «عمرم بی‌ثمر گذشت. مقام و کشور و تخت همه می‌گذرد. می‌خواهم گوشه‌ای به عبادت بنشینم و این چند روزِ مانده را دریابم.»
+دانا برآشفت و گفت: «بس کن، ای تکله! طریقت جز خدمت به مردم نیست. به تسبیح و سجاده و خرقه نیست. بر تخت خودت بمان و خوی پاک درویشان را داشته باش.»
+و افزود: «در این راه قدم لازم است، نه حرف. بزرگانِ پیشین هم خرقه داشتند، اما آن را زیر قبا می‌پوشیدند.»
+
+## ant
+place: b2-14
+theme: kindness
+colour: #7a4a1c
+verse: 7
+en.title: Shibli and the ant
+en.blurb: A man carries a sack of wheat home and finds a lost ant in it.
+en.verse: “Do not hurt the ant that carries a grain, for it is alive, and sweet life is dear to it.”
+en.advice: Do not use your strength against the weak. Many are weaker than you, but someone is stronger than you too.
+en.today: Be gentle to one creature today that cannot thank you.
+en.alt: Shibli kneels by a wheat field beside his sack and sets an ant free at the mouth of its nest
+fa.title: شبلی و مور
+fa.blurb: مردی کیسه‌ای گندم به خانه می‌برد و موری سرگشته در آن می‌یابد.
+fa.advice: بر ناتوان زور مگو. از تو ناتوان‌تر بسیار است، اما از تو تواناتر هم کسی هست.
+fa.today: امروز با جانداری مهربان باش که نمی‌تواند از تو تشکر کند.
+fa.alt: شبلی کنار گندم‌زار پهلوی کیسه‌اش زانو زده است و موری را دم لانه‌اش رها می‌کند
+Shibli was a man known for his good heart. One day he bought wheat in a shop and carried the sack to his village on his shoulder.
+At home he looked into the wheat and saw an ant. It ran from one corner to another and did not know where it was.
+Shibli felt so sorry for it that he could not sleep that night. He took the ant all the way back to the place it had come from. “It would not be right,” he said, “to drive this poor ant away from its home.”
+Then Saadi remembers the words of the great poet Ferdowsi: “Do not hurt the ant that carries a grain, for it is alive, and sweet life is dear to it.”
+“Only a black and stony heart wants to see an ant suffer. Do not bring your hand down on the head of the weak,” he says. “One day you may fall at their feet like an ant.”
+شبلی مردی نیک‌دل بود. روزی از دکانی گندم خرید و کیسه را بر دوش به ده برد.
+در خانه به گندم نگاه کرد و موری در آن دید که سرگشته از گوشه‌ای به گوشه‌ای می‌دوید.
+دلش چنان سوخت که آن شب نتوانست بخوابد. مور را به همان جایی که از آن آمده بود برگرداند و گفت: «جوانمردی نیست که این مور بیچاره را از خانه‌اش آواره کنم.»
+آن‌گاه سعدی سخن فردوسی را به یاد می‌آورد: «میازار موری که دانه‌کش است، که جان دارد و جان شیرین خوش است.»
+می‌گوید: «تنها سیاه‌دل و سنگدل می‌خواهد موری دلتنگ شود. دست زور بر سر ناتوان مزن، که شاید روزی خودت چون مور به پای او بیفتی.»
+
+## ayaz
+place: b3-16
+theme: love
+colour: #5a1c4a
+verse: 8 9
+en.title: Sultan Mahmud and Ayaz
+en.blurb: A chest of pearls breaks open, and only one man does not stop to pick them up.
+en.verse: “He looked and said: ‘My heart-stealer with the curling hair, what have you brought from the plunder?’ He said: ‘Nothing. I was riding behind you. I did not leave my service for riches.’”
+en.advice: If you love someone for what they give you, you love yourself. Real friends care for you and not for your gifts.
+en.today: Spend time with a friend today without wanting anything from them.
+en.alt: Sultan Mahmud rides on with only Ayaz behind him, while his men kneel by a fallen camel and gather pearls from a burst chest
+fa.title: سلطان محمود و ایاز
+fa.blurb: صندوقی از مروارید می‌شکند و تنها یک نفر برای برداشتن آن نمی‌ایستد.
+fa.advice: اگر دوست را برای بخشش‌هایش بخواهی، در بند خودی. دوست راستین تو را می‌خواهد، نه هدیه‌ات را.
+fa.today: امروز کمی با دوستی باش، بی آن که از او چیزی بخواهی.
+fa.alt: سلطان محمود می‌تازد و تنها ایاز در پی اوست؛ همراهان کنار شتر افتاده زانو زده‌اند و مرواریدهای صندوق شکسته را جمع می‌کنند
+People found fault with Sultan Mahmud of Ghazni. “Ayaz is not even handsome,” they said. “How strange that the sultan is so fond of him! What does a nightingale want with a flower that has no colour and no scent?”
+Someone told this to Mahmud, and it troubled him. “My love is for his character,” he said, “and not for his fine height and figure.”
+One day a camel fell in a narrow pass, and a chest of pearls broke open. The sultan waved his sleeve as a sign that everyone could take what they liked, and he rode on quickly.
+The riders rushed to the pearls and forgot the sultan. Of all his proud men, only Ayaz was still behind him.
+“My heart-stealer with the curling hair, what have you brought from the plunder?” asked the sultan. “Nothing,” said Ayaz. “I was riding behind you. I did not leave my service for riches.”
+بر سلطان محمود غزنوی خرده گرفتند که «ایاز زیبا هم نیست. شگفت است که سلطان این‌قدر دوستش دارد! بلبل با گلی که نه رنگ دارد و نه بو چه کار دارد؟»
+کسی این حرف را به محمود گفت و او به فکر فرو رفت و گفت: «عشق من به خوی اوست، نه به قد و بالای زیبایش.»
+روزی در گذرگاهی تنگ شتری افتاد و صندوقی پر از مروارید شکست. سلطان آستین تکان داد، یعنی هر که هر چه می‌خواهد بردارد، و خودش تند اسب راند.
+سواران در پی مروارید رفتند و سلطان را از یاد بردند. از آن همه مردان سرفراز، تنها ایاز پشت سر او مانده بود.
+سلطان پرسید: «ای دلبر پیچیده‌مو، از این یغما چه آورده‌ای؟» گفت: «هیچ. من پشت سر تو می‌تاختم و خدمت را برای نعمت رها نکردم.»
+
+## glow-worm
+place: b3-19
+theme: humility
+colour: #1c3a3a
+verse: 13 15
+en.title: The village chief and the glow-worm
+en.blurb: A village chief trembles before the king’s army, and his son does not understand why.
+en.verse: “Someone said to it: ‘Little worm that lights the night, why do you not come out by day?’ … ‘Day and night I am nowhere but in the fields, but before the sun I cannot be seen.’”
+en.advice: We look great only as long as we measure ourselves against small things. Whoever has seen something truly great becomes modest.
+en.today: Look up at the sky tonight for a few minutes and think how large the world is.
+en.alt: At dusk a king on a white horse rides past with his guards; a village chief crouches behind a bush beside his son, and a glow-worm shines in the grass
+fa.title: رئیس ده و کرم شب‌تاب
+fa.blurb: رئیس ده از شکوه سپاه شاه می‌لرزد و پسرش نمی‌فهمد چرا.
+fa.advice: تا وقتی خود را با چیزهای کوچک می‌سنجیم، بزرگ به نظر می‌آییم. هر که بزرگیِ راستین را دیده باشد، فروتن می‌شود.
+fa.today: امشب چند دقیقه به آسمان نگاه کن و ببین جهان چقدر بزرگ است.
+fa.alt: شامگاه شاه بر اسبی سپید با نگهبانانش می‌گذرد؛ رئیس ده کنار پسرش پشت بوته‌ای کز کرده و کرم شب‌تابی در سبزه می‌درخشد
+The chief of a village was travelling with his son. On the road they came upon the king and his army. The boy saw swords and axes, silk coats, golden belts, archers and guards.
+Then he looked at his father. The chief had turned pale, and he crept into a corner to hide.
+“But you are the chief of the village!” said the boy. “You are a great man. Why do you tremble like a willow in the wind?”
+“Yes, I am a chief and I give orders,” said his father. “But I am great only while I am in my village. The truly great are full of awe, because they have stood in the king’s court.”
+Saadi compares this with the glow-worm that shines in the garden at night like a little lamp. Someone asked it: “Why do you never come out by day?” “I am always here in the fields, day and night,” it said. “But before the sun nobody can see me.”
+رئیس دهی با پسرش سفر می‌کرد. در راه به شاه و سپاهش رسیدند. پسر شمشیر و تبر دید و قباهای اطلس و کمرهای زرین و تیراندازان و نگهبانان.
+آن‌گاه به پدرش نگاه کرد. رنگ از روی او پریده بود و به گوشه‌ای خزید تا پنهان شود.
+پسر گفت: «تو که رئیس دهی و از بزرگانی! چرا مثل بید از باد می‌لرزی؟»
+پدر گفت: «آری، من سالار و فرماندهم، اما بزرگی‌ام تا وقتی است که در ده باشم. بزرگانِ راستین از آن رو بیمناک‌اند که در بارگاه شاه بوده‌اند.»
+سعدی این را به کرم شب‌تابی مانند می‌کند که شب در باغ چون چراغی کوچک می‌تابد. کسی از او پرسید: «چرا روزها بیرون نمی‌آیی؟» گفت: «من روز و شب در همین دشتم، اما پیش خورشید پیدا نیستم.»
+
+## lute
+place: b4-23
+theme: kindness
+colour: #6a3a4a
+verse: 2 3
+en.title: The broken lute
+en.blurb: A drunk man breaks his lute on a holy man’s head. In the morning he has a visitor.
+en.verse: “Last night you had an excuse, for you were drunk. Your lute and my head were both broken. My wound has healed and the fear is gone, but yours will not be healed without silver.”
+en.advice: The friends of God stand above others because they bear so many blows from people. Answer harm with good.
+en.today: Do something kind for someone who was unfair to you.
+en.alt: A white-bearded holy man holds out a bowl to a man who sits with his lute at a mosque door
+fa.title: بربط شکسته
+fa.blurb: مستی سازش را بر سر پارسایی می‌شکند. صبح مهمانی به دیدنش می‌آید.
+fa.advice: دوستان خدا از آن رو از دیگران برترند که آزار بسیاری از مردم می‌بینند و تاب می‌آورند. بدی را با نیکی پاسخ بده.
+fa.today: برای کسی که با تو بی‌انصافی کرده است کار نیکی بکن.
+fa.alt: پارسایی سپیدریش بر در مسجد کاسه‌ای به سوی مردی گرفته است که با بربط خود نشسته است
+One night a drunk man was walking home with his lute under his arm. He met a holy man, and he broke the lute on the holy man’s head.
+When morning came, the good man took a handful of silver and went to the hard-hearted man who had struck him.
+“Last night you were drunk, so I excuse you,” he said. “Your lute and my head were both broken. My wound is already better and the danger has passed. But your lute will not get better without money.”
+And he gave him the silver. Saadi says that the friends of God stand above others because they bear so much from them.
+شبی مستی با بربطی در بغل می‌رفت. به پارسایی رسید و ساز را بر سر او شکست.
+صبح که شد، آن نیک‌مرد مشتی نقره برداشت و پیش سنگدلی رفت که او را زده بود.
+گفت: «دیشب مست بودی و عذرت پذیرفته است. ساز تو و سر من هر دو شکست. زخم من خوب شد و دیگر بیمی نیست، اما سازِ تو جز با پول خوب نمی‌شود.»
+و نقره را به او داد. سعدی می‌گوید دوستان خدا از آن رو از دیگران برترند که از مردم بسیار آزار می‌بینند.
+
+## vulture
+place: b5-10
+theme: humility
+colour: #3a4a5a
+verse: 10 11
+en.title: The vulture and the kite
+en.blurb: A vulture sees one grain of wheat from a day’s journey away, but not what lies beside it.
+en.verse: “When death stretched out its hand for its blood, fate closed its keen eye. In water where no shore can be seen, the swimmer’s pride is of no use.”
+en.advice: When fate comes, even the sharpest eye does not see the trap. Do not be proud of your skill.
+en.today: Think of a skill that you are proud of, and admit that not everything is in your hands.
+en.alt: A great vulture stands with a snare around its foot beside one grain, and a kite on a rock speaks to it
+fa.title: کرکس و زغن
+fa.blurb: کرکسی از فاصلهٔ یک روز راه دانهٔ گندمی را می‌بیند، اما آنچه کنار آن است نمی‌بیند.
+fa.advice: وقتی قضا برسد، تیزبین‌ترین چشم هم دام را نمی‌بیند. به هنر خودت مغرور نباش.
+fa.today: به هنری که به آن می‌نازی فکر کن و بپذیر که همه چیز در دست تو نیست.
+fa.alt: کرکسی بزرگ با دامی به پا کنار دانه‌ای ایستاده است و زغنی از روی سنگی با او سخن می‌گوید
+A vulture said to a kite: “Nobody can see as far as I can.”
+“We cannot let that pass,” said the kite. “Come, tell me what you see out there on the plain.”
+The vulture looked down from a height as great as a day’s journey. “Believe me,” it said, “there is one grain of wheat lying on the ground.”
+The kite was so amazed that it could not wait, and the two birds flew down. But when the vulture reached the grain, a long snare closed around its foot.
+“What was the use of seeing the grain,” asked the kite, “when you could not see the trap?” With the rope around its neck, the vulture answered: “Caution does not help against fate.” When death came for its blood, says Saadi, fate closed its keen eye. In a sea without a shore, a swimmer’s pride is of no use.
+کرکسی به زغنی گفت: «هیچ‌کس به اندازهٔ من دور را نمی‌بیند.»
+زغن گفت: «از این حرف نمی‌شود گذشت. بیا ببینم در دشت چه می‌بینی.»
+کرکس از بلندی، به اندازهٔ یک روز راه، پایین را نگاه کرد و گفت: «اگر باور می‌کنی، یک دانه گندم روی زمین است.»
+زغن از شگفتی تاب نیاورد و هر دو به سوی زمین سرازیر شدند. اما همین که کرکس به دانه رسید، بندِ درازِ دامی دور پایش گره خورد.
+زغن گفت: «دیدنِ دانه چه سود داشت، وقتی دام را ندیدی؟» کرکسِ گرفتار گفت: «پرهیز در برابر سرنوشت سودی ندارد.» سعدی می‌گوید وقتی مرگ در پی خونش آمد، قضا چشم تیزبینش را بست. در آبی که کرانه ندارد، غرورِ شناگر به کار نمی‌آید.

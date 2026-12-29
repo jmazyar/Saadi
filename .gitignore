@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+# Made or downloaded by the tools in assets/tools.
+assets/tools/paintings/out/
+assets/tools/paintings/download/
+assets/tools/text/download/

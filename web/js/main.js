@@ -1,0 +1,192 @@
+// main.js — starts the app: reads the address, shows the page for it, and answers clicks.
+//
+// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures
+//             #/gulistan  #/bustan  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
+import { WORDS } from "./words.js";
+import { VERSION } from "./version.js";
+import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
+import { matcher, searchChapter, excerpt } from "./search.js";
+import { num } from "./html.js";
+import * as views from "./views.js";
+import { turnPagesIn } from "./swipe.js";
+import { explainWordsIn, lookUp, lookUpComplete, meanings } from "./dictionary.js";
+
+const $ = (selector) => document.querySelector(selector);
+const main = $("#main");
+
+/** Settings kept in this browser. Reading works without them, for example in a private window. */
+const saved = {
+  get(key) { try { return JSON.parse(localStorage.getItem(`saadi.${key}`)); } catch { return null; } },
+  set(key, value) { try { localStorage.setItem(`saadi.${key}`, JSON.stringify(value)); } catch { /* not kept */ } },
+};
+const state = {
+  lang: Object.hasOwn(WORDS, saved.get("lang")) ? saved.get("lang") : "fa", // Persian is the main language of the app
+  view: ["both", "en", "fa"].includes(saved.get("view")) ? saved.get("view") : "",
+};
+let turn = 0; // counts page changes, so a slow page never replaces a newer one
+let shown; // the page on the screen
+let daily; // the story whose advice is on the first page
+let installPrompt;
+const closeMeaning = explainWordsIn(main, $("#meaning"), () => state.lang);
+
+function route() {
+  const [page = "", id = "", more = ""] = location.hash.replace(/^#\/?/, "").split("/");
+  let text = id;
+  try { text = decodeURIComponent(id); } catch { /* a broken address: used as it is */ }
+  return { page, id: text, more };
+}
+
+/** Shows the page of the current address. With keepPlace, the page stays scrolled where it is (language or view changed). */
+async function show({ keepPlace = false } = {}) {
+  const mine = ++turn;
+  closeMeaning();
+  const { page, id, more } = route();
+  const back = keepPlace ? { y: scrollY } : history.state?.place; // reached again with Back or Forward, or loaded again
+  const { lang } = state;
+  let view = state.view || (lang === "fa" ? "fa" : "both"); // until the reader chooses: Persian alone, or both next to each other
+  if (page === "read" && more && !keepPlace && view === (more[0] === "e" ? "fa" : "en")) view = "both"; // the place is in the other language
+  const t = WORDS[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
+  $("#skip").textContent = t.skip;
+  const typed = keepPlace && $("#q")?.value;
+  const waiting = setTimeout(() => { if (mine === turn && !keepPlace) main.innerHTML = views.message(t.loading); }, 250);
+  let html, title = t.name, after, tab = page;
+  try {
+    const index = await loadIndex(lang);
+    if (mine !== turn) return;
+    if (page === "") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); }
+    else if (page === "stories" && (!id || id === "gulistan" || id === "bustan" || index.themes.includes(id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
+    else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
+    else if (page === "pictures") { html = views.pictures({ index, lang }); title = t.pictures; }
+    else if (page === "gulistan" || page === "bustan") { html = views.book({ index, lang, id: page[0] }); title = t[page]; }
+    else if (page === "search") { html = views.search({ lang, query: id }); title = t.searchTitle; after = () => runSearch(index, id, mine).then(() => { if (back && mine === turn && scrollY < back.y) scrollTo(0, back.y); }); }
+    else if (page === "story") {
+      const story = index.stories.find((s) => s.id === id);
+      tab = "stories";
+      if (story) {
+        html = views.story({ index, story, section: more === "original" ? await loadSection(story.section) : null, lang, view });
+        title = story.title;
+      }
+    } else if (page === "read") {
+      const at = index.sectionAt.get(id);
+      tab = { g: "gulistan", b: "bustan" }[id[0]];
+      if (at !== undefined) {
+        html = views.section({ index, at, section: await loadSection(index.sections[at]), lang, view });
+        title = index.sections[at].title;
+        after = () => { const now = $("aside [aria-current]"); if (now) now.closest("aside").scrollTop = now.offsetTop - 160; };
+      }
+    }
+    html ??= views.message(t.missing);
+  } catch (error) {
+    console.error(error);
+    html = views.message(t.failed, t.retry);
+  }
+  clearTimeout(waiting);
+  if (mine !== turn) return;
+  $("#top").innerHTML = views.header({ lang, page: tab });
+  $("#foot").innerHTML = views.footer({ lang, version: VERSION });
+  main.innerHTML = html;
+  document.title = title === t.name ? t.name : `${title} · ${t.name}`;
+  if (shown !== undefined && !keepPlace) main.focus({ preventScroll: true });
+  shown = page;
+  after?.();
+  if (typed) $("#q").value = typed;
+  const target = page === "read" && more && !keepPlace ? document.getElementById(`p${more}`) : null;
+  target?.classList.add("target");
+  $(".filter [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" }); // on a phone the row is wider than the screen
+  if (back) scrollTo(0, back.y);
+  else if (target) target.scrollIntoView({ block: "center" });
+  else scrollTo(0, 0);
+}
+
+// The place is kept with the page in the browser's history, for coming back to it.
+const rememberPlace = () => { try { history.replaceState({ place: { y: scrollY } }, ""); } catch { /* too often: the one before stays */ } };
+let scrolled;
+addEventListener("scroll", () => { clearTimeout(scrolled); const mine = turn; scrolled = setTimeout(() => { if (mine === turn) rememberPlace(); }, 200); }, { passive: true });
+
+const MOST = 200; // results shown
+async function runSearch(index, query, mine) {
+  const t = WORDS[state.lang];
+  if (!query.trim()) { $("#q").focus(); return; }
+  const status = $("#status");
+  status.textContent = t.searching;
+  const test = matcher(query);
+  const named = [
+    ...index.stories.filter((s) => test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/story/${s.id}`, title: s.title })),
+    ...index.sections.filter((s) => s.id[0] === "b" && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
+  ];
+  try {
+    if (/^[\u0600-\u06ff\u200c\s]+$/.test(query.trim())) {
+      const [words, moein] = await Promise.all([loadDictionary(), loadMoein()]);
+      const found = lookUpComplete(moein, query, lookUp(words, query));
+      const unknown = !found.name && !found.words.length && !found.more.length && /\s/.test(query.trim()); // several words are no word to explain
+      if (mine !== turn) return;
+      $("#explained").innerHTML = unknown ? "" : views.meaningCard(meanings(found, state.lang), found.more, state.lang); // at once, before the books are searched
+    }
+    const all = await Promise.all(index.chapters.map((c) => loadChapter(c.id)));
+    if (mine !== turn) return;
+    const found = all.flatMap((chapter) => searchChapter(chapter, query));
+    const list = found.slice(0, MOST).map((r) => ({ ...r, title: index.sections[index.sectionAt.get(r.section.id)].title, text: Array.isArray(r.text) ? r.text.join("   ") : excerpt(r.text.replaceAll("\n", " "), query) }));
+    status.textContent = t.found(num(named.length + list.length, state.lang), found.length > MOST);
+    $("#results").innerHTML = (named.length ? views.titleResults(named, state.lang) : "") + (list.length ? views.textResults(list, state.lang) : "");
+  } catch (error) {
+    console.error(error);
+    if (mine === turn) status.textContent = t.failed;
+  }
+}
+
+document.addEventListener("click", async (event) => {
+  if (event.target.closest("a[href^='#']")) rememberPlace();
+  const button = event.target.closest("button, #skip");
+  for (const open of document.querySelectorAll(".credit[open]")) if (!open.contains(event.target)) open.open = false;
+  if (!button) return;
+  if (button.id === "skip") { event.preventDefault(); main.focus(); main.scrollIntoView(); return; }
+  const { view, another } = button.dataset;
+  if (view) {
+    state.view = view;
+    saved.set("view", view);
+    await show({ keepPlace: true });
+    $(`[data-view="${view}"]`)?.focus({ preventScroll: true });
+  } else if (another) {
+    const { stories } = await loadIndex(state.lang);
+    daily = stories[(stories.findIndex((s) => s.id === another) + 11) % stories.length]; // 11 and 48 have no common divisor: every one has its turn
+    $("#daily").innerHTML = views.dailyAdvice(daily, state.lang);
+    $("[data-another]").focus({ preventScroll: true });
+  } else if ("retry" in button.dataset) show();
+  else if ("install" in button.dataset) install();
+});
+document.addEventListener("change", async ({ target }) => {
+  if (target.id !== "language") return;
+  state.lang = target.value;
+  saved.set("lang", state.lang);
+  await show({ keepPlace: true });
+  $("#language").focus({ preventScroll: true });
+});
+document.addEventListener("submit", (event) => {
+  if (event.target.id !== "search") return;
+  event.preventDefault();
+  const to = `#/search/${encodeURIComponent($("#q").value.trim())}`;
+  if (location.hash === to) show();
+  else location.hash = to;
+});
+
+async function install() {
+  if (installPrompt) {
+    const prompt = installPrompt;
+    installPrompt = null; // the browser lets it be used once
+    prompt.prompt();
+    return;
+  }
+  const dialog = $("#install-help");
+  dialog.innerHTML = views.installHelp(state.lang);
+  dialog.showModal();
+}
+addEventListener("beforeinstallprompt", (event) => { event.preventDefault(); installPrompt = event; });
+addEventListener("hashchange", () => { if (/^#(\/|$)/.test(location.hash) || !location.hash) show(); });
+
+turnPagesIn(main);
+history.scrollRestoration = "manual";
+show();
+// Offline use: the files are kept by a service worker (sw.js).
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* works without, but only online */ });

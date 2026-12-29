@@ -1,0 +1,262 @@
+// Browser tests of the app. Run with:  cd assets && npm test
+import { test, before, after, afterEach } from "node:test";
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+import { startServer } from "../serve.mjs";
+
+let server, browser, url, page, errors;
+before(async () => {
+  server = await startServer(0); // any free port
+  url = `http://127.0.0.1:${server.address().port}/`;
+  browser = await chromium.launch();
+});
+after(async () => { await browser?.close(); server?.close(); });
+async function open(hash = "", { lang, ...options } = {}) {
+  page = await browser.newPage({ viewport: { width: 1280, height: 900 }, ...options });
+  page.setDefaultTimeout(10000);
+  errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  if (lang) await page.addInitScript((l) => { if (!localStorage.getItem("saadi.lang")) localStorage.setItem("saadi.lang", JSON.stringify(l)); }, lang);
+  await page.goto(url + hash);
+  await page.waitForSelector("main h1");
+}
+afterEach(async () => { if (page) { await page.context().close(); page = null; assert.deepEqual(errors, []); } });
+
+test("starts in Persian, right to left; English can be chosen and is remembered", async () => {
+  await open("", { locale: "en-US" });
+  assert.equal(await page.getAttribute("html", "lang"), "fa");
+  assert.equal(await page.getAttribute("html", "dir"), "rtl");
+  assert.equal(await page.locator(".hero h1").innerText(), "سعدی");
+  assert.deepEqual(await page.locator("#language option").allInnerTexts(), ["فارسی", "English"]);
+  await page.selectOption("#language", "en");
+  await page.waitForSelector('html[dir="ltr"]');
+  assert.equal(await page.locator(".hero h1").innerText(), "Saadi");
+  await page.reload();
+  await page.waitForSelector(".hero h1");
+  assert.equal(await page.getAttribute("html", "lang"), "en");
+});
+
+test("the first page gives advice, and another one on a click", async () => {
+  await open();
+  const text = () => page.locator("#daily .advice-text").innerText();
+  const seen = new Set([await text()]);
+  for (let i = 0; i < 47; i++) { await page.click("[data-another]"); seen.add(await text()); }
+  assert.equal(seen.size, 48, "each story has its turn");
+  await page.click("#daily .gold");
+  await page.waitForSelector(".tale p");
+  assert.ok(seen.has(await page.locator(".wisdom .advice-text").innerText()));
+});
+
+test("a story ends with its advice, which leads to the place in the book", async () => {
+  await open("#/story/children-of-adam");
+  assert.match(await page.locator(".wisdom").innerText(), /برای امروز/);
+  assert.match(await page.locator(".wisdom .persian").innerText(), /آدم/);
+  await page.click(".wisdom .said a");
+  await page.waitForSelector(".row .target");
+  assert.match(await page.locator(".target").innerText(), /آدم/);
+  assert.equal(await page.locator('.belongs[href="#/story/children-of-adam"]').count(), 1);
+});
+
+test("Persian readers see Saadi’s text alone at first; both languages can stand beside each other", async () => {
+  await open("#/story/boat/original");
+  assert.equal(await page.locator(".row .english").count(), 0);
+  await page.click('[data-view="both"]');
+  await page.waitForSelector(".row .english");
+  const place = async (c) => page.locator(`.row ${c}`).boundingBox();
+  const [fa, en] = [await place(".persian"), await place(".english")];
+  assert.ok(Math.abs(fa.y - en.y) < 5 && fa.x > en.x + 200, "Persian on the right");
+  await page.click('[data-view="en"]');
+  await page.waitForFunction(() => !document.querySelector(".row .persian"));
+  await page.reload();
+  await page.waitForSelector(".row .english");
+  assert.equal(await page.locator(".row .persian").count(), 0, "the view is remembered");
+});
+
+test("in English a story opens with both texts", async () => {
+  await open("#/story/boat/original", { lang: "en" });
+  assert.equal(await page.locator(".row .persian").count(), 1);
+  assert.match(await page.locator(".row .english").innerText(), /boat/);
+});
+
+test("the stories and the advice can be cut down to a book or a theme", async () => {
+  await open("#/stories");
+  assert.equal(await page.locator(".card").count(), 48);
+  await page.click('.filter a[href="#/stories/bustan"]');
+  await page.waitForFunction(() => document.querySelectorAll(".card").length === 24);
+  await page.goto(`${url}#/advice`);
+  await page.waitForSelector(".counsel");
+  assert.equal(await page.locator(".counsel").count(), 48);
+  await page.click('.filter a[href="#/advice/kindness"]');
+  await page.waitForFunction(() => document.querySelectorAll(".theme").length === 1);
+});
+
+test("both books list their chapters, and lead from part to part", async () => {
+  await open("#/gulistan");
+  assert.equal(await page.locator(".chapter").count(), 9);
+  await page.click("#chapter-g1 summary");
+  await page.click('#chapter-g1 a[href="#/read/g1-7"]');
+  await page.waitForSelector(".belongs");
+  await page.click('[data-turn="next"]');
+  await page.waitForFunction(() => location.hash === "#/read/g1-8");
+  await page.goto(`${url}#/bustan`);
+  await page.waitForFunction(() => document.querySelectorAll(".chapter").length === 11);
+});
+
+test("the app says where a translation or the Persian is missing", async () => {
+  await open("#/read/g3-17", { lang: "en" });
+  assert.match(await page.locator(".english .note").innerText(), /leaves this part out/);
+  await page.goto(`${url}#/read/g2-e29`);
+  await page.waitForFunction(() => /Only in the English/.test(document.querySelector(".persian .note")?.textContent));
+});
+
+test("search finds words in both languages and opens the place", async () => {
+  await open("#/search");
+  await page.fill("#q", "بنی آدم");
+  await page.press("#q", "Enter");
+  await page.waitForSelector("#results .hit-fa");
+  await page.fill("#q", "Hatem");
+  await page.press("#q", "Enter");
+  await page.waitForSelector("#results .hit-en");
+  await page.locator("#results a:has(.hit-en)").first().click();
+  await page.waitForFunction(() => location.hash.startsWith("#/read/"));
+  await page.waitForSelector(".in-book");
+  assert.equal(await page.locator(".row .target").count(), 1, "the English place is shown also to a reader of the Persian text");
+});
+
+/** Clicks a word of the Persian text, wherever it stands. */
+async function clickWord(word) {
+  const at = await page.evaluate((w) => {
+    const walk = document.createTreeWalker(document.querySelector(".row .persian"), NodeFilter.SHOW_TEXT);
+    for (let n; (n = walk.nextNode()); ) {
+      const i = ` ${n.textContent} `.indexOf(` ${w} `);
+      if (i < 0) continue;
+      const range = document.createRange();
+      range.setStart(n, i);
+      range.setEnd(n, i + w.length);
+      n.parentElement.scrollIntoView({ block: "center" });
+      const b = range.getBoundingClientRect();
+      return [b.x + b.width / 2, b.y + b.height / 2];
+    }
+  }, word);
+  assert.ok(at, `${word} is on the page`);
+  await page.mouse.click(...at);
+}
+
+test("clicking a word of prose or verse shows its meaning, and Escape closes it", async () => {
+  await open("#/read/g1-7");
+  await clickWord("محنت");
+  await page.waitForSelector("#meaning[open]");
+  assert.match(await page.locator("#meaning").innerText(), /محنت/);
+  assert.match(await page.locator("#meaning .word-text").innerText(), /رنج|اندوه|سختی/);
+  await page.keyboard.press("Escape");
+  assert.equal(await page.locator("#meaning[open]").count(), 0);
+  await clickWord("خوش");
+  await page.waitForSelector("#meaning[open]");
+  await page.click("#meaning a");
+  await page.waitForSelector(".meaning .entry");
+});
+
+test("the search page explains a word from the complete Moein dictionary", async () => {
+  await open(`#/search/${encodeURIComponent("درویش")}`);
+  await page.waitForSelector(".meaning .entry");
+  assert.match(await page.locator(".meaning").innerText(), /معین/);
+  assert.match(await page.locator(".meaning").innerText(), /تهیدست/);
+});
+
+test("arrow keys turn the page, the other way round in Persian", async () => {
+  await open("#/story/boat");
+  await page.keyboard.press("ArrowLeft");
+  await page.waitForFunction(() => location.hash === "#/story/children-of-adam");
+  await page.selectOption("#language", "en");
+  await page.waitForSelector('html[dir="ltr"]');
+  await page.evaluate(() => document.activeElement.blur());
+  await page.keyboard.press("ArrowLeft");
+  await page.waitForFunction(() => location.hash === "#/story/boat");
+});
+
+test("Back returns to the same place", async () => {
+  await open("#/stories");
+  await page.locator('.card[href="#/story/luqman"]').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(400);
+  const y = await page.evaluate(() => scrollY);
+  await page.click('.card[href="#/story/luqman"]');
+  await page.waitForSelector(".tale");
+  await page.goBack();
+  await page.waitForSelector(".card");
+  await page.waitForFunction((was) => Math.abs(scrollY - was) < 40, y);
+});
+
+test("the credits open on a click, one at a time, and the funding link is there", async () => {
+  await open();
+  assert.equal(await page.locator('#foot a[href="https://github.com/sponsors/jmazyar"]').count(), 1);
+  await page.locator(".credit summary").nth(0).click();
+  await page.locator(".credit summary").nth(2).click();
+  assert.equal(await page.locator(".credit[open]").count(), 1);
+  assert.match(await page.locator(".credit[open] p").innerText(), /معین/);
+  await page.click(".offline h2");
+  assert.equal(await page.locator(".credit[open]").count(), 0);
+});
+
+test("a credit and the chosen theme stay on a small screen", async () => {
+  await open("#/advice/speech", { viewport: { width: 768, height: 900 } });
+  const inside = (selector) => page.evaluate((s) => { const b = document.querySelector(s).getBoundingClientRect(); return b.left >= 0 && b.right <= innerWidth; }, selector);
+  for (const summary of await page.locator(".credit summary").all()) { await summary.click(); assert.ok(await inside(".credit[open] p")); }
+  await page.setViewportSize({ width: 360, height: 760 });
+  await page.reload();
+  await page.waitForSelector(".filter");
+  assert.ok(await inside(".filter [aria-current]"));
+});
+
+test("a picture names the old page it is from, or says that it was painted with AI", async () => {
+  await open("", { serviceWorkers: "block" });
+  const old = { title: "A page <b>", artist: "Behzad", date: "1488", place: "Herat", licence: "Public domain", url: "https://example.org/?a=1&b=\"2" };
+  await page.route("**/data/pictures.json", async (route) => {
+    const ids = Object.keys(await (await route.fetch()).json());
+    await route.fulfill({ json: { ...Object.fromEntries(ids.map((id) => [id, { painted: true }])), boat: { ...old, cuts: [{ ...old, title: "Another page" }] } } });
+  });
+  await page.goto(`${url}#/story/boat`);
+  await page.reload();
+  const caption = page.locator("figcaption");
+  assert.match(await caption.innerText(), /برگی کهن.*A page <b>, Behzad, 1488, Herat, Public domain.*Another page/s);
+  assert.equal(await caption.locator("a").first().getAttribute("href"), old.url);
+  assert.equal(await caption.locator('[dir="ltr"] a[rel="noopener"]').count(), 2);
+  await page.goto(`${url}#/story/clay`);
+  await page.waitForFunction(() => /هوش مصنوعی/.test(document.querySelector("figcaption")?.textContent));
+  await page.selectOption("#language", "en");
+  await page.waitForFunction(() => /painted with AI/.test(document.querySelector("figcaption")?.textContent));
+  await page.locator("#foot .credit summary").last().click();
+  await page.click('#foot a[href="#/pictures"]');
+  await page.waitForSelector(".pictures");
+  assert.equal(await page.locator(".pictures li").count(), 49, "the first page and every story");
+  assert.equal(await page.locator('.pictures a[rel="noopener"]').count(), 2);
+});
+
+for (const lang of ["fa", "en"]) {
+  test(`nothing is wider than a phone's screen, and every picture loads (${lang})`, async () => {
+    await open("", { lang, viewport: { width: 360, height: 760 } });
+    for (const hash of ["#/", "#/stories", "#/advice", "#/pictures", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
+      await page.evaluate(() => { document.getElementById("main").innerHTML = ""; });
+      await page.goto(url + hash);
+      if (hash === "#/") await page.reload();
+      await page.waitForSelector(hash === "#/nothing" ? "main p" : "main h1");
+      const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+      assert.ok(wide <= 0, `${hash}: ${wide}px too wide`);
+      const broken = await page.evaluate(() => [...document.images].filter((i) => i.complete && !i.naturalWidth).map((i) => i.src));
+      assert.deepEqual(broken, []);
+    }
+  });
+}
+
+test("after one visit everything opens without internet", async () => {
+  await open();
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  await page.context().setOffline(true);
+  server.closeAllConnections();
+  await page.goto(`${url}#/story/candle/original`);
+  await page.reload();
+  await page.waitForSelector(".row");
+  await page.waitForFunction(() => document.querySelector(".painting").naturalWidth > 0);
+  await page.goto(`${url}#/search/${encodeURIComponent("مروت")}`);
+  await page.waitForSelector(".meaning .entry");
+});

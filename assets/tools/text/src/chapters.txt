@@ -1,0 +1,21 @@
+# id | English | Persian
+g0 | Preface | دیباچه
+g1 | The manners of kings | در سیرت پادشاهان
+g2 | The morals of dervishes | در اخلاق درویشان
+g3 | The excellence of contentment | در فضیلت قناعت
+g4 | The advantages of silence | در فواید خاموشی
+g5 | Love and youth | در عشق و جوانی
+g6 | Weakness and old age | در ضعف و پیری
+g7 | The effects of education | در تأثیر تربیت
+g8 | Rules for conduct in life | در آداب صحبت
+b0 | Prologue | در نیایش خداوند
+b1 | Justice, counsel and good government | در عدل و تدبیر و رای
+b2 | Generosity | در احسان
+b3 | Love | در عشق و مستی و شور
+b4 | Humility | در تواضع
+b5 | Acceptance | در رضا
+b6 | Contentment | در قناعت
+b7 | Education | در عالم تربیت
+b8 | Gratitude | در شکر بر عافیت
+b9 | Repentance and the right way | در توبه و راه صواب
+b10 | Prayer, and the end of the book | در مناجات و ختم کتاب

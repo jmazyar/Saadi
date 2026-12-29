@@ -1,0 +1,77 @@
+{
+ "page": "File:Taqi al din.jpg",
+ "crop": [
+  270,
+  292,
+  1343,
+  1895
+ ],
+ "panel": "tl",
+ "patch": [
+  [
+   851,
+   1318,
+   907,
+   1384,
+   63,
+   70
+  ],
+  [
+   741,
+   1338,
+   799,
+   1404,
+   -87,
+   16
+  ],
+  [
+   403,
+   1346,
+   449,
+   1410,
+   -89,
+   60
+  ],
+  [
+   1089,
+   1379,
+   1135,
+   1423,
+   -63,
+   63
+  ],
+  [
+   533,
+   1387,
+   597,
+   1443,
+   102,
+   -36
+  ],
+  [
+   855,
+   1411,
+   913,
+   1453,
+   197,
+   27
+  ],
+  [
+   947,
+   1503,
+   1005,
+   1587,
+   189,
+   -106
+  ]
+ ],
+ "credit": {
+  "title": "Astronomers in the observatory of Taqi al-Din, from the Shahinshahnama",
+  "artist": "Ala ad-Din Mansur-Shirazi",
+  "date": "between circa 1574 and circa 1595",
+  "place": "",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Taqi_al_din.jpg"
+ },
+ "border": "lapis"
+}

@@ -1,0 +1,208 @@
+name: Publish
+
+# Started by hand from the Actions tab. It runs the tests, then publishes a new version:
+# a GitHub release with the offline ZIP, and the app on GitHub Pages
+# (needs Settings → Pages → Source: GitHub Actions, once).
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version tag, such as v0.2.0. Leave empty for the next patch version (v0.0.1 for the first release).
+        type: string
+        default: ''
+      screenshots:
+        description: Update the README screenshots
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: saadi-publish
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      tag: ${{ steps.plan.outputs.tag }}
+      version: ${{ steps.plan.outputs.version }}
+      head: ${{ steps.plan.outputs.head }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Choose the version
+        id: plan
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REQUESTED_TAG: ${{ inputs.tag }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          # GitHub Pages only accepts the default branch, so stop before anything is released.
+          if [[ "$GITHUB_REF_NAME" != "$DEFAULT_BRANCH" ]]; then
+            echo "::error::Run Publish from the $DEFAULT_BRANCH branch."
+            exit 1
+          fi
+          tag="${REQUESTED_TAG// /}"
+          if [[ -z "$tag" ]]; then
+            # Next patch version after the newest release, or v0.0.1 for the first one.
+            latest="$(gh release list --exclude-drafts --limit 200 --json tagName --jq '.[].tagName' |
+              grep -E '^v[0-9]+\.[0-9]+(\.[0-9]+)?$' | sort -V | tail -n 1 || true)"
+            if [[ -z "$latest" ]]; then
+              tag=v0.0.1
+            else
+              IFS=. read -r major minor patch <<< "${latest#v}"
+              tag="v$major.$minor.$(( ${patch:-0} + 1 ))"
+            fi
+          fi
+          tag="v${tag#v}"
+          if [[ ! "$tag" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(\.(0|[1-9][0-9]*))?$ ]]; then
+            echo "::error::Use a numeric tag such as v0.0.1 or v0.2.0."
+            exit 1
+          fi
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "::error::$tag is already released. Choose a new tag."
+            exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then
+            echo "::error::The tag $tag exists already, without a release. Delete it or choose a new one."
+            exit 1
+          fi
+          version="${tag#v}"
+          [[ "$version" == *.*.* ]] || version="$version.0"
+          {
+            echo "tag=$tag"
+            echo "version=$version"
+            echo "head=$(git rev-parse HEAD)"
+          } >> "$GITHUB_OUTPUT"
+          echo "### Publishing $tag from \`$GITHUB_REF_NAME\`" >> "$GITHUB_STEP_SUMMARY"
+
+  # Tests of the books, the search and the offline files, and browser tests of the app.
+  # Nothing is published unless they pass. They run in Playwright's own image, which already
+  # has Chromium and everything it needs: nothing to download or install on each run.
+  test:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.1-noble # the same version as assets/package.json
+      options: --ipc=host
+    defaults:
+      run:
+        working-directory: assets
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.head }}
+          persist-credentials: false
+      - name: Install the test tools
+        run: npm ci
+      - name: Tests
+        run: npm test
+
+  # The README screenshots, taken at the same time as the tests (the release does not wait for them).
+  take-screenshots:
+    needs: plan
+    if: inputs.screenshots
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    container:
+      image: mcr.microsoft.com/playwright:v1.66.1-noble
+      options: --ipc=host
+    defaults:
+      run:
+        working-directory: assets
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.head }}
+          persist-credentials: false
+      - name: Install the test tools
+        run: npm ci
+      - name: Take the README screenshots
+        run: node tests/screenshots.mjs new-screenshots
+      - name: Keep the screenshots
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots
+          path: assets/new-screenshots # (in the checkout: a container sees runner.temp elsewhere)
+          retention-days: 14
+
+  release:
+    needs: [plan, test]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.plan.outputs.head }}
+      - name: Write the version number into the app
+        env:
+          VERSION: ${{ needs.plan.outputs.version }}
+        run: |
+          # Shown in the page footer; a new number also makes installed apps fetch the new files.
+          sed -i "s/^export const VERSION = \"dev\";/export const VERSION = \"$VERSION\";/" web/js/version.js
+          sed -i "s/^const VERSION = \"dev\";/const VERSION = \"$VERSION\";/" web/sw.js
+          grep -q "\"$VERSION\"" web/js/version.js
+          grep -q "\"$VERSION\"" web/sw.js
+          # The sum of every file, so that installed apps load only what has changed.
+          (cd web && find . -type f -printf '%P\n' | sort | xargs -d '\n' sha1sum |
+            jq -R -n '[inputs | {(.[42:]): .[:40]}] | add' > ../files.json && mv ../files.json .)
+      # Before the release: if this fails, the workflow can simply be run again.
+      - name: Upload the GitHub Pages site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: web/
+      - name: Create the release with the offline ZIP
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.plan.outputs.tag }}
+          HEAD: ${{ needs.plan.outputs.head }}
+        run: |
+          cp -r web offline
+          cp LICENSE README.md offline/
+          (cd offline && zip -q -r ../Saadi-web.zip .)
+          gh release create "$TAG" Saadi-web.zip --target "$HEAD" \
+            --title "Saadi $TAG" --notes-file .github/release-description.md --latest
+
+  deploy:
+    needs: release
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Publish the site
+        id: pages
+        uses: actions/deploy-pages@v5
+
+  # Commits the new README screenshots. A failure here does not affect the release.
+  screenshots:
+    needs: [take-screenshots, release]
+    if: inputs.screenshots && github.ref_type == 'branch'
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: screenshots
+          path: assets/screenshots
+      - name: Commit the screenshots
+        env:
+          ACTOR: ${{ github.actor }}
+          ACTOR_ID: ${{ github.actor_id }}
+        run: |
+          # Committed in the name of whoever started the run.
+          git config user.name "$ACTOR"
+          git config user.email "$ACTOR_ID+$ACTOR@users.noreply.github.com"
+          git add assets/screenshots
+          if git diff --cached --quiet; then echo "Screenshots unchanged."; exit 0; fi
+          git commit -m "Update screenshots"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
