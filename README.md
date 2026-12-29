@@ -53,6 +53,10 @@ Some tales are not retold, most of them about desire for boys and youths. They s
 
 Under every story stands the advice in plain words, Saadi's own lines that say it, and one thing to do today. The page **پندها** (Advice) has them by theme: kindness, justice, humility, contentment, silence and speech, work and learning, gratitude, and love and friendship. The first page shows one each day.
 
+## The gallery
+
+The page **نگارخانه** (Gallery) is for those who just want to look: all the pictures, old miniatures and new ones, each shown large with its source. From every old one a link leads to the untouched page at its museum or on Wikimedia Commons.
+
 ## The books
 
 | Gulistan · گلستان | Bustan · بوستان |

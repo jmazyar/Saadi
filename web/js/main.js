@@ -61,7 +61,11 @@ async function show({ keepPlace = false } = {}) {
     if (page === "") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); }
     else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
-    else if (page === "pictures") { html = views.pictures({ index, lang }); title = t.pictures; }
+    else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id }); title = t.gallery; }
+    else if (page === "pictures") {
+      const story = views.pictured(index).find((s) => s.id === id);
+      if (story) { html = views.picture({ index, story, lang, kind: views.KINDS.includes(more) ? more : "" }); title = story.title; }
+    }
     else if (views.BOOKS.includes(page)) { html = views.book({ index, lang, id: page[0] }); title = t[page]; }
     else if (page === "search") { html = views.search({ lang, query: id }); title = t.searchTitle; after = () => runSearch(index, id, mine).then(() => { if (back && mine === turn && scrollY < back.y) scrollTo(0, back.y); }); }
     else if (page === "story") {

@@ -88,8 +88,14 @@ summary { cursor: pointer; padding: 8px 0; color: var(--red); }
 .reader.in-book { grid-template-columns: minmax(230px, 22%) minmax(0, 1fr); }
 .reader figure { margin: 0; position: sticky; top: 20px; } .painting { display: block; width: 100%; max-height: calc(100vh - 150px); object-fit: contain; }
 figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; opacity: .85; overflow-wrap: anywhere; }
-.pictures { list-style: none; margin: 0; padding: 0; max-width: 860px; } .pictures li { display: flex; gap: 16px; padding: 12px 0; border-top: 1px solid #cdb27a; } .pictures img { flex: none; height: 84px; object-fit: cover; }
-.pictures div { min-width: 0; overflow-wrap: anywhere; } .pictures p { margin: 4px 0 0; font-size: 16px; line-height: 1.5; }
+.gallery-page { padding: 56px var(--side); background: #0d1a45; color: #fff3d6; } main > .gallery-page:only-child { flex: 1; } .gallery-page a:not(.button) { color: inherit; } .gallery-page h1, .gallery-page h2 { color: var(--light-gold); }
+.gallery-page .filter a:hover { background: #24397f; } .gallery-page .source { max-width: 860px; opacity: .85; overflow-wrap: anywhere; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 30px 26px; }
+.band ~ .gallery-page .gallery { grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
+.gallery a { text-decoration: none; text-align: center; line-height: 1.5; } .gallery img { display: block; width: 100%; height: auto; margin-bottom: 8px; box-shadow: 0 8px 22px #0007; transition: transform .2s; } .gallery a:hover img { transform: scale(1.03); } .gallery a:hover span { text-decoration: underline; }
+.viewer { flex: 1; padding: 18px var(--side) 40px; background: #0a1233; color: #fff3d6; } .viewer a:not(.button) { color: inherit; } .viewer .where { display: flex; justify-content: space-between; margin: 0 0 14px; color: inherit; }
+.viewer figure { margin: 0 auto; display: flex; gap: 40px; justify-content: center; align-items: center; } .viewer .painting { width: auto; max-width: 100%; height: auto; max-height: calc(100vh - 150px); min-height: 420px; }
+.viewer figcaption { max-width: 340px; font-size: 16px; opacity: 1; } .viewer h1 { font-size: 32px; color: var(--light-gold); } .viewer h1:lang(fa) { font-size: 27px; } .viewer .turn .red-line { color: inherit; border-color: currentColor; }
 article { container: verses / inline-size; min-width: 0; background: var(--paper); color: var(--ink); padding: 22px clamp(16px, 2.6vw, 40px) 30px; border: 3px solid var(--gold); box-shadow: inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--ground); }
 .tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; margin-bottom: 18px; }
 .tools .seg { border-color: #a07b3a; } .only-small { display: none; }
@@ -174,6 +180,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
 }
 @media (max-width: 900px) {
   .reader, .reader.in-book { grid-template-columns: minmax(0, 1fr); padding: 0 0 24px; gap: 0; }
+  .viewer { padding-inline: 0; } .viewer :is(.where, .turn) { padding-inline: var(--side); } .viewer figure { display: block; } .viewer figcaption { margin-top: 22px; } .viewer .painting { width: 100%; min-height: 0; } .viewer figcaption { max-width: none; }
   .reader figure { position: static; } .reader .leaf { width: min(64%, 300px); margin-block: 18px; } .painting { max-height: 82vh; } figcaption { margin: 8px var(--side) 14px; }
   aside { display: none; } .only-small { display: inline; }
   article { border-inline: 0; box-shadow: none; }
@@ -183,6 +190,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
   body { font-size: 17px; }
   #top nav { order: 3; width: 100%; justify-content: space-between; gap: 4px 6px; font-size: clamp(13.5px, 4.1vw, 17px); }
   .cards, .cards.small { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
+  .gallery, .band ~ .gallery-page .gallery { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .gallery-page { padding-block: 36px; }
   .card strong, .small .card strong { font-size: 20px; } .card strong:lang(fa) { font-size: 16px; } .card span { font-size: 16px; line-height: 1.4; }
   .english { font-size: 19px; }
 }

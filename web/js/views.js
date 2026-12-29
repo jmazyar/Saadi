@@ -54,6 +54,7 @@ export function dailyAdvice(story, lang) {
 <p class="buttons"><a class="button gold" href="#/story/${story.id}">${t.readStory}</a><button type="button" class="button line-button" data-another="${story.id}">${t.another}</button></p>`;
 }
 
+const SHOWN = ["snow-water", "wolf-cub", "branch-cutter", "dawn-chorus", "ghazali-asks", "dancing-camel"]; // pictures of the gallery on the first page
 const FAMOUS = ["children-of-adam", "boat", "raindrop", "fox", "clay", "abraham", "candle", "merchant"];
 
 export function home({ index, lang, today }) {
@@ -66,6 +67,8 @@ export function home({ index, lang, today }) {
 <section class="paper"><h2>${t.famous}</h2><div class="cards">${FAMOUS.map((id) => storyCard(index.stories.find((s) => s.id === id), index, lang)).join("")}</div>
 <p class="after"><a class="button red" href="#/stories">${t.allStories} (${num(index.stories.length, lang)})</a></p></section>
 <section class="green"><h2>${t.themesTitle}</h2><ul class="themes">${index.themes.map((id) => `<li><a href="#/advice/${id}"><strong>${t.themes[id]}</strong><span>${t.themeText[id]}</span></a></li>`).join("")}</ul></section>
+<section class="gallery-page"><h2>${t.gallery}</h2><p class="intro">${t.galleryText}</p>${frames(pictured(index).filter((s) => SHOWN.includes(s.id)), "")}
+<p class="after"><a class="button gold" href="#/pictures">${t.allPictures} (${num(pictured(index).length, lang)})</a></p></section>
 <section class="paper"><h2>${t.booksTitle}</h2><div class="two-books">${BOOKS.map((page) => bookCard(page[0], page)).join("")}</div></section>${band}
 <section class="offline"><div><h2>${t.offTitle}</h2><p>${t.offText}</p></div><div class="buttons"><button type="button" class="button gold" data-install>${t.install}</button></div></section>`;
 }
@@ -152,12 +155,32 @@ function pictureSource(c, lang) {
   return `${t.pictureFrom} ${oldPage(c)}${c.cuts.length ? `<br>${t.figuresFrom} ${c.cuts.map(oldPage).join(" · ")}` : ""}`;
 }
 
-/** All pictures with their sources. */
-export function pictures({ index, lang }) {
+/** The stories whose picture is in the gallery: "old" pages, "new" ones, or all of them, the old ones first. */
+export const pictured = (index, kind) => {
+  const isNew = (s) => Boolean(index.pictures[s.id].painted);
+  const all = index.stories.filter((s) => s.painted);
+  return [...(kind === "new" ? [] : all.filter((s) => !isNew(s))), ...(kind === "old" ? [] : all.filter(isNew))];
+};
+const frames = (list, kind) => `<div class="gallery">${list.map((s) => `<a href="#/pictures/${s.id}${kind ? `/${kind}` : ""}"><img src="img/${s.id}-small.avif" alt="" width="440" height="616" loading="lazy"><span>${esc(s.title)}</span></a>`).join("")}</div>`;
+export const KINDS = ["old", "new"];
+
+/** The gallery: every picture, to look at. */
+export function pictures({ index, lang, kind }) {
   const t = WORDS[lang];
-  const item = (id, file, href, title) => `<li><img src="img/${file}.avif" alt="" width="60" height="84" loading="lazy"><div><a href="${href}">${esc(title)}</a><p>${pictureSource(index.pictures[id], lang)}</p></div></li>`;
-  return `<section class="paper full"><h1>${t.pictures}</h1><p class="intro">${t.picturesText}</p>
-<ul class="pictures">${item("hero", "hero-small", "#/", t.firstPage)}${index.stories.filter((s) => s.painted).map((s) => item(s.id, `${s.id}-small`, `#/story/${s.id}`, s.title)).join("")}</ul></section>`;
+  const list = pictured(index, kind);
+  return `<section class="gallery-page"><h1>${t.gallery}</h1><p class="intro">${t.galleryText}</p>
+${filter("pictures", kind, [["", t.all], ["old", t.oldPictures], ["new", t.newPictures]])}
+${frames(list, kind)}
+<p class="source">${t.picturesText}</p><p class="source">${t.firstPage}: ${pictureSource(index.pictures.hero, lang)}</p></section>`;
+}
+
+/** One picture, as large as the screen allows. */
+export function picture({ index, story: s, lang, kind }) {
+  const t = WORDS[lang];
+  const list = pictured(index, kind), at = list.indexOf(s), end = kind ? `/${kind}` : "", page = index.pictures[s.id];
+  return `<section class="viewer"><p class="where"><a href="#/pictures${end}">${t.gallery}</a> <span>${num(at + 1, lang)} ${t.of} ${num(list.length, lang)}</span></p>
+<figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption><h1>${esc(s.title)}</h1><p>${pictureSource(page, lang)}</p><p class="buttons"><a class="button gold" href="#/story/${s.id}">${t.readStory}</a>${page.painted ? "" : `<a class="button line-button" href="${esc(page.url)}" target="_blank" rel="noopener">${t.originalPage}</a>`}</p></figcaption></figure>
+${turn({ before: list[at - 1], after: list[at + 1], prev: t.prev, next: t.next, href: (x) => `#/pictures/${x.id}${end}` })}</section>`;
 }
 
 /** A story: in simple words, or (with `section`) as Saadi wrote it. */

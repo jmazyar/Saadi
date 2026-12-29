@@ -34,7 +34,7 @@ while (!(await ready()) && Date.now() - start < 60000) await page.waitForTimeout
 say(await ready(), `saved for offline use after ${Math.round((Date.now() - start) / 1000)} s`);
 
 await context.setOffline(true);
-for (const [hash, wanted] of [["#/", ".hero h1"], ["#/story/boat", ".tale p"], ["#/read/b8-7", ".couplet"], ["#/pictures", ".pictures li"], ["#/search/دل", "#results li"]]) {
+for (const [hash, wanted] of [["#/", ".hero h1"], ["#/story/boat", ".tale p"], ["#/read/b8-7", ".couplet"], ["#/pictures", ".gallery img"], ["#/search/دل", "#results li"]]) {
   await page.goto(url + hash);
   await page.reload().catch(() => {});
   const there = await page.waitForSelector(wanted, { timeout: 15000 }).then(() => true, () => false);

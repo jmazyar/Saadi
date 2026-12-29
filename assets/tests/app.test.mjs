@@ -277,15 +277,31 @@ test("a picture names the old page it is from, or says that it was painted with 
   await page.waitForFunction(() => /painted with AI/.test(document.querySelector("figcaption")?.textContent));
   await page.locator("#foot .credit summary").last().click();
   await page.click('#foot a[href="#/pictures"]');
-  await page.waitForSelector(".pictures");
-  assert.equal(await page.locator(".pictures li").count(), Object.keys(credits).length, "the first page and every story with a painting");
-  assert.equal(await page.locator('.pictures a[rel="noopener"]').count(), 2);
+  await page.waitForSelector(".gallery");
+  assert.equal(await page.locator(".gallery a").count(), Object.keys(credits).length - 1, "every story with a picture; the picture of the first page has only its credit");
+  await page.click('.filter a[href="#/pictures/old"]');
+  await page.waitForFunction(() => document.querySelectorAll(".gallery a").length === 1);
+  await page.click(".gallery a");
+  await page.waitForSelector(".viewer .painting");
+  assert.equal(await page.locator('.viewer figcaption a[rel="noopener"]').count(), 3, "its two sources, and the button to the untouched page");
+});
+
+test("in the gallery the arrow keys turn to the next picture, and the way leads to its story", async () => {
+  await open("#/pictures/new");
+  const [first, second] = await page.locator(".gallery a").evaluateAll((links) => links.map((a) => a.hash));
+  await page.click(".gallery a");
+  await page.waitForSelector(".viewer");
+  await page.keyboard.press("ArrowLeft"); // from right to left
+  await page.waitForFunction((hash) => location.hash === hash, second);
+  await page.waitForSelector(`.viewer a.gold[href="#/story/${second.split("/")[2]}"]`);
+  await page.goBack();
+  await page.waitForFunction((hash) => location.hash === hash, first);
 });
 
 for (const lang of ["fa", "en"]) {
   test(`nothing is wider than a phone's screen, and every picture loads (${lang})`, async () => {
     await open("", { lang, viewport: { width: 360, height: 760 } });
-    for (const hash of ["#/", "#/stories", "#/advice", "#/pictures", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
+    for (const hash of ["#/", "#/stories", "#/advice", "#/pictures", "#/pictures/boat", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
       await page.evaluate(() => { document.getElementById("main").innerHTML = ""; });
       await page.goto(url + hash);
       if (hash === "#/") await page.reload();
