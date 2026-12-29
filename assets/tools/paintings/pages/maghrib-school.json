@@ -1,23 +1,19 @@
 {
- "page": "File:Laylā and Majnūn at school.png",
+ "page": "maghrib-school-page.webp",
  "crop": [
-  188,
-  540,
-  1269,
-  2181
+  0,
+  0,
+  1226,
+  1892
  ],
- "panel": [
-  0.75,
-  0
- ],
+ "panel": "tl",
  "fresh": 0.4,
- "border": "rose",
+ "border": "green",
  "credit": {
-  "title": "Layla and Majnun at school, from a Khamsa of Nizami",
-  "artist": "Ascribed to Mirak and Bihzad, and to Qasim 'Ali",
-  "date": "1494–95",
-  "place": "The British Library, London (Or. 6810)",
+  "title": "Miniature from a manuscript, indoor scene",
+  "date": "1528",
+  "place": "Minneapolis Institute of Art, Minneapolis",
   "licence": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Laylā_and_Majnūn_at_school.png"
+  "url": "https://collections.artsmia.org/art/90323"
  }
 }

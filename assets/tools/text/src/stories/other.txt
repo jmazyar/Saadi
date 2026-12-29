@@ -400,12 +400,12 @@ en.blurb: A ruler sends for a purse of gold that a dead man left behind. The gua
 en.verse: “This gold is not mine; it belongs to this child.”
 en.advice: Kings are the fathers of orphans, says Saadi, and should care for them better than a father. Never take from one who cannot defend himself.
 en.today: Make sure today that someone gets what belongs to them.
-en.alt: A guardian leads a small child with a purse of gold in its arms before a ruler, who bends down in tears
+en.alt: A bearded man in a blue robe brings a small boy before a king who sits on a carpet in his palace.
 fa.title: زر یتیم
 fa.blurb: حاکم کیسهٔ زری را می‌خواهد که از مرده‌ای مانده است. وصی زر را می‌آورد و کودک را هم.
 fa.advice: سعدی می‌گوید پادشاهان پدر یتیمان‌اند و باید بهتر از پدر غمخوارشان باشند. هرگز از کسی که نمی‌تواند از خودش دفاع کند چیزی نگیر.
 fa.today: امروز کاری کن که حق کسی به دستش برسد.
-fa.alt: وصی کودکی را که کیسهٔ زر در آغوش دارد پیش حاکمی آورده و حاکم با چشم گریان خم شده است
+fa.alt: مردی ریش‌دار با جامهٔ آبی پسربچه‌ای را پیش پادشاهی می‌آورد که در کاخش بر فرش نشسته است.
 scene: In a hall with a red carpet an honest guardian in a brown robe leads a small child, who hugs a purse of gold, before the ruler. The ruler has come down from his throne and bends over the child with tears in his eyes, his hand on its head.
 A man died and left a purse of gold and a little child. The ruler of that time sent to the guardian and demanded the gold.
 The guardian put the gold into the child’s arms and brought them both to the ruler. “This gold is not mine,” he said. “It belongs to this child. If you want it, take it from him, so that you can give it back to him on the Day of Judgement.”
@@ -540,12 +540,12 @@ en.blurb: A king is worried about the Day of Judgement and asks a hermit what to
 en.verse: “Fear God today, and do not be afraid tomorrow.”
 en.advice: Worry about the future helps nobody. Do what is right now, and you need not be afraid later.
 en.today: Turn one worry about tomorrow into something that you do today.
-en.alt: A worried king has dismounted before a hermit’s cave and listens to the old man
+en.alt: A prince with a shield sits between two bearded hermits, one with a lute, under a great tree by the water.
 fa.title: امروز بترس
 fa.blurb: پادشاهی نگران روز قیامت است و از زاهدی چاره می‌جوید.
 fa.advice: نگرانی از آینده به درد کسی نمی‌خورد. حالا کار درست را بکن تا بعد نترسی.
 fa.today: امروز یکی از نگرانی‌هایت برای فردا را به یک کار تبدیل کن و انجامش بده.
-fa.alt: پادشاهی نگران پیش غار زاهدی از اسب پیاده شده و به حرف پیرمرد گوش می‌دهد
+fa.alt: شاهزاده‌ای با سپرش زیر درختی بزرگ در کنار آب میان دو زاهد ریش‌دار نشسته که یکی سازی در دست دارد است.
 scene: Among violet and turquoise rocks an old hermit sits at the mouth of his cave. A king in a splendid robe has dismounted and stands before him with a worried face, his hand on his heart, while a groom holds the white horse.
 “I am very troubled by the terror of the Day of Judgement,” said a king to a hermit.
 “Fear God today,” said the hermit, “and do not be afraid tomorrow.”

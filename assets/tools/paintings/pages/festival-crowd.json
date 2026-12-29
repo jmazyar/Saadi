@@ -1,0 +1,20 @@
+{
+ "page": "festival-crowd-page.webp",
+ "crop": [
+  0,
+  0,
+  1890,
+  2835
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "rose",
+ "credit": {
+  "title": "The game of wolf-running in Tabriz, from an Akbar-nama (Book of Akbar)",
+  "artist": "Banavari 1",
+  "date": "c. 1595–1600",
+  "place": "The Cleveland Museum of Art, Cleveland",
+  "licence": "CC0",
+  "url": "https://clevelandart.org/art/2003.38"
+ }
+}

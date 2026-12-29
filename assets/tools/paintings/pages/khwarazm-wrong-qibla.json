@@ -1,0 +1,19 @@
+{
+ "page": "khwarazm-wrong-qibla-page.webp",
+ "crop": [
+  0,
+  0,
+  1900,
+  2850
+ ],
+ "panel": "tr",
+ "fresh": 0.4,
+ "border": "rose",
+ "credit": {
+  "title": "Folio from a Manuscript of Nizami’s Khamsa, from the Iskandarnama",
+  "date": "circa 1500-1525",
+  "place": "Los Angeles County Museum of Art, Los Angeles",
+  "licence": "Public domain",
+  "url": "https://collections.lacma.org/object/52303"
+ }
+}

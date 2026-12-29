@@ -1,0 +1,20 @@
+{
+ "page": "fear-today-page.webp",
+ "crop": [
+  0,
+  0,
+  1209,
+  1814
+ ],
+ "panel": "bl",
+ "fresh": 0.4,
+ "border": "plain",
+ "credit": {
+  "title": "Prince and ascetics, from the Late Shah Jahan Album",
+  "artist": "Govardhan",
+  "date": "c. 1630",
+  "place": "The Cleveland Museum of Art, Cleveland",
+  "licence": "CC0",
+  "url": "https://clevelandart.org/art/1971.79"
+ }
+}

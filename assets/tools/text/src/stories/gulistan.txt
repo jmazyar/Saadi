@@ -108,12 +108,12 @@ en.blurb: A vizier saves a robber’s young son and brings him up like his own.
 en.verse: “In the end the wolf’s cub becomes a wolf, even if it grows up among people. To do good to the bad is the same as to do bad to the good.”
 en.advice: A person whose root is bad does not become good by teaching, just as nobody makes a good sword from bad iron. To do good to the bad is like doing bad to the good.
 en.today: Before you do a favour for someone who is known to harm others, ask who will pay for it.
-en.alt: Armed men lead captives with tied hands before a king on a horse, below a rocky hill where others still hide
+en.alt: A vizier in a green coat pleads before a king on a golden throne for a young captive, while guards lead bound robbers below
 fa.title: گرگ‌زاده
 fa.blurb: وزیری پسر جوان یکی از دزدان را از مرگ می‌رهاند و چون فرزند خود می‌پرورد.
 fa.advice: کسی که بنیادش بد است با تربیت نیک نمی‌شود، همان‌گونه که از آهن بد شمشیر خوب نمی‌سازند. نیکی کردن با بدان مانند بدی کردن با نیکان است.
 fa.today: پیش از آن که به کسی که مردم‌آزار است خوبی کنی، بپرس چه کسی تاوانش را می‌دهد.
-fa.alt: مردان جنگی اسیران دست‌بسته را پیش پادشاهی سوار بر اسب آورده‌اند و چند تن هنوز پشت صخره‌ها پنهان‌اند
+fa.alt: وزیری سبزپوش پیش شاهی که بر تخت زرین نشسته برای پسری اسیر شفاعت می‌کند و پایین‌تر نگهبانان دزدان دست‌بسته را می‌برند
 A band of robbers lived on a mountain top and closed the road to every caravan. The king’s men waited until the robbers came home one night, tired and loaded with stolen goods. When they were asleep, the soldiers sprang out, tied their hands and brought them to the king.
 The king ordered that all of them should die. Among them was a boy who had only just grown up. A vizier kissed the foot of the throne. “He has not yet tasted the fruit of life,” he begged. “He is still a child. Among good people he will learn good ways.”
 “A person whose root is bad does not take on the light of the good,” said the king. “It is better to cut off their whole line. To put out a fire and leave the embers is not wise. Nor is it wise to kill a snake and keep its young.” But others begged too, and at last he said: “I spare him, although I do not think it is wise.”
@@ -3840,12 +3840,12 @@ en.blurb: A cruel schoolmaster is driven out, and a kind one takes his place. Th
 en.verse: “A king sent his son to school and laid a silver tablet in his lap. On the tablet was written in gold: ‘The harshness of the teacher is better than the love of the father.’”
 en.advice: In Saadi’s view a teacher who frightens nobody teaches nobody. Too much gentleness lets children throw away their time.
 en.today: Keep to one rule today that you have been too soft about, with yourself or with others.
-en.alt: Children read and write around an old schoolmaster in a courtyard under a tall plane tree.
+en.alt: A teacher in blue sits with a long stick while a helper holds up a boy's feet for a beating and another boy reads his tablet.
 fa.title: معلم مهربان و معلم سخت‌گیر
 fa.blurb: معلمی ستمگر را بیرون می‌کنند و مردی مهربان جایش را می‌گیرد. سپس سعدی دوباره از آنجا می‌گذرد.
 fa.advice: به نظر سعدی، معلمی که هیچ‌کس از او حساب نبرد به کسی چیزی یاد نمی‌دهد. نرمی بیش از اندازه وقت کودکان را هدر می‌دهد.
 fa.today: امروز پای یکی از قاعده‌هایی بایست که در آن با خودت یا دیگران زیادی نرم بوده‌ای.
-fa.alt: کودکان در حیاطی زیر درخت چنار بلندی، دور آموزگار پیر خود می‌خوانند و می‌نویسند.
+fa.alt: آموزگاری آبی‌پوش با چوبی بلند نشسته است، دستیارش پاهای پسری را برای تنبیه بالا گرفته و پسر دیگری لوحش را می‌خواند.
 scene: In a school beside a mosque children in bright clothes tumble about, play leapfrog and break their wooden writing tablets over one another’s heads around a mild, white-bearded teacher. In the doorway the first master, sour-faced and with a stick under his arm, is being led back in by two townsmen, and Saadi watches in surprise.
 In the Maghreb Saadi saw a schoolmaster who was sour-faced, bitter-tongued, ill-tempered, cruel, greedy and without restraint. The sight of him spoiled people’s day, and his way of reading the Quran darkened their hearts. A crowd of innocent boys and girls suffered under him. They dared not laugh or speak. He would slap one child’s cheek and put another’s legs in the stocks.
 At last people learned something of his wickedness, beat him and drove him out. They gave the school to a good, pious and gentle man who spoke only when he had to and never said a word that hurt anyone.
@@ -3896,12 +3896,12 @@ en.blurb: A king gives his son to a tutor, and years later he wants to know why 
 en.verse: “Silver and gold do come out of stones, but not every stone has gold and silver in it. The star Canopus shines on the whole world. In one place it makes rough sacking of the hide, in another it makes fine leather.”
 en.advice: Teaching may be the same for all, but natures are different. The same light does not bring out the same thing in everyone.
 en.today: Before you compare two people today, name one thing that each of them does well.
-en.alt: A king on his throne questions a scholar with a book, while a prince looks away and two students read
+en.alt: A king sits before a flowered curtain under cypress trees, while a boy in blue sits beside his teacher in front of him.
 fa.title: شاهزاده‌ای که چیزی نیاموخت
 fa.blurb: شاهی پسرش را به آموزگاری می‌سپارد و پس از چند سال می‌پرسد چرا پسران خود آموزگار این همه بیشتر آموخته‌اند.
 fa.advice: آموزش برای همه یکی است، اما سرشت‌ها یکی نیست. یک نور در همه یک چیز پدید نمی‌آورد.
 fa.today: امروز پیش از آن که دو نفر را با هم بسنجی، از هر کدام یک هنر نام ببر.
-fa.alt: پادشاهی بر تخت از دانشمندی کتاب‌به‌دست بازخواست می‌کند؛ شاهزاده رو برگردانده و دو شاگرد کتاب می‌خوانند
+fa.alt: پادشاهی زیر درختان سرو جلو پرده‌ای گل‌دار نشسته و پسری آبی‌پوش کنار آموزگارش روبه‌روی اوست.
 scene: A king on a low golden throne leans forward and questions a white-bearded scholar who holds a closed book. The bored prince in rich clothes looks out at the garden, while the scholar’s two sons in plain robes read together.
 A king brought his son to a learned man. “This boy is your child now,” he said. “Teach him just as you teach one of your own.”
 The scholar accepted. For several years he worked hard with the prince, and it led nowhere. In the same years his own sons became masters of learning and fine speech.
@@ -3922,12 +3922,12 @@ en.blurb: An old teacher tells his pupil how a human being could rise higher tha
 en.verse: “God did not forget you when you were only a drop, hidden and without sense. Do you think now, you of little spirit, that he will forget to give you your daily bread?”
 en.advice: We think all day about our living and hardly ever about the One who gives it. He who did not forget us before we were born will not forget us now.
 en.today: When you eat today, stop before the first bite and think for a moment about where it comes from.
-en.alt: An old teacher under a tree speaks to a young pupil, with a round loaf on a cloth between them
+en.alt: A bearded man and a boy sit talking under a plane tree with a bowl between them.
 fa.title: روزی و روزی‌ده
 fa.blurb: پیری به شاگردش می‌گوید آدمی چگونه می‌توانست از فرشتگان هم بالاتر برود.
 fa.advice: همهٔ روز در فکر روزی هستیم و کمتر به یاد روزی‌ده می‌افتیم. آن که پیش از زاده شدن فراموشمان نکرد، اکنون هم فراموشمان نمی‌کند.
 fa.today: امروز سر سفره، پیش از لقمهٔ اول دمی درنگ کن و بیندیش که این نان از کجا آمده است.
-fa.alt: پیری زیر درخت با شاگرد جوانش سخن می‌گوید و گرده‌ای نان روی سفره میانشان است
+fa.alt: مردی ریش‌دار و پسری زیر درخت چنار نشسته‌اند و با هم سخن می‌گویند؛ کاسه‌ای میان آنهاست.
 scene: Under a plane tree beside a small stream an old teacher in a patched robe points upward as he talks to a kneeling young pupil. A single round loaf lies on a cloth between them.
 Saadi heard an old teacher speak to one of his pupils.
 “My son,” said the old man, “people tie their hearts to their daily bread. If they tied them as firmly to the Giver of the bread, they would rise higher than the angels.”
@@ -4274,12 +4274,12 @@ en.blurb: People ask the great scholar how he came to know so much.
 en.verse: “Ask whatever you do not know; for the small shame of asking will show you the way to the honour of knowing.”
 en.advice: Nobody is born knowing. The one who is not ashamed to ask is the one who learns.
 en.today: Ask one question today that you have been too shy to ask.
-en.alt: An old scholar sits among his books and answers the students around him
+en.alt: Four bearded scholars in turbans sit on a terrace by the water and talk over open books.
 fa.title: غزالی چگونه دانشمند شد
 fa.blurb: از دانشمند بزرگ می‌پرسند این همه دانش را از کجا آورده است.
 fa.advice: هیچ‌کس دانا به دنیا نمی‌آید. کسی یاد می‌گیرد که از پرسیدن خجالت نکشد.
 fa.today: امروز یکی از پرسش‌هایی را که تا حالا از پرسیدنش خجالت کشیده‌ای بپرس.
-fa.alt: دانشمندی پیر میان کتاب‌هایش نشسته و به شاگردان دور و برش پاسخ می‌دهد
+fa.alt: چهار دانشمند ریش‌دار و دستاربه‌سر روی سکویی کنار آب نشسته‌اند و با کتاب‌های باز گفت‌وگو می‌کنند.
 scene: In the blue-tiled arcade of a college an old scholar with a white beard and a large turban sits on a carpet among open books. A ring of students kneels around him, and one young man raises his hand to ask.
 Saadi says that two things are against good sense: to take medicine by guessing, and to travel an unknown road without a caravan.
 Someone once asked Imam Muhammad Ghazali: “How did you reach such a high place in learning?”
@@ -4320,12 +4320,12 @@ en.blurb: Of all the famous trees only one is called free, and it is the one tha
 en.verse: “If you are able, be generous like the date palm. If you are not, be free like the cypress.”
 en.advice: Give when you have something to give. When you have nothing, stay free and cheerful, and do not hang your heart on what passes.
 en.today: Let go of one small thing today that you have been worrying about losing.
-en.alt: A tall green cypress stands between a blossoming tree and a bare one, and two men talk beneath it
+en.alt: Two men in turbans sit talking on a carpet beside tall cypresses, below pink rocks and a castle.
 fa.title: چرا سرو را آزاد می‌گویند
 fa.blurb: میان همهٔ درختان نامدار تنها یکی را آزاد می‌خوانند، همان که میوه ندارد.
 fa.advice: اگر چیزی داری ببخش. اگر نداری، آزاد و شاد بمان و دل به چیزهای گذرا نبند.
 fa.today: امروز نگرانی از دست دادن یک چیز کوچک را کنار بگذار.
-fa.alt: سروی بلند و سبز میان درختی پرشکوفه و درختی بی‌برگ ایستاده و دو مرد زیر آن گفت‌وگو می‌کنند
+fa.alt: دو مرد دستاربه‌سر کنار سروهای بلند روی فرشی نشسته‌اند و گفت‌وگو می‌کنند؛ پشت سرشان صخره‌های صورتی و یک قلعه است.
 scene: A tall dark-green cypress stands by a winding stream, with a tree in pink blossom on one side and a bare autumn tree on the other. At its foot a white-bearded sage points up at it while a young man listens.
 A wise man was asked: “God has made so many famous trees that bear fruit. Yet people call none of them free except the cypress, which has no fruit at all. What is the reason?”
 “Every tree has its own fruit and its own season,” he said. “When the time comes, it is fresh. When the time is over, it withers. The cypress has no part in this. It is always green and fine. And that is how free people are.”

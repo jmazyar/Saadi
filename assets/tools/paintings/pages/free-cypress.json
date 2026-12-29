@@ -1,0 +1,19 @@
+{
+ "page": "free-cypress-page.webp",
+ "crop": [
+  0,
+  0,
+  1791,
+  2687
+ ],
+ "panel": "tr",
+ "fresh": 0.4,
+ "border": "green",
+ "credit": {
+  "title": "Gorgin Leads Bizhan Astray (recto), Text (verso), Folio from a Shahnama (Book of Kings)",
+  "date": "1620-1625",
+  "place": "Los Angeles County Museum of Art, Los Angeles",
+  "licence": "Public domain",
+  "url": "https://collections.lacma.org/object/34351"
+ }
+}

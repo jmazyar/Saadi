@@ -4,6 +4,7 @@
 
 A recipe (pages/ID.json):
   "page"    title of the file on Wikimedia Commons ("File:….jpg"); it is downloaded once to download/
+            or, from the site of a museum, the name of the picture kept next to the recipe ("ID-page.webp")
   "crop"    [x0, y0, x1, y1] in pixels of that file: the part that fills the frame (the height follows from the width and the border)
   "panel"   the verse: "tl", "tr", "bl", "br", [x, y] as parts of the frame, or null for none
   "flip"    true to mirror the picture

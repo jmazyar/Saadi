@@ -1,0 +1,19 @@
+{
+ "page": "bread-onions-feast-page.webp",
+ "crop": [
+  0,
+  0,
+  1900,
+  2850
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "lapis",
+ "credit": {
+  "title": "Courtyard Scene",
+  "date": "early 17th century",
+  "place": "Minneapolis Institute of Art, Minneapolis",
+  "licence": "Public domain",
+  "url": "https://collections.artsmia.org/art/1199"
+ }
+}

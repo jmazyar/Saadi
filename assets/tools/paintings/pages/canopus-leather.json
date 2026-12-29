@@ -1,0 +1,19 @@
+{
+ "page": "canopus-leather-page.webp",
+ "crop": [
+  0,
+  0,
+  1520,
+  2280
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "rose",
+ "credit": {
+  "title": "The young prince is presented to the king, his father, by his teacher, but refuses to speak, from a Tuti-nama (Tales of a Parrot): Eighth Night",
+  "date": "c. 1560",
+  "place": "The Cleveland Museum of Art, Cleveland",
+  "licence": "CC0",
+  "url": "https://clevelandart.org/art/1962.279.54.b"
+ }
+}

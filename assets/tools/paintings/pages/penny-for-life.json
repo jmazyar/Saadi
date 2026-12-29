@@ -1,0 +1,19 @@
+{
+ "page": "penny-for-life-page.webp",
+ "crop": [
+  0,
+  0,
+  1304,
+  1956
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "rose",
+ "credit": {
+  "title": "Miniature from a manuscript, outdoor scene",
+  "date": "1528",
+  "place": "Minneapolis Institute of Art, Minneapolis",
+  "licence": "Public domain",
+  "url": "https://collections.artsmia.org/art/90324"
+ }
+}

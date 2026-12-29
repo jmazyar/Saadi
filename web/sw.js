@@ -62,9 +62,10 @@ const LATER = [
   "leopard-wound", "friends-kilim", "when-i-forget", "tatar-cap", "barefoot-pilgrim", "onion-hermit", "robbers-of-greece",
   "dreadful-singer", "ten-man-supper", "better-than-they-think", "tuned-lute", "scattered-and-gathered", "dawn-chorus", "dancing-camel",
   "crown-at-the-gate", "winter-sun", "prison-of-wind", "ten-dinars-hundred", "bread-in-prayer", "boxer-abroad", "cave-and-kings-table",
-  "frozen-stones", "snow-water", "window-of-majnun", "maghrib-school", "tomb-green-grass", "balkh-escort", "branch-cutter",
-  "ghur-donkeys", "sword-of-kindness", "harvest-on-fire", "majnun-message", "mat-on-the-waves", "judge-turban", "salih-cold-mosque",
-  "shroud-speech",
+  "frozen-stones", "snow-water", "window-of-majnun", "maghrib-school", "canopus-leather", "bread-and-giver", "tomb-green-grass",
+  "balkh-escort", "ghazali-asks", "free-cypress", "branch-cutter", "ghur-donkeys", "boxer-jawbone", "sword-of-kindness",
+  "penny-for-life", "harvest-on-fire", "majnun-message", "mat-on-the-waves", "judge-turban", "salih-cold-mosque", "silk-armour",
+  "khwarazm-wrong-qibla", "bread-onions-feast", "nizamiyya-envy", "shroud-speech", "festival-crowd", "orphans-gold", "fear-today",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));

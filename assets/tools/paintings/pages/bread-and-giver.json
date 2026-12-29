@@ -1,0 +1,20 @@
+{
+ "page": "bread-and-giver-page.webp",
+ "crop": [
+  0,
+  0,
+  719,
+  1100
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "grey",
+ "credit": {
+  "title": "Youth Confesses his Falling in Love to his Father",
+  "artist": "Muhammad `Ali Naqqash Mashhadi",
+  "date": "1657",
+  "place": "The Walters Art Museum, Baltimore",
+  "licence": "CC0",
+  "url": "https://art.thewalters.org/object/W.649.9A/"
+ }
+}

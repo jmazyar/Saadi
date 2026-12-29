@@ -558,12 +558,12 @@ en.blurb: A hungry boxer carries mud on his back and hopes to dig up a treasure.
 en.verse: “Is this not how a mouth looks under the earth? Suppose that it ate sugar, or suppose that it swallowed grief. In the moment when a man’s state changes, death takes both load and crown from his head. Sorrow and joy do not last. What lasts is the reward of deeds, and a good name.”
 en.advice: Sweet and bitter days both come to an end. Only kindness lasts, so give, even in hard times.
 en.today: When something bitter troubles you today, ask whether it will still matter in a year.
-en.alt: A strong man in work clothes kneels with a spade by a hole in the ground and looks at an old jawbone
+en.alt: A man in a red coat swings a hoe over his head and digs a pit among coloured rocks.
 fa.title: مشت‌زن و استخوان چانه
 fa.blurb: مشت‌زنی گرسنه گل می‌کشد و آرزو دارد گنجی از زمین درآورد. چیز دیگری پیدا می‌کند.
 fa.advice: روزهای شیرین و تلخ هر دو می‌گذرند. تنها کرم می‌ماند، پس ببخش، حتی در تنگدستی.
 fa.today: امروز اگر چیزی به کامت تلخ شد، از خودت بپرس آیا سال دیگر هم مهم خواهد بود.
-fa.alt: مردی تنومند با جامهٔ کار و بیل کنار گودالی زانو زده و به استخوان چانه‌ای کهنه نگاه می‌کند
+fa.alt: مردی با جامهٔ سرخ کلنگش را بالای سر برده و میان سنگ‌های رنگارنگ گودال می‌کند.
 scene: A broad-shouldered man in rolled-up, clay-stained work clothes kneels beside a fresh hole with his spade and holds an old jawbone in thought. A basket of mud stands behind him, and in the distance rich people picnic in a garden.
 A boxer had no luck and no living, neither supper nor breakfast. One cannot eat by one’s fists, and so his stomach forced him to carry mud on his back. He was always bitter. He quarrelled with the world, and then he quarrelled with his fate.
 When he saw how sweetly others lived, he swallowed bitter tears. “Has anyone seen a harder life than this?” he said. “They have honey, chicken and lamb, and my bread never sees a leaf of green. Is it fair that I go bare and the cat has a fur coat? If only my foot would sink into a treasure here in the mud! Then I could shake off this dust and enjoy myself for a while.”
@@ -1219,12 +1219,12 @@ en.blurb: A young man is led to his death, and an old beggar in the crowd rememb
 en.verse: “People put a seed into the ground so that it may bear fruit on the day of need. A grain of barley can hold back a great disaster. Have you not heard how a staff killed Uj, the giant? There is a true saying, after all, of the chosen Prophet: giving and goodness keep misfortune away.”
 en.advice: A good deed is a seed. Even a very small one can bear fruit on the day when you need it most.
 en.today: Give a small coin or a small help today, and do not think it too little.
-en.alt: An old beggar in chains speaks boldly before the king’s throne; through the gate a young man is seen running away
+en.alt: In a flowery meadow a man in a red robe and a young man in blue stand beside a gallows, where a prisoner stands bare-chested with his hands behind his back.
 fa.title: سکه‌ای که جانی را خرید
 fa.blurb: جوانی را به کشتنگاه می‌برند و گدایی پیر در میان جمعیت او را به یاد می‌آورد.
 fa.advice: نیکی مثل دانه است. حتی کوچک‌ترینش شاید روزی که سخت درمانده‌ای بار بدهد.
 fa.today: امروز سکه‌ای کوچک یا کمکی اندک بده و آن را ناچیز نشمار.
-fa.alt: گدایی پیر و دربند، بی‌باک پیش تخت شاه سخن می‌گوید و از میان دروازه جوانی دیده می‌شود که می‌گریزد
+fa.alt: در دشتی پرگل، مردی با جامهٔ سرخ و جوانی آبی‌پوش کنار چوبهٔ دار ایستاده‌اند و یک زندانی با بالاتنهٔ برهنه و دست‌های بسته زیر دار است.
 scene: Before a throne in a tiled hall a ragged old dervish, bound by the neck between two Turkish guards, speaks to the king with an open face. Through the gate behind them a young man runs away across the square while the crowd looks the other way.
 A young man had once given an old beggar a small coin and made his wish come true. Then heaven seized the young man for some crime, and the sultan sent him to the place of execution.
 The Turkish guards ran about, and people crowded at the doors, in the streets and on the roofs. The old dervish saw the young man a prisoner in the middle of it all, and his heart ached for him, because the boy had once made his heart glad.
@@ -2124,12 +2124,12 @@ en.blurb: A slave stands before the executioner, and what he says to God reaches
 en.verse: “The point of this tale is that gentle speech is like water on a hot man’s fire. Do you not see that where swords and arrows fly, men wear armour of a hundred folds of silk?”
 en.advice: Gentle words put out the fire of anger. Softness can blunt a sharp sword.
 en.today: Lower your voice on purpose in one conversation where you would like to raise it.
-en.alt: A kneeling man lifts his hands in prayer before a swordsman, while a king leans forward on his throne to listen
+en.alt: A young king on a golden throne listens to a bearded man pleading; below, guards with a drawn sword lead a dark, half-clothed prisoner to the gate.
 fa.title: آخرین دعای بندهٔ گریخته
 fa.blurb: بنده‌ای پیش جلاد ایستاده است و دعایش به گوش پادشاه می‌رسد.
 fa.advice: سخن نرم آتش خشم را خاموش می‌کند. نرمی شمشیر تیز را هم کند می‌کند.
 fa.today: در گفت‌وگویی که دلت می‌خواهد صدایت را بالا ببری، صدایت را پایین بیاور.
-fa.alt: مردی زانوزده پیش شمشیرزنی دست به دعا برداشته است و پادشاه از تخت به جلو خم شده و گوش می‌دهد
+fa.alt: شاهی جوان بر تخت زرین به سخن مردی ریش‌دار گوش می‌دهد؛ پایین، نگهبانان با شمشیر کشیده زندانی تیره‌پوست نیمه‌برهنه‌ای را به سوی دروازه می‌برند.
 scene: In a palace courtyard a slave in a simple white shirt kneels with his palms raised in prayer, and an executioner in red stands beside him with his blade still low. The king on his golden throne leans forward with a changed, astonished face.
 A slave was angry with his king and ran away. The king had him searched for, but he was not found.
 When he came back, the king was still full of rage and told the swordsman to shed his blood. The pitiless executioner drew out his blade, like the tongue of a thirsty man.
@@ -2785,12 +2785,12 @@ en.blurb: A greedy man throws himself on the ground before the king, and his son
 en.verse: “Did you not say that we turn to Hijaz when we pray? Why did you pray in this direction today? Do not obey the greedy self, for every hour it has another place to bow to.”
 en.advice: Greed makes us bow in every direction. Whoever is content can hold his head up.
 en.today: Notice where you are friendlier than you mean to be, because you hope to get something.
-en.alt: A man lies with his face on the ground before the throne of the king of Khwarazm, and his young son looks at him in wonder
+en.alt: A man in yellow lies face down before a king in red and kisses the hem of his robe, while servants, soldiers and camels wait.
 fa.title: پرسش پسر دربارهٔ قبله
 fa.blurb: مردی طمعکار پیش شاه به خاک می‌افتد و پسرش پرسشی ساده دارد.
 fa.advice: طمع ما را به هر سو خم می‌کند. کسی که قانع است سربلند می‌ماند.
 fa.today: ببین کجا بیش از آن‌چه در دل داری خوش‌رویی می‌کنی، چون به چیزی امید بسته‌ای.
-fa.alt: مردی پیش تخت خوارزمشاه روی بر خاک گذاشته است و پسر جوانش شگفت‌زده نگاهش می‌کند
+fa.alt: مردی زردپوش جلوی پادشاهی سرخ‌پوش به خاک افتاده و دامن او را می‌بوسد و خدمتکاران، سربازان و شترها منتظرند.
 scene: In the early light of a blue and gold palace a man in a showy robe lies with his forehead on the ground before the Khwarazmshah on his throne. His son in a plain tunic stands beside him and points the other way with a puzzled face.
 Early one morning a very greedy man went to the king of Khwarazm. When he saw him, he bent double and stood up straight, and then he rubbed his face in the dust and rose again.
 “Dear father,” said his son, “I have a hard question for you. Did you not tell me that we face Hijaz when we pray? Then why did you pray in this direction today?”
@@ -2927,12 +2927,12 @@ en.blurb: A poor man is told to stop being shy and help himself at the public fe
 en.verse: “Whoever is caught by greed goes looking for trouble. From now on it is my house for me, and bread and onions. The barley loaf that I eat by the work of my own arm is better than white bread at the table of the generous.”
 en.advice: Plain bread that you have earned tastes better than a feast at someone else’s table. Greed brings its own punishment.
 en.today: Make a simple meal for yourself today and eat it slowly.
-en.alt: A man in a torn coat sits at home holding his bandaged arm, with a loaf of barley bread and two onions before him
+en.alt: At the gate of a rich house a doorkeeper raises his stick against a man, while cooks prepare food in the courtyard and servants carry in full dishes.
 fa.title: مردی که جز پیاز نداشت
 fa.blurb: به بینوایی می‌گویند خجالت را کنار بگذار و از خوان یغما چیزی بردار.
 fa.advice: نان ساده‌ای که خودت به دست آورده‌ای از سفرهٔ رنگین دیگران خوش‌تر است. طمع سزایش را با خودش می‌آورد.
 fa.today: امروز غذایی ساده برای خودت آماده کن و آهسته بخور.
-fa.alt: مردی با قبای پاره در خانه نشسته و بازوی بسته‌اش را گرفته است و نانی جوین و دو پیاز پیش رویش است
+fa.alt: جلوی در خانه‌ای اعیانی، دربان چوبش را بر سر مردی بلند کرده است و در حیاط آشپزها غذا می‌پزند و خدمتکارها ظرف‌های پر می‌آورند.
 scene: In a bare little house a man in a torn coat sits on a mat with his arm in a sling and tears on his cheeks. Before him on a cloth lie a round barley loaf and two onions, and through the door the crowded public feast can be seen far away.
 A poor man had nothing to eat with his bread but onions. He had none of the good things that others had.
 “You wretch,” said a silly fellow, “go and get something cooked from the open table! Ask, sir, and be afraid of nobody. The shy ones go without their share.”
@@ -3237,12 +3237,12 @@ en.blurb: The student Saadi complains to his teacher about an envious classmate.
 en.verse: “You did not like envy in your friend. Who told you, then, that speaking ill behind his back is good? If he took the road to hell because he is mean, you will reach him there by this other road.”
 en.advice: Envy is a fault, and so is telling tales about the envious. The one does not excuse the other.
 en.today: When you want to complain about somebody, first ask whether you are doing the same kind of harm.
-en.alt: In a college courtyard an old teacher raises his hand to stop a young student, while another student looks on from behind a pillar
+en.alt: A bearded teacher sits on a small rug under a hanging golden lamp, and his pupils kneel before him with open books.
 fa.title: راهی دیگر به دوزخ
 fa.blurb: سعدیِ دانشجو از همدرس حسودش پیش استاد گله می‌کند.
 fa.advice: حسادت عیب است و بدگویی از حسود هم عیب است. این یکی بهانه‌ای برای آن یکی نمی‌شود.
 fa.today: وقتی خواستی از کسی گله کنی، اول ببین خودت هم همان‌قدر بدی نمی‌کنی.
-fa.alt: در حیاط مدرسه استادی پیر دستش را بالا برده تا سخن شاگرد جوانی را ببرد و شاگردی دیگر از پشت ستون نگاه می‌کند
+fa.alt: آموزگاری ریش‌دار زیر چراغی زرین روی فرشی کوچک نشسته است و شاگردانش با کتاب‌های باز روبه‌رویش زانو زده‌اند.
 scene: In the tiled courtyard of the Nizamiyya college a white-bearded professor in a large turban sits on a carpet with books and raises his hand sternly at the young Saadi kneeling before him. Another student peers sourly from behind a pillar.
 Saadi had a grant to study at the Nizamiyya, the great college in Baghdad. Day and night he learned and repeated his lessons.
 One day he said to his teacher: “Wise master, such and such a fellow is jealous of me. Whenever I explain a tradition really well, that wicked heart of his boils over.”
@@ -3966,12 +3966,12 @@ en.blurb: Little Saadi goes out with his father on a feast day and lets go of hi
 en.verse: “A small child cannot walk alone, for it is hard to go by a road one has never seen. You too, poor man, are a child on the road of striving. Go and hold the skirts of those who know the way.”
 en.advice: On a road you do not know, hold on to those who know it. It is no shame to ask for guidance.
 en.today: Ask someone who knows more than you to show you one thing you cannot do.
-en.alt: In a festive crowd among swings and stalls a father finds his crying little boy and takes him by the ear
+en.alt: Outside the walls of Tabriz a great crowd in bright clothes shouts and pulls at ropes around men and wolves, and a drummer beats his drum.
 fa.title: دامنم را رها نکن
 fa.blurb: سعدیِ خردسال روز عید با پدر بیرون می‌رود و در شلوغی دامن او را رها می‌کند.
 fa.advice: در راهی که نمی‌شناسی، دامن راه‌دانان را بگیر. راهنمایی خواستن ننگ نیست.
 fa.today: از کسی که بیشتر از تو می‌داند بخواه کاری را که بلد نیستی یادت بدهد.
-fa.alt: در شلوغی عید میان تاب‌ها و دکان‌ها پدری پسر کوچک گریانش را پیدا کرده و گوشش را گرفته است
+fa.alt: بیرون دیوارهای تبریز جمعیتی بزرگ با جامه‌های رنگین دور مردان و گرگ‌ها فریاد می‌زنند و طناب می‌کشند و طبالی طبل می‌زند.
 scene: On a feast day outside the city walls, among jugglers, sweet-sellers and people in bright new clothes, a bearded father bends down to a crying little boy in a red coat and takes him by the ear, while the other hand points to the hem of his own robe.
 Saadi remembers a feast day when he was little and went out with his father. He was busy watching people play, and in the noise of the crowd he lost him.
 He screamed with fear and terror. Suddenly his father was there and pulled his ear. “You cheeky boy!” he said. “How many times have I told you not to let go of my robe?”

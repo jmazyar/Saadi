@@ -1,0 +1,20 @@
+{
+ "page": "ghazali-asks-page.webp",
+ "crop": [
+  0,
+  0,
+  1626,
+  2439
+ ],
+ "panel": "tl",
+ "fresh": 0.4,
+ "border": "grey",
+ "credit": {
+  "title": "A Discourse Between Muslim Theologians",
+  "artist": "Attributed to Govardhan",
+  "date": "circa 1630",
+  "place": "Los Angeles County Museum of Art, Los Angeles",
+  "licence": "Public domain",
+  "url": "https://collections.lacma.org/object/49075"
+ }
+}
