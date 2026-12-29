@@ -48,6 +48,4 @@ test("the published app answers from its saved files, without the network", asyn
 
 test("the Publish workflow can write the version", () => {
   assert.match(source, /^const VERSION = "dev";/m);
-  const version = readFileSync(new URL("js/version.js", web), "utf8");
-  assert.match(version, /^export const VERSION = "dev";/m);
 });

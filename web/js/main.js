@@ -3,7 +3,6 @@
 // Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures
 //             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
-import { VERSION } from "./version.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
 import { matcher, searchChapter, excerpt } from "./search.js";
 import { num } from "./html.js";
@@ -89,7 +88,7 @@ async function show({ keepPlace = false } = {}) {
   clearTimeout(waiting);
   if (mine !== turn) return;
   $("#top").innerHTML = views.header({ lang, page: tab });
-  $("#foot").innerHTML = views.footer({ lang, version: VERSION });
+  $("#foot").innerHTML = views.footer({ lang });
   main.innerHTML = html;
   document.title = title === t.name ? t.siteTitle : `${title} · ${t.name}`;
   if (shown !== undefined && !keepPlace) main.focus({ preventScroll: true });

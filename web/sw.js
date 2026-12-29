@@ -2,7 +2,7 @@
 //
 // While developing ("dev"): network first, so you always get the newest files; offline,
 // the last saved copy. The published app: its saved copy first, so it opens at once.
-// The Publish workflow replaces "dev" with the version.
+// The Publish workflow replaces "dev" with the date and the number of its run, so that installed apps notice an update.
 const VERSION = "dev";
 const CACHE = `saadi-${VERSION}`;
 /** Whether a cache is an older version of this app. Other apps on the same address (such as jmazyar.github.io) keep theirs in the same place. */
@@ -24,7 +24,6 @@ const FILES = [
   "js/swipe.js",
   "js/search.js",
   "js/dictionary.js",
-  "js/version.js",
   "icons/mark-96.png",
   "icons/icon-192.png",
   "icons/icon-512.png",

@@ -70,14 +70,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Write the version number into the app
+      - name: Write the version into the service worker
         run: |
-          # The date and the number of this run, such as 2026.12.29-15. Shown in the page footer;
-          # a new number also makes installed apps fetch the new files.
+          # The date and the number of this run, such as 2026.12.29-15:
+          # a new number makes installed apps fetch the new files. It is not shown in the app.
           VERSION="$(date -u +%Y.%m.%d)-$GITHUB_RUN_NUMBER"
-          sed -i "s/^export const VERSION = \"dev\";/export const VERSION = \"$VERSION\";/" web/js/version.js
           sed -i "s/^const VERSION = \"dev\";/const VERSION = \"$VERSION\";/" web/sw.js
-          grep -q "\"$VERSION\"" web/js/version.js
           grep -q "\"$VERSION\"" web/sw.js
           # The sum of every file, so that installed apps load only what has changed.
           (cd web && find . -type f -printf '%P\n' | sort | xargs -d '\n' sha1sum |

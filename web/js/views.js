@@ -18,9 +18,9 @@ export function header({ lang, page }) {
 /** A credit whose details show when it is clicked. */
 const credit = (name, details) => `<details class="credit"><summary>${name}</summary><p>${details}</p></details>`;
 
-export function footer({ lang, version }) {
+export function footer({ lang }) {
   const t = WORDS[lang];
-  return `<span>${t.by}</span>${credit(t.persianText, t.persianBy)}${credit(t.englishText, t.englishBy)}${credit(t.dictionary, t.dictionaryBy)}${credit(t.simpleText, t.simpleBy)}${credit(t.pictures, t.picturesBy)}<a href="${REPO}">GitHub</a><a href="https://github.com/sponsors/jmazyar">${t.sponsor}</a><span>${t.version} ${esc(version)}</span>`;
+  return `<span>${t.by}</span>${credit(t.persianText, t.persianBy)}${credit(t.englishText, t.englishBy)}${credit(t.dictionary, t.dictionaryBy)}${credit(t.simpleText, t.simpleBy)}${credit(t.pictures, t.picturesBy)}<a href="${REPO}">GitHub</a><a href="https://github.com/sponsors/jmazyar">${t.sponsor}</a>`;
 }
 
 const BORDERS = ["lapis", "medallions", "rose", "green", "plain", "grey"];

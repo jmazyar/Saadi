@@ -2,7 +2,7 @@
 export default {
   name: "Saadi", siteTitle: "Saadi’s stories | Gulistan and Bustan in simple words, with the full text", stories: "Stories", advice: "Advice", gulistan: "Gulistan", bustan: "Bustan", other: "Others", search: "Search", skip: "Skip to the text", language: "Language",
   comma: ",", title: "Saadi", sub: "Small stories with good advice, above all from the Rose Garden and the Orchard, written in Shiraz more than 750 years ago.",
-  heroAlt: "Saadi sits on a carpet at night with an open book and watches a moth fly round a candle; behind the terrace lies a garden with cypresses and blossoming trees under the moon",
+  heroAlt: "An old dervish sits on his prayer rug on the dark sea and lifts a finger towards a sailing ship full of travellers; an old miniature from the Bustan",
   start: "Read the stories", install: "Install the app",
   daily: "Advice for today", another: "Another one", readStory: "Read its story",
   famous: "Where to begin", allStories: "All stories", chapterStories: "All stories of this chapter", allOf: "All on",
@@ -38,7 +38,7 @@ export default {
   help: ["Android (Chrome): open the ⋮ menu, then choose “Install app” or “Add to Home screen”.", "iPhone and iPad (Safari): tap Share, then “Add to Home Screen”.", "Windows, macOS and Linux (Chrome or Edge): click the install icon in the address bar."],
   pictureFrom: "Picture from an old page:", figuresFrom: "With parts from:", picturePainted: "This picture was painted with AI for this app, in the manner of Persian miniatures.", firstPage: "The first page",
   picturesText: "Pictures from old Persian manuscripts in the public domain, cropped and cleaned for this app; a few were repaired with AI. Where no old page is named, the picture was painted with AI in the same manner. So were the borders and the icon. A story that has no picture yet shows its verse in one of the borders.",
-  by: "Made by Javad Mazyar", persianText: "Persian text", englishText: "English translation", dictionary: "Dictionary", simpleText: "Stories and advice", pictures: "Pictures", sponsor: "Sponsor", version: "Version",
+  by: "Made by Javad Mazyar", persianText: "Persian text", englishText: "English translation", dictionary: "Dictionary", simpleText: "Stories and advice", pictures: "Pictures", sponsor: "Sponsor",
   persianBy: `The two books, and the tales from the other works, as they stand on <a href="https://ganjoor.net/saadi">Ganjoor</a>.`,
   englishBy: `Gulistan: Edward Rehatsek, 1888, from the <a href="https://classics.mit.edu/Sadi/gulistan.html">Internet Classics Archive</a>. Bustan: A. Hart Edwards, 1911, from <a href="https://www.gutenberg.org/ebooks/60471">Project Gutenberg</a>.`,
   dictionaryBy: `The Persian dictionary of Mohammad Moein, <a href="https://huggingface.co/datasets/Maani/MoeinPersi-Fa">data set</a>. Words that it lacks were added for this app.`,
