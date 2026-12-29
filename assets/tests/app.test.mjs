@@ -258,6 +258,14 @@ test("a credit and the chosen theme stay on a small screen", async () => {
   assert.ok(await inside(".filter [aria-current]"));
 });
 
+test("the installed app does not offer to install itself", async () => {
+  await open("#/");
+  await page.waitForSelector(".hero [data-install]");
+  assert.ok(await page.locator(".offline").isVisible());
+  await page.evaluate(() => dispatchEvent(new Event("appinstalled")));
+  assert.equal(await page.locator("[data-install]:visible, .offline:visible").count(), 0);
+});
+
 test("a picture names the old page it is from, or says that it was painted with AI", async () => {
   await open("", { serviceWorkers: "block" });
   const old = { title: "A page <b>", artist: "Behzad", date: "1488", place: "Herat", licence: "Public domain", url: "https://example.org/?a=1&b=\"2" };

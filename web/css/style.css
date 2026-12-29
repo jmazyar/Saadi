@@ -37,6 +37,7 @@ img { max-width: 100%; height: auto; }
 .line-button { border-color: var(--light-gold); background: var(--night); color: #fff7e2; font-weight: 400; } .line-button:hover { background: #24408f; }
 .red { background: var(--red); color: #fff7e2; } .red:hover { background: #97293a; }
 .red-line { border-color: var(--red); color: var(--red); } .red-line:hover { background: #ead9bb; }
+.installed :is([data-install], .offline) { display: none; }
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
 .band { height: 46px; background: #1a3277 url(../img/band.svg) center / auto 40px repeat-x; border-block: 3px solid var(--gold); }
 

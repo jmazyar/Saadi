@@ -204,6 +204,10 @@ async function install() {
   dialog.showModal();
 }
 addEventListener("beforeinstallprompt", (event) => { event.preventDefault(); installPrompt = event; });
+// The installed app, and the page from which it was just installed, do not offer to install it (style.css hides it).
+const installed = () => document.documentElement.classList.add("installed");
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) installed(); // navigator.standalone: iPhone and iPad
+addEventListener("appinstalled", installed);
 addEventListener("hashchange", () => { if (/^#(\/|$)/.test(location.hash) || !location.hash) show(); });
 
 turnPagesIn(main);
