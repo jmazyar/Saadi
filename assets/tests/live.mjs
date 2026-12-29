@@ -13,7 +13,7 @@ const say = (good, text) => { if (!good) wrong++; console.log(good ? "ok     " :
 const sums = await fetch(`${url}files.json`, { cache: "no-store" }).then((r) => r.json());
 const other = [];
 for (const [file, sum] of Object.entries(sums)) {
-  if (file === "sw.js" || file === "js/version.js") continue; // the release writes its version number into these two
+  if (file === "sw.js" || file === "js/version.js") continue; // the Publish workflow writes the version into these two
   const here = await readFile(new URL(file, web)).catch(() => null);
   if (!here || sha1(here) !== sum) other.push(file);
 }

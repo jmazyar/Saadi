@@ -32,7 +32,7 @@ test("the page asks early for the files that every page needs, and only for file
   assert.deepEqual([...files].filter((f) => f.endsWith(".js") && f !== "js/main.js" && !early.includes(f)), [], "add these to index.html");
 });
 
-test("a release answers from its saved files, without the network", async () => {
+test("the published app answers from its saved files, without the network", async () => {
   const listeners = {}, asked = [];
   const saved = { match: async (request) => (request.url.endsWith("/js/main.js") ? "saved" : undefined), put: async () => {} };
   vm.runInNewContext(source.replace('VERSION = "dev"', 'VERSION = "1.0.0"'), {
@@ -46,7 +46,7 @@ test("a release answers from its saved files, without the network", async () => 
   assert.deepEqual(asked, ["https://x/js/other.js"]);
 });
 
-test("the release workflow can write the version number", () => {
+test("the Publish workflow can write the version", () => {
   assert.match(source, /^const VERSION = "dev";/m);
   const version = readFileSync(new URL("js/version.js", web), "utf8");
   assert.match(version, /^export const VERSION = "dev";/m);

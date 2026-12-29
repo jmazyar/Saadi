@@ -1,2 +1,2 @@
-// version.js — the release workflow replaces "dev" with the version number, such as 0.1.0.
+// version.js — the Publish workflow replaces "dev" with the version, such as 2026.12.29-15.
 export const VERSION = "dev";

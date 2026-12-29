@@ -1,8 +1,8 @@
 // sw.js — the service worker: lets the app open without internet (offline mode).
 //
 // While developing ("dev"): network first, so you always get the newest files; offline,
-// the last saved copy. A release: its saved copy first, so it opens at once.
-// The release workflow replaces "dev" with the version number.
+// the last saved copy. The published app: its saved copy first, so it opens at once.
+// The Publish workflow replaces "dev" with the version.
 const VERSION = "dev";
 const CACHE = `saadi-${VERSION}`;
 /** Whether a cache is an older version of this app. Other apps on the same address (such as jmazyar.github.io) keep theirs in the same place. */
@@ -76,7 +76,7 @@ self.addEventListener("install", (event) => {
 async function saveAll() {
   const cache = await caches.open(CACHE);
   const older = await Promise.all((await caches.keys()).filter(isOlder).map((k) => caches.open(k)));
-  // The SHA-1 sum of every file, written by the release workflow. Without it everything is loaded.
+  // The SHA-1 sum of every file, written by the Publish workflow. Without it everything is loaded.
   const sums = await fetch("files.json", { cache: "reload" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const done = await Promise.allSettled(FILES.map(async (file) => {
     if (await cache.match(file)) return;
@@ -109,7 +109,7 @@ self.addEventListener("fetch", (event) => {
 /** The copy saved by this version. */
 const saved = async (request) => (await caches.open(CACHE)).match(request, { ignoreSearch: true });
 
-/** The saved copy of this release; the network for anything not saved. */
+/** The saved copy of this version; the network for anything not saved. */
 async function savedFirst(event) {
   return (await saved(event.request)) ?? networkFirst(event);
 }
