@@ -15,7 +15,7 @@ fa.advice: آدمی خوی همنشینش را می‌گیرد. دوستانی �
 fa.today: امروز کمی با کسی بنشین که تو را مهربان‌تر یا داناتر می‌کند.
 fa.alt: مردان در گرمابه‌ای کاشی‌کاری‌شده خود را می‌شویند و یکی زانو زده و چیز کوچکی از زمین برمی‌دارد
 One day Saadi was in the bath house. In those days people washed their hair with soft clay, and someone he loved put a piece of it into his hand.
-The clay had a wonderful scent. Saadi was surprised. “Are you musk?” he asked it. “Or are you ambergris? Your sweet smell makes me drunk.”
+The clay had a wonderful scent. Saadi was surprised. “Are you musk?” he asked it. “Or are you abir, the perfume? Your sweet smell makes me drunk.”
 “I was only a worthless piece of clay,” it answered. “But for a while I sat beside a rose. The goodness of my companion passed into me. Without that, I am still the same earth that I always was.”
 روزی سعدی در گرمابه بود. آن روزها مردم سرشان را با گِلِ نرم می‌شستند و محبوبی تکه‌ای از آن را به دستش داد.
 گِل بوی دل‌انگیزی داشت. سعدی شگفت‌زده شد و از آن پرسید: «تو مُشکی یا عبیر؟ که از بوی خوشت مست شده‌ام.»
@@ -137,14 +137,14 @@ fa.blurb: پهلوانی جوان خود را با استادش برابر می�
 fa.advice: به دوست هم آن‌قدر نیرو مده که اگر دشمن شد بتواند به تو آسیب برساند. بسیاری از مردم با آموزگار خود بی‌وفایی می‌کنند.
 fa.today: به چیزی فکر کن که یکسره به دست دیگری سپرده‌ای. بخشی از آن را در دست خودت نگه دار.
 fa.alt: استاد پیر کشتی جوانی را بر زمین زده است و درباریان تماشا می‌کنند
-A master of wrestling knew three hundred and sixty fine tricks. His heart was drawn to the beauty of one of his pupils, and he taught him three hundred and fifty-nine of them. Only one he kept back, and he put off teaching it again and again.
-The young man grew so strong and skilful that nobody could stand against him. Then he told the king: “I respect my teacher because he is older and because he taught me. But in strength I am not less than he, and in skill I am his equal.”
-The king did not like this and ordered them to wrestle. A wide place was made ready, and the great people of the land came to watch. The young man charged like a wild elephant. The master knew that he was the weaker one, so he used the one trick that he had kept secret. The pupil did not know the answer to it. The master lifted him over his head with both hands and threw him to the ground, and the crowd roared.
-The king rewarded the master and scolded the young man. “He did not win by strength,” said the pupil. “There was one small thing that he had always kept from me.” “I kept it for a day like this,” said the master. “The wise have said: do not give a friend so much power that he can harm you if he becomes your enemy.”
-استادی در کشتی سیصد و شصت فنّ زیبا می‌دانست. دلش به زیبایی یکی از شاگردانش میلی داشت و سیصد و پنجاه و نه فن به او آموخت. تنها یک فن را نگه داشت و آموختنش را هر بار عقب می‌انداخت.
-جوان چنان نیرومند و ماهر شد که کسی حریفش نبود. روزی به شاه گفت: «به استادم احترام می‌گذارم، چون بزرگ‌تر است و به من آموخته است. اما در زور از او کمتر نیستم و در فن با او برابرم.»
-شاه این سخن را نپسندید و فرمود کشتی بگیرند. میدانی بزرگ آماده کردند و بزرگان کشور به تماشا آمدند. جوان مانند پیل مست پیش آمد. استاد که می‌دانست زور او بیشتر است، همان فنّ پنهان را به کار برد. جوان چارهٔ آن را نمی‌دانست. استاد با دو دست او را بالای سر برد و بر زمین زد و فریاد از مردم برخاست.
-شاه به استاد خلعت داد و جوان را سرزنش کرد. جوان گفت: «با زور بر من پیروز نشد. نکته‌ای مانده بود که همیشه از من دریغ می‌داشت.» استاد گفت: «برای چنین روزی نگهش داشته بودم. زیرکان گفته‌اند به دوست آن‌قدر نیرو مده که اگر دشمن شد بتواند به تو آسیب برساند.»
+A master of wrestling knew three hundred and sixty splendid tricks, and every day he wrestled with a different one. His heart was drawn to the beauty of one of his pupils, and he taught him three hundred and fifty-nine of them. Only one he kept back, and he put off teaching it again and again.
+In the end the young man grew so strong and skilful that nobody could stand against him. Then he told the king: “My teacher stands above me only because he is older and because he taught me. In strength I am not less than he, and in skill I am his equal.”
+The king did not like this and ordered them to wrestle. A wide place was made ready, and the great people of the land and the strongest men came to watch. The young man charged like a raging elephant, with a force that would have torn a mountain of brass from its place. The master knew that the young man was stronger, so he used the one rare trick that he had kept secret. The pupil did not know the answer to it. The master lifted him over his head with both hands and threw him to the ground, and the crowd roared.
+The king gave the master a robe of honour and gifts, and scolded the young man: “You claimed to be a match for the one who raised you, and you could not make it good.” “O king,” said the pupil, “he did not beat me by strength. There was one small point of wrestling left that he had kept from me all my life, and with it he beat me today.” “I kept it for a day like this,” said the master. “The wise have said: do not give a friend so much power that he can harm you if he becomes your enemy. Have you not heard what a man said who was wronged by the one he had raised?”
+استادی در کشتی سیصد و شصت فنّ عالی می‌دانست و هر روز با یکی از آن‌ها کشتی می‌گرفت. دلش به زیبایی یکی از شاگردانش میلی داشت و سیصد و پنجاه و نه فن به او آموخت. تنها یک فن را نگه داشت و آموختنش را هر بار عقب می‌انداخت.
+سرانجام جوان چنان نیرومند و ماهر شد که کسی حریفش نبود. روزی به شاه گفت: «برتری استادم بر من تنها از آن است که بزرگ‌تر است و مرا پرورده است، وگرنه در زور از او کمتر نیستم و در فن با او برابرم.»
+شاه این سخن را نپسندید و فرمود کشتی بگیرند. میدانی بزرگ آماده کردند و بزرگان کشور و زورآوران به تماشا آمدند. جوان مانند پیل مست پیش آمد، با چنان نیرویی که کوه رویین را از جا می‌کند. استاد که می‌دانست زور او بیشتر است، همان فنّ کمیاب و پنهان را به کار برد. جوان چارهٔ آن را نمی‌دانست. استاد با دو دست او را بالای سر برد و بر زمین زد و فریاد از مردم برخاست.
+شاه به استاد خلعت و نعمت داد و جوان را سرزنش کرد که با پرورندهٔ خود ادعای برابری کردی و از عهده‌اش برنیامدی. جوان گفت: «ای پادشاه، با زور بر من پیروز نشد. از دانش کشتی نکته‌ای مانده بود که همهٔ عمر از من دریغ می‌داشت و امروز با همان بر من پیروز شد.» استاد گفت: «برای چنین روزی نگهش داشته بودم. زیرکان گفته‌اند به دوست آن‌قدر نیرو مده که اگر دشمن شد بتواند به تو آسیب برساند. نشنیده‌ای آن که از پروردهٔ خود جفا دید چه گفت؟»
 
 ## two-brothers
 place: g1-36
@@ -305,7 +305,7 @@ en.today: Choose one thing that you were going to buy, and decide that you have 
 en.alt: At night among bales and porcelain a merchant counts on his fingers; Saadi listens wearily, with ships and camels outside
 fa.title: آخرین سفر بازرگان
 fa.blurb: در جزیرهٔ کیش بازرگانی توانگر همهٔ شب از آخرین سفری می‌گوید که در پیش دارد.
-fa.advice: آز همیشه یک چیز دیگر می‌خواهد. کسی که نتواند بگوید «بس است» تا دم گور آسوده نمی‌شود.
+fa.advice: آدم حریص همیشه یک چیز دیگر می‌خواهد. کسی که نتواند بگوید «بس است» تا دم گور آسوده نمی‌شود.
 fa.today: یکی از چیزهایی را که می‌خواستی بخری در نظر بگیر و ببین بی آن هم کم نداری.
 fa.alt: شب میان بارها و ظرف‌های چینی، بازرگانی با انگشت می‌شمارد و سعدی خسته گوش می‌دهد؛ بیرون کشتی‌ها و شترها پیداست
 “I knew a merchant,” says Saadi, “who had a hundred and fifty loaded camels and forty slaves. One night on the island of Kish he took me to his room.” The man did not rest the whole night. He talked about his partner in Turkestan, his goods in India, the papers for this piece of land and the guarantee for those goods.

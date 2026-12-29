@@ -1,6 +1,6 @@
 """Downloads the sources of the two books and the dictionary into download/. Run once, before export.py and dictionary.py.
 
-    python3 fetch.py
+    python3 fetch.py          (a few minutes)
 
 Persian: Ganjoor. English: the Gulistan from the Internet Classics Archive (Edward Rehatsek, 1888), the Bustan from
 Project Gutenberg (A. Hart Edwards, 1911). Dictionary: the Moein data set on Hugging Face (CC0).

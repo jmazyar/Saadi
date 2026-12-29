@@ -7,7 +7,7 @@
 > بنی‌آدم اعضای یکدیگرند  
 > که در آفرینش ز یک گوهرند
 
-در این برنامه ۴۸ حکایت به زبان ساده، پند هر حکایت، متن کامل گلستان و بوستان و **فرهنگ فارسی معین** را می‌یابید.
+در این برنامه حکایت‌های برگزیده به زبان ساده، پند هر حکایت، متن کامل گلستان و بوستان و **فرهنگ فارسی معین** را می‌یابید.
 
 </div>
 
@@ -16,7 +16,11 @@
 > The children of Adam are limbs of one body,  
 > for they were created from the same essence.
 
-This app tells 48 of these stories in simple words, with their advice. It also has both books in full in Persian, old English translations, and the **Moein dictionary**. Persian is its main language and English the second.
+This app tells the best-known of these stories in simple words, with their advice. It also has both books in full in Persian, old English translations, and the **Moein dictionary**. Persian is its main language and English the second.
+
+[![Built with JavaScript](https://img.shields.io/badge/built%20with-JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Installable web app](https://img.shields.io/badge/installable-PWA-5A0FC8?logo=pwa&logoColor=white)](https://web.dev/explore/progressive-web-apps)
+[![Visitors](https://hits.sh/github.com/jmazyar/Saadi.svg?label=visitors&color=14504f)](https://hits.sh/github.com/jmazyar/Saadi/)
 
 <p align="center">
   <a href="https://jmazyar.github.io/Saadi/"><img alt="Open in your browser" src="https://img.shields.io/badge/Open%20in%20your%20browser-14504F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -28,28 +32,9 @@ This app tells 48 of these stories in simple words, with their advice. It also h
   <img src="assets/screenshots/phone.webp" height="360" alt="The story of the raindrop on a phone">
 </p>
 
-<details>
-<summary>More screenshots</summary>
-
-<p align="center">
-  <img src="assets/screenshots/phone-advice.webp" height="360" alt="The advice at the end of a story">
-  <img src="assets/screenshots/phone-word.webp" height="360" alt="The meaning of a word, opened by tapping it">
-  <br>
-  <img src="assets/screenshots/stories.webp" width="720" alt="The list of stories with their paintings">
-  <img src="assets/screenshots/story.webp" width="720" alt="A story in simple words, next to its painting">
-  <img src="assets/screenshots/advice.webp" width="720" alt="All advice, by theme">
-  <img src="assets/screenshots/original.webp" width="720" alt="Saadi's own text with the English translation beside it">
-  <img src="assets/screenshots/book.webp" width="720" alt="The chapters of the Gulistan with their stories">
-  <img src="assets/screenshots/search.webp" width="720" alt="A word in the Moein dictionary, and where it stands in the books">
-  <img src="assets/screenshots/home-english.webp" width="720" alt="The first page in English">
-  <img src="assets/screenshots/story-english.webp" width="720" alt="A story in English">
-</p>
-
-</details>
-
 ## The stories
 
-There are 24 stories from the Gulistan and 24 from the Bustan, each with a picture. About half of the pictures are pages from old Persian manuscripts; the others are new, in the same manner. Among them:
+The stories come from both the Gulistan and the Bustan, each with a picture. Many of the pictures are pages from old Persian manuscripts; the others are new, in the same manner. Among the stories:
 
 - **The servant in the boat**, who feared the sea until he had been in the water.
 - **The children of Adam**, on feeling the pain of others.
@@ -105,7 +90,7 @@ After the first visit the app also opens without internet, with all stories, pai
 - **Missing parts:** 118 of the 510 parts have no English here, nearly all of them in the Bustan. Two tales of the Gulistan are in the English translation only. The app says so where it happens.
 - **Simple stories and advice:** written for this app from Saadi's text, with the help of AI. The English verses in them are new translations. Corrections are welcome.
 - **Dictionary:** the Persian dictionary of Mohammad Moein, from a [data set](https://huggingface.co/datasets/Maani/MoeinPersi-Fa) that its publisher marks as CC0. Small words, old forms and names that it lacks were added for this app.
-- **Pictures:** 26 stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/); a few damaged pages were repaired with AI. The other 22 pictures, the borders and the icon were painted with AI (OpenAI Codex) in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
+- **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/); a few damaged pages were repaired with AI. The other pictures, the borders and the icon were painted with AI (OpenAI Codex) in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
 - **Fonts:** Alegreya, Alegreya Sans, Noto Nastaliq Urdu and Vazirmatn, under the [SIL Open Font License](web/fonts/OFL.txt).
 
 Found a mistake in a text or its translation? Please [open an issue](https://github.com/jmazyar/Saadi/issues). A sister app tells the stories of the [Shahnameh](https://github.com/jmazyar/Shahnameh).

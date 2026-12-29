@@ -6,7 +6,7 @@ export default {
   start: "خواندن حکایت‌ها", install: "نصب برنامه",
   daily: "پند امروز", another: "پندی دیگر", readStory: "خواندن حکایت",
   famous: "از اینجا آغاز کنید", allStories: "همهٔ حکایت‌ها",
-  themesTitle: "امروز به چه نیاز داری؟", themes: { kindness: "مهربانی", justice: "دادگری", humility: "فروتنی", contentment: "قناعت", speech: "خاموشی و سخن", effort: "کار و آموختن", gratitude: "سپاسگزاری", love: "عشق و دوستی" },
+  themesTitle: "امروز به چه نیاز دارید؟", themes: { kindness: "مهربانی", justice: "دادگری", humility: "فروتنی", contentment: "قناعت", speech: "خاموشی و سخن", effort: "کار و آموختن", gratitude: "سپاسگزاری", love: "عشق و دوستی" },
   themeText: {
     kindness: "یاری به دیگران، حتی کسانی که با ما فرق دارند یا به ما بد کرده‌اند.", justice: "انصاف داشتن، پیش از همه با ناتوان‌تران.", humility: "خود را از دیگران برتر ندیدن.", contentment: "دانستن این که کی بس است.",
     speech: "کی باید سخن گفت و کی خاموش ماند.", effort: "زندگی از دسترنج خود و آموختن در همهٔ عمر.", gratitude: "دیدن خوبی‌هایی که هم‌اکنون داریم.", love: "وفاداری به کسانی که دوستشان داریم.",

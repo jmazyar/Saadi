@@ -35,8 +35,7 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-import lib
-import parts
+from panel import panel_svg
 
 HERE = Path(__file__).parent
 STORE = HERE / "download"
@@ -224,10 +223,9 @@ def cut(page, rect, bg=(), no=(), keep=None):
     return im, cv2.GaussianBlur(k * 255, (3, 3), 0)
 
 
-def verse(sid, r):
+def verse(sid, place, H):
     """The panel with the verse, with transparent surroundings."""
-    parts.PANEL[sid] = r.get("panel") and (r["panel"] if isinstance(r["panel"], str) else tuple(r["panel"]))
-    parts.save(f"{sid}-panel", 1000, 1400, parts.verse_panel(sid))
+    (HERE / f"out/{sid}-panel.svg").write_text(panel_svg(sid, place, (X0, Y, W, H)))
     subprocess.run(["node", "render.mjs", f"{sid}-panel"], cwd=HERE, check=True)
     panel = cv2.imread(str(HERE / f"out/{sid}-panel.png"), -1)
     for ext in ("svg", "png"):
@@ -262,7 +260,7 @@ def make(sid):
     beyond = page.copy(), page[..., 0].copy()
     border = frame(r["border"])
     x0, y0, x1, y1 = border[1]
-    H = parts.FH = round(W * (y1 - y0) / (x1 - x0))  # as high as the window asks
+    H = round(W * (y1 - y0) / (x1 - x0))  # as high as the window asks
     src = flakes(patch(heal(read(r["page"]), r.get("heal", ())), r.get("patch", ())), r.get("flakes", ()))
     src = fresh(src, r.get("fresh", .5))
     if "restored" in r:
@@ -293,7 +291,7 @@ def make(sid):
         im, m = scaled(im, c.get("scale", 1)), scaled(m, c.get("scale", 1))
         ys, xs = np.where(m > 90)
         add(page, beyond, im, m, round(c["at"][0] * S - (xs.min() + xs.max()) / 2), round(c["at"][1] * S - ys.max()))
-    panel = verse(sid, r)
+    panel = verse(sid, r.get("panel"), H)
     paste(page, panel[..., :3], panel[..., 3], 0, 0)
     page = illuminated(page, *beyond, border, H)
     cv2.imwrite(str(HERE / f"out/{sid}.png"), page)

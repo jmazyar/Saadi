@@ -30,6 +30,7 @@ const FILES = [
   "icons/icon-512.png",
   "icons/maskable-512.png",
   "img/hero.avif",
+  "img/hero-small.avif",
   "img/band.svg",
   "fonts/alegreya-400-latin.woff2",
   "fonts/alegreya-400i-latin.woff2",

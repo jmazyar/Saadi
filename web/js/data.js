@@ -15,9 +15,9 @@
 
 const files = new Map();
 /** A file, loaded once. */
-function json(path) {
+function json(path, options) {
   if (!files.has(path)) {
-    const loading = fetch(path).then((response) => {
+    const loading = fetch(path, options).then((response) => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     });
@@ -50,7 +50,7 @@ export async function loadIndex(lang) {
 /** The meaning of the words of the two books (see dictionary.js). */
 export const loadDictionary = () => json("data/dictionary.json");
 /** The complete dictionary: [[headword, vowels, kind, [meaning, …]], …]. */
-export const loadMoein = () => json("data/moein.json");
+export const loadMoein = () => json("data/moein.json", { priority: "low" }); // 4 MB: after everything else
 
 export const loadChapter = (id) => json(`data/book/${id}.json`);
 

@@ -257,7 +257,7 @@ en.verse: “Even if a sword strikes my head, I could never put my teeth into th
 en.advice: One can be hard on bad people, but a human being must not act like a dog.
 en.today: Answer one rude word with a calm one.
 en.alt: Before a tent a little girl scolds her father, who laughs although his leg is bandaged; the dog slinks away
-fa.title: سگی که پا را گزید
+fa.title: سگی که پای مردی را گزید
 fa.blurb: دخترکی از پدرش می‌پرسد چرا سگ را گاز نگرفته است.
 fa.advice: با ناکسان می‌توان تندی کرد، اما آدمی نباید مثل سگ رفتار کند.
 fa.today: یک سخن تند را با آرامش پاسخ بده.
@@ -406,14 +406,16 @@ fa.blurb: طُغرل به پاسبانی یخ‌زده پوستینش را وع�
 fa.advice: وعدهٔ فراموش‌شده از وعده ندادن دردناک‌تر است. وقتی جایت گرم است، به یاد کسانی باش که در سرما ایستاده‌اند.
 fa.today: قولی را که به کسی داده‌ای و از یادت رفته امروز انجام بده.
 fa.alt: شب است و مردی در آستانهٔ در دست‌ها را به سینه فشرده و نگهبانی با گرز و شمع به او می‌نگرد
-One night in late autumn King Tughril passed a watchman, a man from India. Snow and rain were falling, and the poor man trembled like a star.
-The king’s heart was moved. “You shall have my fur coat,” he said. “Wait a moment at the edge of the roof. I shall send it out to you with a servant.” Then a cold wind blew, and the king went into his palace.
-Among his servants there was a Turkish page with a lovely face, to whom his heart was a little drawn. The sight of him pleased the king so much that he forgot the watchman altogether. The man had heard of a fur coat, but it never reached his shoulders. Was the cold not enough for him, that he had to suffer from waiting too?
-In the morning, when the king had slept without a care, the watchman said: “Perhaps you forgot the unlucky one, when your own luck was so good. Your night passed in joy. How should you know how ours passed?”
-شبی در پایان پاییز طُغرل از کنار پاسبانی هندی گذشت. برف و باران می‌بارید و بیچاره چون ستاره‌ای می‌لرزید.
-دل شاه به رحم آمد و گفت: «پوستینم را به تو می‌دهم. کمی کنار بام منتظر باش تا با غلامی بیرون بفرستم.» در همین هنگام بادی سرد وزید و شاه به کاخش رفت.
-در میان خدمتکارانش غلامی ترک و پری‌چهره بود که شاه اندکی به او دل بسته بود. از دیدارش چنان خوش شد که پاسبان را یکسره از یاد برد. نام پوستین به گوش بیچاره رسید، اما به دوشش نرسید. مگر رنج سرما برایش بس نبود که رنج انتظار هم بر آن افزوده شد؟
-بامداد، وقتی شاه آسوده خوابیده بود، پاسبان گفت: «شاید چون خودت نیک‌بخت بودی، تیره‌بخت را فراموش کردی. شب تو به شادی گذشت. از کجا بدانی بر ما چگونه گذشت؟»
+One autumn night King Tughril passed a watchman, a man from India. Snow and rain poured down on him, and he trembled like the star Canopus.
+The king’s heart was moved. “You shall have my fur coat,” he said. “Wait a moment at the edge of the roof. I shall send it out to you with a slave.” Just then a breeze blew, and the king slipped into his palace.
+Among his servants there was a Turkish page with a lovely face, to whom his heart was a little drawn. The sight of him pleased the king so much that he forgot the watchman altogether. The man had heard of a fur coat, but by his bad luck it never reached his shoulders. Was the cold not enough for him, that heaven made him suffer from waiting too?
+The king slept without a care. Hear what the watchman said to him in the morning: “Did you forget your ‘lucky man’ when your hand was in the embrace of Aghush? Your night goes by in pleasure and joy. How should you know how the night goes by for us?”
+Those in the caravan who bend their heads over the cooking pot, says Saadi, do not think of those whose feet sink into the sand. You who have a boat on the water, stop: the water has closed over the helpless. Quick young men, wait: there are weak old men in the caravan. You sleep well in your litter while the driver holds the camel’s rein. What are plain and mountain, stone and sand to you? Ask those who were left behind on the road. And those who sleep at ease in the camp, what do they know of the hungry?
+شبی در پاییز طُغرل از کنار پاسبانی هندی گذشت. برف و باران چون سیل بر او می‌بارید و او مانند ستارهٔ سهیل می‌لرزید.
+دل شاه به رحم آمد و گفت: «پوستینم را به تو می‌دهم. کمی کنار بام منتظر باش تا با غلامی بیرون بفرستم.» در همین هنگام نسیمی وزید و شاه به درون کاخش خزید.
+در میان خدمتکارانش غلامی ترک و پری‌چهره بود که شاه اندکی به او دل بسته بود. از دیدارش چنان خوش شد که پاسبان را یکسره از یاد برد. نام پوستین به گوش بیچاره رسید، اما از بدبختی‌اش به دوشش نرسید. مگر رنج سرما برایش بس نبود که ستم روزگار رنج انتظار را هم بر آن افزود؟
+شاه آسوده و بی‌خبر خوابید. بشنو که پاسبان بامداد به او چه گفت: «مگر آن ‹نیک‌بخت› را فراموش کردی، وقتی دستت در آغوشِ ‹آغوش› بود؟ شب تو به عیش و شادی می‌گذرد. از کجا بدانی بر ما شب چگونه می‌گذرد؟»
+سعدی می‌گوید آن کاروانی که سر در دیگ غذا فرو برده است، به یاد کسانی نیست که پایشان در ریگ فرو رفته است. ای که قایقت بر آب است، بایست، که آب از سر بیچارگان گذشته است. ای جوانان چابک، درنگ کنید، که در کاروان پیران ناتوان هم هستند. تو در کجاوه خوش خفته‌ای و مهار شتر در دست ساربان است. دشت و کوه و سنگ و ریگ برای تو چه فرقی دارد؟ حال راه را از آنان بپرس که پس مانده‌اند. و آنان که در اردو با دل آرام خفته‌اند، از حال گرسنه چه می‌دانند؟
 
 ## gold-brick
 place: b9-8

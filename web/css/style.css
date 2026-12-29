@@ -41,8 +41,8 @@ img { max-width: 100%; height: auto; }
 .band { height: 46px; background: #1a3277 url(../img/band.svg) center / auto 40px repeat-x; border-block: 3px solid var(--gold); }
 
 .hero { position: relative; }
-.hero > img { display: block; width: 100%; aspect-ratio: 1900 / 820; object-fit: cover; }
-[dir="rtl"] .hero > img { transform: scaleX(-1); }
+.hero img { display: block; width: 100%; aspect-ratio: 1900 / 820; object-fit: cover; }
+[dir="rtl"] .hero img { transform: scaleX(-1); }
 .hero-text { position: absolute; inset-block: 0 20%; inset-inline-start: var(--side); width: 29%; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
 .hero h1 { font-size: clamp(50px, 6.2vw, 92px); line-height: 1; font-weight: 800; color: #fff7e2; }
 .hero h1:lang(fa) { font-size: clamp(44px, 5.4vw, 76px); line-height: 1.9; }
@@ -158,7 +158,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
 }
 
 @media (max-width: 1000px) {
-  .hero > img { aspect-ratio: 3 / 2; object-position: 100% 50%; }
+  .hero img { aspect-ratio: 3 / 2; object-position: 100% 50%; }
   .hero-text { position: static; width: auto; padding: 26px var(--side) 32px; }
   #foot { position: relative; } .credit { position: static; } .credit p { inset-inline: 16px; bottom: auto; transform: translateY(calc(-100% - 2.2em)); width: auto; max-width: none; }
 }

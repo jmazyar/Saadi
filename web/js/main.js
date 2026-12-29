@@ -116,14 +116,8 @@ async function runSearch(index, query, mine) {
     ...index.stories.filter((s) => test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/story/${s.id}`, title: s.title })),
     ...index.sections.filter((s) => s.id[0] === "b" && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
   ];
+  const explained = explain(query, mine); // beside the search: the complete dictionary is large, the books do not wait for it
   try {
-    if (/^[\u0600-\u06ff\u200c\s]+$/.test(query.trim())) {
-      const [words, moein] = await Promise.all([loadDictionary(), loadMoein()]);
-      const found = lookUpComplete(moein, query, lookUp(words, query));
-      const unknown = !found.name && !found.words.length && !found.more.length && /\s/.test(query.trim()); // several words are no word to explain
-      if (mine !== turn) return;
-      $("#explained").innerHTML = unknown ? "" : views.meaningCard(meanings(found, state.lang), found.more, state.lang); // at once, before the books are searched
-    }
     const all = await Promise.all(index.chapters.map((c) => loadChapter(c.id)));
     if (mine !== turn) return;
     const found = all.flatMap((chapter) => searchChapter(chapter, query));
@@ -133,6 +127,23 @@ async function runSearch(index, query, mine) {
   } catch (error) {
     console.error(error);
     if (mine === turn) status.textContent = t.failed;
+  }
+  await explained;
+}
+
+/** Shows the meaning of the word that is searched, above the places in the books. */
+async function explain(query, mine) {
+  const words = query.trim();
+  if (!/^[\u0600-\u06ff\u200c\s]+$/.test(words)) return;
+  try {
+    const [ofBooks, moein] = await Promise.all([loadDictionary(), loadMoein()]);
+    if (mine !== turn) return;
+    const found = lookUpComplete(moein, words, lookUp(ofBooks, words));
+    if (!found.name && !found.words.length && !found.more.length && /\s/.test(words)) return; // several words are no word to explain
+    $("#explained").innerHTML = views.meaningCard(meanings(found, state.lang), found.more, state.lang);
+  } catch (error) {
+    console.error(error);
+    if (mine === turn) $("#explained").innerHTML = `<p>${WORDS[state.lang].failed}</p>`;
   }
 }
 

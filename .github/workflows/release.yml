@@ -13,7 +13,7 @@ on:
       screenshots:
         description: Update the README screenshots
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: read

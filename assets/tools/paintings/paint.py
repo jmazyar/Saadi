@@ -1,7 +1,7 @@
 """Makes the pictures and icons of the app and saves them in web/img and web/icons.
 
     python3 paint.py                 all pictures (several minutes)
-    python3 paint.py boat candle     only these stories (also: hero, extras, icon, maskable, mark)
+    python3 paint.py boat candle     only these stories (also: hero, icon, maskable, mark)
 
 pages.py makes the pictures from the recipes in pages/, pages/hero.py the one of the first page; the icons come from pages/icon-painted.webp.
 
@@ -17,8 +17,6 @@ HERE = Path(__file__).resolve().parent
 WEB = HERE.parents[2] / "web"
 OUT = HERE / "out"
 OUT.mkdir(exist_ok=True)
-
-import parts  # noqa: E402
 
 ICONS = {"icon": (512, 192), "maskable": (512,), "mark": (96,)}  # the sizes they are saved in
 
@@ -50,30 +48,29 @@ def icon(name):
 
 def save(name):
     from PIL import Image
-    if name == "extras":  # used as it is
-        (WEB / "img" / "band.svg").write_bytes((OUT / "band.svg").read_bytes())
-        return
     if name in ICONS:
         picture = icon(name)
         for size in ICONS[name]:
             picture.resize((size, size), Image.LANCZOS).save(WEB / "icons" / f"{name}-{size}.png", optimize=True)
         return
     picture = Image.open(OUT / f"{name}.png").convert("RGB")
-    for end, width, height, quality in [("", 2200, 949, 58)] if name == "hero" else [("", 1000, 1400, 56), ("-small", 440, 616, 52)]:
-        picture.resize((width, height), Image.LANCZOS).save(WEB / "img" / f"{name}{end}.avif", quality=quality, speed=5, subsampling="4:4:4", advanced={"tune-content": "screen"})  # fine patterns
+    whole = (0, 0, *picture.size)
+    sizes = [("", 1000, 1400, 56, whole), ("-small", 440, 616, 52, whole)]
+    if name == "hero":  # phones show only the part with the people
+        sizes = [("", 2200, 949, 58, whole), ("-small", 1200, 800, 54, (picture.width - picture.height * 3 // 2, 0, *picture.size))]
+    for end, width, height, quality, part in sizes:
+        picture.resize((width, height), Image.LANCZOS, box=part).save(WEB / "img" / f"{name}{end}.avif", quality=quality, speed=5, subsampling="4:4:4", advanced={"tune-content": "screen"})  # fine patterns
 
 
 if __name__ == "__main__":
     recipes = [p.stem for p in (HERE / "pages").glob("*.json") if p.stem != "hero-credit"]
-    every = list(dict.fromkeys(["hero", "extras", *recipes, *ICONS]))
+    every = list(dict.fromkeys(["hero", *recipes, *ICONS]))
     names = sys.argv[1:] or every
     if unknown := set(names) - set(every):
         sys.exit(f"No such picture: {', '.join(sorted(unknown))}")
     workers = min(4, os.cpu_count() or 1)
     for n in names:
-        if n == "extras":
-            parts.extras()
-        elif n not in ICONS:
+        if n not in ICONS:
             subprocess.run([sys.executable, *(["pages/hero.py"] if n == "hero" else ["pages.py", n])], cwd=HERE, check=True)
     with ProcessPoolExecutor(workers) as pool:
         list(pool.map(save, names))

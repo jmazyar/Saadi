@@ -32,5 +32,5 @@ python3 ../text/pictures.py  # web/data/pictures.json, the credits
 - `pages/ID.json` is the recipe of a picture made from old miniatures: which page of Wikimedia Commons, which part of it, what to repair, and the credit. The head of `pages.py` explains every field. Only pages that are in the public domain or CC0.
 - `pages/ID-painted.webp` is a picture painted with AI (OpenAI Codex); its recipe says `"painted": true`, and it is treated like an old page otherwise.
 - `pages/ID-restored.webp` is an old page with damaged parts repainted by the same tool. The recipe says which areas are taken from it; the rest stays the original.
-- `pages/borders/` has the six painted borders, also painted with AI; the recipe says which one a picture gets. `parts.py` writes the panel with the verse and draws the band under the head line, with the lines of `lib.py`.
+- `pages/borders/` has the six painted borders, also painted with AI; the recipe says which one a picture gets. `panel.py` writes the panel with the verse.
 - `pages/icon-painted.webp` is the icon, Saadi with a rose; `python3 paint.py icon maskable mark` makes its sizes.

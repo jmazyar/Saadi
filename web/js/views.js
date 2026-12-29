@@ -44,7 +44,7 @@ const FAMOUS = ["children-of-adam", "boat", "raindrop", "fox", "clay", "abraham"
 export function home({ index, lang, today }) {
   const t = WORDS[lang];
   const bookCard = (id, page) => `<div><h3>${t.books[id][0]}</h3><p>${t.books[id][1]}</p><p><a class="button red" href="#/${page}">${t.openBook}</a></p></div>`;
-  return `<section class="hero"><img src="img/hero.avif" alt="${esc(t.heroAlt)}" width="2200" height="949">
+  return `<section class="hero"><picture><source media="(max-width: 700px)" srcset="img/hero-small.avif" width="1200" height="800"><img src="img/hero.avif" alt="${esc(t.heroAlt)}" width="2200" height="949" fetchpriority="high"></picture>
 <div class="hero-text"><h1>${t.title}</h1><p>${t.sub}</p><div class="buttons">
 <a class="button gold" href="#/stories">${t.start}</a><button type="button" class="button line-button" data-install>${t.install}</button></div></div></section>${band}
 <section class="daily" id="daily" aria-live="polite">${dailyAdvice(today, lang)}</section>
@@ -138,7 +138,7 @@ export function pictures({ index, lang }) {
   const t = WORDS[lang];
   const item = (id, file, href, title) => `<li><img src="img/${file}.avif" alt="" width="60" height="84" loading="lazy"><div><a href="${href}">${esc(title)}</a><p>${pictureSource(index.pictures[id], lang)}</p></div></li>`;
   return `<section class="paper full"><h1>${t.pictures}</h1><p class="intro">${t.picturesText}</p>
-<ul class="pictures">${item("hero", "hero", "#/", t.firstPage)}${index.stories.map((s) => item(s.id, `${s.id}-small`, `#/story/${s.id}`, s.title)).join("")}</ul></section>`;
+<ul class="pictures">${item("hero", "hero-small", "#/", t.firstPage)}${index.stories.map((s) => item(s.id, `${s.id}-small`, `#/story/${s.id}`, s.title)).join("")}</ul></section>`;
 }
 
 /** A story: in simple words, or (with `section`) as Saadi wrote it. */

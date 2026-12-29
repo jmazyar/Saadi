@@ -25,6 +25,12 @@ test("every file the app loads is kept for offline use", () => {
   assert.deepEqual(needed.filter((f) => !files.has(f)), [], "add these to FILES in web/sw.js");
 });
 
+test("the page asks early for the files that every page needs, and only for files that exist", () => {
+  const early = [...readFileSync(new URL("index.html", web), "utf8").matchAll(/rel="(?:modulepreload|preload)"[^>]* href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(early.filter((f) => !files.has(f)), []);
+  assert.deepEqual([...files].filter((f) => f.endsWith(".js") && f !== "js/main.js" && !early.includes(f)), [], "add these to index.html");
+});
+
 test("a release answers from its saved files, without the network", async () => {
   const listeners = {}, asked = [];
   const saved = { match: async (request) => (request.url.endsWith("/js/main.js") ? "saved" : undefined), put: async () => {} };

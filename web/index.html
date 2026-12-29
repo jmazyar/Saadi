@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>سعدی</title>
-<meta name="description" content="حکایت‌ها و پندهای گلستان و بوستان سعدی: ۴۸ حکایت نگارگری‌شده به زبان ساده، متن کامل هر دو کتاب با ترجمهٔ انگلیسی، و فرهنگ معین. بدون اینترنت هم کار می‌کند. Stories and advice from Saadi, in Persian and English.">
+<meta name="description" content="حکایت‌ها و پندهای گلستان و بوستان سعدی: حکایت‌های نگارگری‌شده به زبان ساده، متن کامل هر دو کتاب با ترجمهٔ انگلیسی، و فرهنگ معین. بدون اینترنت هم کار می‌کند. Stories and advice from Saadi, in Persian and English.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="سعدی · Saadi">
+<meta property="og:description" content="حکایت‌ها و پندهای گلستان و بوستان، به فارسی و انگلیسی. Stories and advice from the Gulistan and the Bustan.">
+<meta property="og:url" content="https://jmazyar.github.io/Saadi/">
+<meta property="og:image" content="https://jmazyar.github.io/Saadi/icons/icon-512.png">
 <meta name="theme-color" content="#101f52">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/mark-96.png" type="image/png">
@@ -12,6 +17,21 @@
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
 <script type="module" src="js/main.js"></script>
+<!-- Loaded at once instead of one after the other. -->
+<link rel="modulepreload" href="js/views.js">
+<link rel="modulepreload" href="js/words.js">
+<link rel="modulepreload" href="js/words/fa.js">
+<link rel="modulepreload" href="js/words/en.js">
+<link rel="modulepreload" href="js/html.js">
+<link rel="modulepreload" href="js/data.js">
+<link rel="modulepreload" href="js/search.js">
+<link rel="modulepreload" href="js/dictionary.js">
+<link rel="modulepreload" href="js/swipe.js">
+<link rel="modulepreload" href="js/version.js">
+<link rel="preload" as="fetch" crossorigin href="data/index.json">
+<link rel="preload" as="fetch" crossorigin href="data/stories/fa.json">
+<link rel="preload" as="fetch" crossorigin href="data/stories/en.json">
+<link rel="preload" as="fetch" crossorigin href="data/pictures.json">
 </head>
 <body>
 <a class="skip" href="#main" id="skip">رفتن به متن</a>
