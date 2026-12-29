@@ -1,0 +1,13 @@
+{
+ "page": "caracal-lion-painted.webp",
+ "painted": true,
+ "crop": [
+  0,
+  0,
+  1024,
+  1536
+ ],
+ "panel": [0.4, 0.0],
+ "fresh": 0,
+ "border": "green"
+}

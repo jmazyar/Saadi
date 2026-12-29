@@ -1,4 +1,4 @@
-"""Has Codex paint the stories that have no picture yet, one after the other, until none is left or its allowance is used up.
+"""Has Codex paint the stories that have no picture yet, four at a time, until none is left or its allowance is used up.
 
     python3 codex-all.py [--most N] [ID ...]      all, at most N, or only these stories
 
@@ -9,10 +9,14 @@ import json
 import re
 import subprocess
 import sys
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PAGES, STORIES = HERE / "pages", HERE / "../text/src/stories"
+ONE = threading.Lock()  # the lists of the app are written by one at a time
+spent = threading.Event()  # the allowance is used up
 BORDERS = ("lapis", "medallions", "rose", "green", "plain", "grey")
 
 
@@ -27,10 +31,15 @@ def scenes():
 
 def paint(story, scene, number):
     from PIL import Image
+    if spent.is_set():
+        return False
     corner = ("left", "right")[number % 2]
     done = subprocess.run(["./codex.sh", story, f"Scene: {scene} The calm upper corner is the {corner} one."], cwd=HERE, capture_output=True, text=True)
     if done.returncode:
-        print(done.stdout.strip() or done.stderr.strip())
+        why = done.stdout.strip() or done.stderr.strip()
+        if "limit" in why:
+            spent.set()
+        print(f"{story}: {why}", flush=True)
         return False
     picture = Image.open(HERE / "out/codex" / f"{story}.png").convert("RGB")
     picture.save(PAGES / f"{story}-painted.webp", quality=92, method=6)
@@ -40,7 +49,8 @@ def paint(story, scene, number):
     if subprocess.run([sys.executable, "paint.py", story], cwd=HERE).returncode:
         path.unlink()
         return False
-    subprocess.run([sys.executable, "../text/pictures.py"], cwd=HERE, check=True)
+    with ONE:
+        subprocess.run([sys.executable, "../text/pictures.py"], cwd=HERE, check=True, stdout=subprocess.DEVNULL)
     return True
 
 
@@ -54,6 +64,6 @@ if __name__ == "__main__":
         sys.exit(f"No scene for: {', '.join(sorted(unknown))}")
     left = [(n, s) for n, s in enumerate(every) if (not names or s in names) and not (PAGES / f"{s}.json").exists()]
     print(len(left), "stories without a picture")
-    for n, story in left[:most]:
-        if not paint(story, every[story], n):
-            sys.exit("Stopped. Run it again later to go on.")
+    with ThreadPoolExecutor(4) as pool:
+        done = sum(pool.map(lambda x: paint(x[1], every[x[1]], x[0]), left[:most]))
+    print(done, "painted;", len(left) - done, "left." + (" The allowance is used up: run it again later to go on." if spent.is_set() else ""))

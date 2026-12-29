@@ -54,8 +54,15 @@ const STORIES = [
   "full-vessel", "luqman", "cat", "secret", "cradle", "watchman", "gold-brick", "service", "ant", "ayaz", "glow-worm", "lute", "vulture",
 ];
 const LATER = [
-  "zahhak-reading", "hormuz-viziers", "fortress-news", "purse-window", "shepherds-duty", "dhul-nun-tears", "silent-physician",
-  "alexander-secret", "kaaba-threshold", "baalbek-sermon", "when-i-forget", "robbers-of-greece", "boxer-abroad", "cave-and-kings-table",
+  "mahmud-eyes", "short-prince", "oghlumush-gate", "zahhak-reading", "hormuz-viziers", "fortress-news", "hajjaj-prayer",
+  "purse-window", "pawned-saddle", "caracal-lion", "fox-camel-tax", "doorkeeper-pension", "aloes-tray", "treasury-vizier",
+  "kept-stone", "boy-smiled-sky", "amr-runaway", "zuzan-letter", "double-wages", "firewood-tyrant", "shepherds-duty",
+  "dhul-nun-tears", "one-breath-pain", "moon-at-noon", "yoghurt-pilgrim", "sold-garden", "harun-son", "whirlpool-brothers",
+  "enemy-dead", "silent-physician", "sow-wool", "alexander-secret", "hermit-gossip", "kaaba-threshold", "gilani-pebbles",
+  "thief-in-patches", "repeat-the-prayer", "peacock-feet", "damascus-tank", "jacob-lightning", "baalbek-sermon", "acacia-sleep",
+  "leopard-wound", "friends-kilim", "when-i-forget", "tatar-cap", "barefoot-pilgrim", "onion-hermit", "robbers-of-greece",
+  "dreadful-singer", "ten-man-supper", "better-than-they-think", "tuned-lute", "scattered-and-gathered", "dawn-chorus", "dancing-camel",
+  "crown-at-the-gate", "winter-sun", "prison-of-wind", "ten-dinars-hundred", "bread-in-prayer", "boxer-abroad", "cave-and-kings-table",
   "frozen-stones", "snow-water", "window-of-majnun", "maghrib-school", "tomb-green-grass", "balkh-escort", "branch-cutter",
   "ghur-donkeys", "sword-of-kindness", "harvest-on-fire", "majnun-message", "mat-on-the-waves", "judge-turban", "salih-cold-mosque",
   "shroud-speech",
