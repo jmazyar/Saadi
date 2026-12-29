@@ -1,0 +1,20 @@
+{
+ "page": "File:Nighttime in a City. Circa 1540, Tabriz (Sackler Museum, 1958.76).jpg",
+ "panel": null,
+ "fresh": 0.5,
+ "credit": {
+  "title": "Nighttime in a City",
+  "artist": "Mir Sayyid Ali",
+  "date": "circa 1540",
+  "place": "Harvard Art Museums/Arthur M. Sackler Museum, 1958.76",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Nighttime_in_a_City._Circa_1540,_Tabriz_(Sackler_Museum,_1958.76).jpg"
+ },
+ "border": "green",
+ "crop": [
+  1513,
+  1800,
+  2407,
+  3139
+ ]
+}

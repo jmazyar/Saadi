@@ -450,12 +450,12 @@ en.blurb: Qizil Arslan shows a traveller his castle and asks whether he has ever
 en.verse: “Did not proud men hold it before you? They stayed for a few breaths and left it. If you win the treasure of Korah, nothing will remain of it. You take with you only what you have given away.”
 en.advice: No wall is strong enough to keep out time. We only keep what we give away.
 en.today: Give away something you are proud of, and do not mention it to anyone.
-en.alt: A king points proudly at his white castle on a green hill, and an old traveller smiles
+en.alt: A castle with tiled towers stands high on steep coloured rocks under a deep blue sky, and men look down from its walls
 fa.title: استوارترین قلعهٔ جهان
 fa.blurb: قزل ارسلان قلعه‌اش را به مسافری نشان می‌دهد و می‌پرسد آیا قلعه‌ای به این محکمی دیده است.
 fa.advice: هیچ دیواری آن‌قدر محکم نیست که راه روزگار را ببندد. تنها آنچه می‌بخشیم برایمان می‌ماند.
 fa.today: چیزی را که به داشتنش می‌نازی به کسی ببخش و به هیچ‌کس نگو.
-fa.alt: شاهی با غرور به قلعهٔ سفیدش بر تپه‌ای سبز اشاره می‌کند و مسافری پیر لبخند می‌زند
+fa.alt: قلعه‌ای با برج‌های کاشی‌کاری بر صخره‌های بلند و رنگین زیر آسمان لاجوردی، و مردانی که از باروی آن به پایین نگاه می‌کنند
 scene: On a flowery meadow Qizil Arslan in a red robe points proudly up at his white castle on a green peak, with a road winding round it like a curl of hair. An old traveller with staff and bundle smiles and shakes his head.
 Qizil Arslan had a mighty castle that lifted its neck as high as Mount Alvand. It feared nobody and needed nothing, and its road was as curly as a bride’s hair. It lay in the green like an egg on a blue dish.
 A wise man who had travelled all over the world came to the king. “You have seen so much,” said Qizil. “Have you ever seen another place as strong as this?”
@@ -3343,12 +3343,12 @@ en.blurb: A thief comes to Sistan and is robbed himself.
 en.verse: “O God, do not burn the night thief in the fire, for the man of Sistan robs people in broad daylight!”
 en.advice: Cheating with the scales is theft too. A respectable shop does not make it any better.
 en.today: Check one sum or bill today, and give back what is not yours.
-en.alt: A ragged man lifts both arms to the sky before a grocer’s shop, and the grocer calmly holds his scales
+en.alt: A grocer sits in his shop among fruit and baskets and holds up his scales, while customers wait before him
 fa.title: بقال و دزد سیستان
 fa.blurb: دزدی به سیستان می‌آید و مال خودش را می‌برند.
 fa.advice: کم‌فروشی هم دزدی است. دکان آبرومند آن را پاک نمی‌کند.
 fa.today: امروز یک حساب یا خرید را دوباره نگاه کن و اگر چیزی از دیگری پیش توست، پسش بده.
-fa.alt: مردی ژنده‌پوش جلوی دکان بقالی دست‌ها را به آسمان بلند کرده و بقال آسوده ترازویش را در دست دارد
+fa.alt: بقالی در دکانش میان میوه‌ها و سبدها نشسته و ترازویش را بالا گرفته و مشتریان جلوی او ایستاده‌اند
 scene: At the city gate of Sistan a dusty thief with a rope and an empty sack lifts his arms to heaven in outrage in front of a grocer’s stall. The plump grocer sits among sacks of rice and jars, holding his scales with an innocent face.
 A thief came in from the desert and passed through the gate of Sistan. He bought something from a grocer, and the grocer cheated him of half a dang, a tiny coin.
 The black-hearted thief cried aloud: “O God, do not burn us night thieves in your fire! Here in Sistan they rob people by day!”
@@ -3914,12 +3914,12 @@ en.blurb: A man fights with his king and falls into the hands of an enemy who ha
 en.verse: “If I had not hurt my friend and turned him against me, when would I have suffered cruelty at an enemy’s hand? Be of one heart and one word with your friend, and the enemy will be torn up by the roots of himself.”
 en.advice: Do not hurt a friend to please an enemy. While friends hold together, an enemy can do nothing.
 en.today: Send a good word to an old friend whom you have neglected.
-en.alt: Guards hand a bound man over to a grim warrior before a king’s tent, and the prisoner looks back at the king with regret
+en.alt: A captive in green is led by guards before a king on a dark horse, with warriors all around
 fa.title: سپرده به دست دشمن
 fa.blurb: مردی با پادشاهش می‌ستیزد و به دست دشمنی کینه‌توز می‌افتد.
 fa.advice: برای خشنودی دشمن، دوست را نیازار. تا دوستان یکدل باشند، از دشمن کاری ساخته نیست.
 fa.today: به دوستی قدیمی که مدتی از او غافل بوده‌ای پیامی خوب بفرست.
-fa.alt: نگهبانان مردی دست‌بسته را پیش خیمهٔ شاه به جنگجویی عبوس می‌سپارند و اسیر با پشیمانی به شاه نگاه می‌کند
+fa.alt: نگهبانان اسیری سبزپوش را پیش شاهی سوار بر اسبی تیره آورده‌اند و جنگجویان گرداگردشان ایستاده‌اند
 scene: Before a royal tent guards hand a bound man in a torn blue coat over to a grim warrior with a black moustache. The prisoner turns his head to look back with regret at the king, who sits stern under the canopy.
 A man picked a quarrel with a king. The king handed him over to his enemy and told him to shed his blood.
 In the hands of that vengeful man he cried again and again, weeping and burning: “If I had not hurt my friend, when would I have had to suffer this from an enemy?”

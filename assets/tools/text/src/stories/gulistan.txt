@@ -3457,12 +3457,12 @@ en.blurb: A friendship of many years breaks over a small profit, until Saadi hea
 en.verse: “Was there not a promise of faith between us? You were cruel and broke your word. I tied my heart to you all at once and gave up the world; I did not know that you would turn away so soon. If you still wish for peace, come back, and you will be dearer than you were before.”
 en.advice: When both sides still care, somebody has to take the first step. A friend who admits his fault can become dearer than before.
 en.today: Send a short, friendly line to someone with whom you once fell out.
-en.alt: A dervish recites from a sheet of paper in a circle of listeners, and a man among them wipes a tear with his sleeve
+en.alt: Dervishes whirl in ecstasy before their sheikh in a tiled hall while others play and look on
 fa.title: دوستی که شعر مرا ستود
 fa.blurb: دوستی چندین ساله بر سر سودی اندک به هم می‌خورد، تا سعدی می‌شنود در مجلسی که شعرش را خوانده‌اند چه گذشته است.
 fa.advice: وقتی هر دو طرف هنوز دلبسته‌اند، یکی باید قدم اول را بردارد. دوستی که خطایش را بپذیرد، می‌تواند از پیش هم عزیزتر شود.
 fa.today: به کسی که زمانی از او رنجیده‌ای یک خط پیام دوستانه بفرست.
-fa.alt: درویشی در حلقهٔ شنوندگان از روی کاغذی شعر می‌خواند و مردی در آن میان با آستین اشکش را پاک می‌کند
+fa.alt: درویشان در تالاری کاشی‌کاری پیش شیخ خود به سماع برخاسته‌اند و دیگران می‌نوازند و تماشا می‌کنند
 scene: In a lamplit hall a circle of dervishes in patched cloaks sits listening, while one of them reads verses from a sheet of paper. Among them a man in a traveller’s robe wipes his eyes with his sleeve.
 Saadi had a companion with whom he had travelled for years. They had eaten salt together, and each owed the other all that old friends owe. But in the end the friend hurt him for the sake of a small profit, and the friendship was over.
 Even so, both hearts were still attached. One day Saadi heard that some verses of his were being recited at a gathering. They were about a beloved whose sweet smile rubs salt into the wound.
@@ -3814,12 +3814,12 @@ en.blurb: A king asks a teacher why he treats the prince more harshly than other
 en.verse: “Whoever is not taught manners when he is small, good fortune leaves him when he is big. Bend the green stick as you like; once it is dry, only fire will make it straight.”
 en.advice: The more people watch and follow someone, the more carefully he must learn to speak and act. Saadi believed in a strict hand, and in starting early.
 en.today: Choose one small habit that others copy from you, and do it well today.
-en.alt: A teacher with a thin stick answers a king on his throne, while the young prince stands beside his father with a lowered head
+en.alt: An old teacher with a long stick sits in the courtyard of a school beside a plane tree, and pupils read and write around him
 fa.title: چرا شاهزاده بیشتر کتک خورد
 fa.blurb: پادشاهی از آموزگار می‌پرسد چرا با شاهزاده از بچه‌های مردم سخت‌گیرتر است.
 fa.advice: هر چه چشم مردم بیشتر به کسی باشد، باید سنجیده‌تر حرف زدن و رفتار کردن را یاد بگیرد. سعدی به سخت‌گیری باور داشت و به این که تربیت را باید زود آغاز کرد.
 fa.today: یکی از عادت‌هایت را که دیگران از تو یاد می‌گیرند در نظر بگیر و امروز آن را درست انجام بده.
-fa.alt: آموزگاری با ترکه‌ای در دست به پادشاه روی تخت پاسخ می‌دهد و شاهزادهٔ خردسال سربه‌زیر کنار پدر ایستاده است
+fa.alt: آموزگاری پیر در حیاط مکتبی کنار درخت چنار نشسته و شاگردان گرد او می‌خوانند و می‌نویسند
 scene: In a throne room with blue tiles a dignified teacher in a white turban, a thin green stick in his hand, explains himself calmly to a king on a golden throne. The young prince, fully dressed, stands close to his father with lowered eyes, and a servant waits with a folded robe of honour.
 A scholar was teaching a king’s son. He beat him without holding back and scolded him without measure. At last the boy could bear it no longer. He went to his father to complain and took the clothes from his aching body, and the father’s heart was moved.
 He sent for the teacher. “You do not allow yourself to be so cruel to the children of ordinary people,” he said. “Why to my son?”
@@ -3946,12 +3946,12 @@ en.blurb: A desert Arab tells his boy what he will be asked on the last day, and
 en.verse: “The cloth of the Kaaba, which people kiss, did not become famous because of the silkworm. It sat for some days beside something precious, and so it became honoured too.”
 en.advice: You will be asked what you did, not who your father was. Honour comes from deeds and from good company, not from birth.
 en.today: Do one piece of work today so well that you would gladly put your own name on it.
-en.alt: A desert Arab sits before a black tent and speaks to his son, with camels behind them
+en.alt: An Arab in a striped cloak stands before a black tent among his flock and speaks to a boy who plays the flute
 fa.title: نمی‌پرسند پسر کیستی
 fa.blurb: عربی بیابان‌نشین به پسرش می‌گوید روز قیامت از او چه می‌پرسند و چه نمی‌پرسند.
 fa.advice: از تو می‌پرسند چه کرده‌ای، نه این که پدرت کیست. بزرگی از کردار و همنشینی با نیکان می‌آید، نه از تبار.
 fa.today: امروز کاری را چنان خوب انجام بده که با خوشحالی نام خودت را پایش بگذاری.
-fa.alt: عربی بیابان‌نشین جلو چادری سیاه با پسرش سخن می‌گوید و شترها پشت سرشان ایستاده‌اند
+fa.alt: عربی با عبای راه‌راه جلوی چادری سیاه، میان گله‌اش ایستاده و با پسری نی‌نواز سخن می‌گوید
 scene: Before a black goat-hair tent in the desert, a lean Arab in a striped cloak sits with a hand on his small son’s shoulder and speaks gravely to him. Two camels rest behind them under a golden sky.
 Saadi saw an Arab of the desert who was talking to his son.
 “My boy,” he said, “on the day of resurrection they will ask you what you have done. They will not ask you who your father is.”
