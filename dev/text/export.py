@@ -206,7 +206,7 @@ def books():
 
 
 # ---- the stories ----
-FIELDS = {"place", "theme", "colour", "verse", "quote", "en.title", "en.blurb", "en.verse", "en.advice", "en.today", "en.alt", "fa.title", "fa.blurb", "fa.advice", "fa.today", "fa.alt", "scene"}
+FIELDS = {"place", "theme", "colour", "verse", "quote", "en.title", "en.blurb", "en.verse", "en.advice", "en.today", "en.alt", "fa.title", "fa.blurb", "fa.advice", "fa.today", "fa.alt"}
 
 
 def stories(index):
@@ -222,7 +222,7 @@ def stories(index):
                     s[m[1]] = m[2]
                 else:
                     s["fa" if re.search("[\u0600-\u06ff]", line) else "en"].append(line)
-            lost = FIELDS - s.keys() - {"verse", "quote", "scene"}
+            lost = FIELDS - s.keys() - {"verse", "quote"}
             assert not lost and len(s["en"]) == len(s["fa"]) > 1 and ("verse" in s) != ("quote" in s), (sid, lost, len(s["en"]), len(s["fa"]))
             blocks = next(x for x in json.loads((DATA / "book" / f"{places[s['place']]}.json").read_text())["sections"] if x["id"] == s["place"])["persian"]
             if "verse" in s:  # couplets, counted from 0; they are taken from the book itself

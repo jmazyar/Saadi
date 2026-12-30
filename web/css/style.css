@@ -56,12 +56,6 @@ img { max-width: 100%; height: auto; }
 .card { display: flex; flex-direction: column; gap: 6px; text-decoration: none; }
 .card img { width: 100%; aspect-ratio: 5 / 7; display: block; margin-bottom: 6px; background: var(--lapis); }
 .of-chapter small { color: var(--red); font-size: .7em; margin-inline-end: .5em; }
-/* A story without a painting: its verse inside a painted border. */
-.leaf { container: leaf / inline-size; display: block; width: 100%; aspect-ratio: 5 / 7; background: #f6ead0 center / 100% 100%; background-blend-mode: multiply; }
-.leaf > span { box-sizing: border-box; height: 100%; padding: 14cqw 15cqw; display: flex; flex-direction: column; justify-content: center; gap: 4cqw; text-align: center; color: #33190f; font: 6.4cqw/2.15 var(--nastaliq); }
-.leaf > .long { font-size: 5cqw; }
-.leaf > span > span + span { padding-top: 3cqw; border-top: 1px solid #c39a45; }
-.card .leaf { margin-bottom: 6px; }
 .card strong { font: 700 25px/1.2 var(--title); }
 .small .card strong { font-size: 22px; }
 .card strong:lang(fa) { font: 700 20px/2.1 var(--nastaliq); }
@@ -81,8 +75,6 @@ summary { cursor: pointer; padding: 8px 0; color: var(--red); }
 .chapter-stories { display: flex; flex-direction: column; gap: 10px; }
 .mini { display: flex; gap: 16px; align-items: center; text-decoration: none; }
 .mini img, .belongs img { flex: none; width: 60px; height: 84px; object-fit: cover; }
-:is(.mini, .belongs) .leaf { flex: none; width: 60px; } :is(.mini, .belongs) .leaf > span { display: none; }
-.reader .leaf { max-width: calc((100vh - 150px) * 5 / 7); margin-inline: auto; }
 .mini > span { display: flex; flex-direction: column; line-height: 1.45; } .mini strong { font-size: 19px; }
 
 .reader { flex: 1; background: var(--ground); display: grid; grid-template-columns: minmax(280px, 30%) minmax(0, 1fr); gap: 32px clamp(24px, 3vw, 44px); align-items: start; padding: 20px var(--side) 56px; }
@@ -185,7 +177,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
 @media (max-width: 900px) {
   .reader, .reader.in-book { grid-template-columns: minmax(0, 1fr); padding: 0 0 24px; gap: 0; }
   .viewer { padding-inline: 0; } .viewer :is(.where, .turn) { padding-inline: var(--side); } .viewer figure { display: block; } .viewer figcaption { margin-top: 22px; } .viewer .painting { width: 100%; min-height: 0; } .viewer figcaption { max-width: none; }
-  .reader figure { position: static; } .reader .leaf { width: min(64%, 300px); margin-block: 18px; } .painting { max-height: 82vh; } figcaption { margin: 8px var(--side) 14px; }
+  .reader figure { position: static; } .painting { max-height: 82vh; } figcaption { margin: 8px var(--side) 14px; }
   aside { display: none; } .only-small { display: inline; }
   article { border-inline: 0; box-shadow: none; }
   .chapter { grid-template-columns: minmax(0, 1fr); }

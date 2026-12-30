@@ -1,7 +1,7 @@
 """Makes the pictures and icons of the app and saves them in web/img and web/icons.
 
     python3 paint.py                 all pictures (several minutes)
-    python3 paint.py boat candle     only these stories (also: hero, leaves, icon, maskable, mark)
+    python3 paint.py boat candle     only these stories (also: hero, icon, maskable, mark)
 
 pages.py makes the pictures from the recipes in pages/, hero.py the one of the first page; the icons come from pages/icon-painted.webp.
 
@@ -18,7 +18,6 @@ WEB = HERE.parents[1] / "web"
 OUT = HERE / "out"
 OUT.mkdir(exist_ok=True)
 
-BORDERS = ("medallions", "green", "grey", "lapis", "rose", "plain")  # "leaves": the borders alone, for the stories that have no painting yet
 ICONS = {"icon": (512, 192), "maskable": (512,), "mark": (96,)}  # the sizes they are saved in
 
 
@@ -46,10 +45,6 @@ def save(name):
         for size in ICONS[name]:
             picture.resize((size, size), Image.LANCZOS).save(WEB / "icons" / f"{name}-{size}.png", optimize=True)
         return
-    if name == "leaves":
-        for border in BORDERS:
-            Image.open(HERE / "pages/borders" / f"{border}.webp").convert("RGB").resize((720, 1008), Image.LANCZOS).save(WEB / "img" / f"leaf-{border}.avif", quality=55, speed=4)
-        return
     picture = Image.open(OUT / f"{name}.png").convert("RGB")
     whole = (0, 0, *picture.size)
     sizes = [("", 1000, 1400, 56, whole), ("-small", 440, 616, 52, whole)]
@@ -63,13 +58,13 @@ def save(name):
 
 if __name__ == "__main__":
     recipes = [p.stem for p in (HERE / "pages").glob("*.json") if p.stem != "hero-credit"]
-    every = list(dict.fromkeys(["hero", *recipes, "leaves", *ICONS]))
+    every = list(dict.fromkeys(["hero", *recipes, *ICONS]))
     names = sys.argv[1:] or every
     if unknown := set(names) - set(every):
         sys.exit(f"No such picture: {', '.join(sorted(unknown))}")
     workers = min(4, os.cpu_count() or 1)
     for n in names:
-        if n not in ICONS and n != "leaves":
+        if n not in ICONS:
             subprocess.run([sys.executable, *(["hero.py"] if n == "hero" else ["pages.py", n])], cwd=HERE, check=True)
     with ProcessPoolExecutor(workers) as pool:
         list(pool.map(save, names))

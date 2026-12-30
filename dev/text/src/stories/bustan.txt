@@ -14,7 +14,6 @@ fa.blurb: مردی با ماری در دست آرام بر پلنگی می‌گ�
 fa.advice: کسی که فرمان خدا را می‌برد از درنده باک ندارد. سعدی می‌گوید راه همین است، قدم در آن بگذار.
 fa.today: امروز نخست همان وظیفه‌ای را انجام بده که از آن می‌گریختی.
 fa.alt: مردی پارسا با ماری در دست بر پلنگی خال‌دار سوار است و رهگذری شگفت‌زده ایستاده است
-scene: A serene holy man in a white turban and green cloak rides a spotted leopard along a rocky path and holds a snake like a whip. A traveller stands before him with a finger to his lips in astonishment.
 Those who know the truth tell of a holy man who sat on a leopard. He rode along at an easy pace and held a snake in his hand.
 “Man of God,” somebody said, “show me the road that you have gone. What did you do, that a wild beast became tame for you and luck wrote your name on its ring?”
 “Do not be surprised if the leopard and the snake obey me,” he answered, “or even the elephant and the vulture. Do not turn away from God’s command, and nothing will turn away from yours. This is the road. Set your foot on it, and you will find what you wish for.”
@@ -38,7 +37,6 @@ fa.blurb: پادشاهی دادگر قبایی از پارچهٔ آستری می
 fa.advice: آنچه برای دیگران به دست ما سپرده‌اند، برای خودنمایی ما نیست. کسی که قدرت دارد باید ساده زندگی کند و پشتیبان ناتوانان باشد.
 fa.today: امروز پیش از خریدن هر چیز از خودت بپرس: به آن نیاز دارم یا می‌خواهم به چشم بیایم؟
 fa.alt: پادشاهی با قبای سادهٔ قهوه‌ای بر تختی ساده نشسته و ابریشم درخشان بازرگانی را نمی‌پذیرد
-scene: A king in a plain undyed brown coat sits on a simple wooden throne and politely turns away a roll of shining red-and-gold Chinese silk that a courtier spreads before him. Through an arch behind him soldiers and farmers can be seen.
 Saadi heard of a just king whose coat was made of lining cloth on both sides.
 “Happy king,” someone said to him, “have a coat of Chinese silk made for yourself!”
 “This one covers me and is comfortable,” said the king. “Anything beyond that is only decoration. I do not take taxes to dress up myself and my throne. I have a hundred wishes too, but the treasury is not mine alone. It is there for the soldiers. If they are unhappy, who will guard the borders? And if an enemy carries off the villager’s donkey, what right has the king to his tax?”
@@ -89,7 +87,6 @@ fa.blurb: مردی قدرتمند در عراق می‌شنود که بینوا�
 fa.advice: هر کسی به درِ بزرگ‌تری امید دارد. با آن که پشت در توست همان‌طور رفتار کن که امید داری با تو رفتار کنند.
 fa.today: امروز به کسی که مدتی چشم به راه پاسخ توست جواب بده.
 fa.alt: بینوایی در گرمای آفتاب زیر طاق دروازهٔ کاخی نشسته و مردی با جامهٔ گران‌بها از ایوان بالا گوش می‌دهد
-scene: Under the tall brick arch of a palace gate a poor man in a patched cloak sits in blazing sunlight and speaks with a raised hand. On the shady balcony above, a richly dressed lord leans over the railing and listens, startled.
 A proud and powerful man in Iraq was told what a poor man was saying under the arch of his gate.
 “You too are waiting in hope at a door,” the poor man said. “So grant the hopes of those who sit at yours. If you do not want your own heart to ache, free the hearts of those who are in pain. The troubled mind of one who asks for justice can throw a king out of his kingdom.”
 “You sleep in the cool of your chamber at noon. Shall the stranger outside burn in the heat? When someone cannot get justice from the king, it is God who will get it for him.”
@@ -113,7 +110,6 @@ fa.blurb: فرمانروایی نگینی دارد که گوهرشناسان د�
 fa.advice: تا دیگران در رنج‌اند، در پی آرایش خود نباش. نیکان شادی‌ای را که به بهای غم دیگران باشد نمی‌خواهند.
 fa.today: امروز از یک چیز تجملی بگذر و پولش را به نیازمندی بده.
 fa.alt: فرمانروایی اشک‌ریزان نگین درخشان انگشتری‌اش را به خدمتگزاری می‌دهد و مردمی لاغر کنار در ایستاده‌اند
-scene: In a plain hall the caliph Ibn Abdul Aziz, tears on his cheeks, hands the glowing stone from his ring to a servant with a small money scale. Courtiers raise their hands in protest, and thin, hungry people wait at the gate.
 Ibn Abdul Aziz had a stone in his ring that no jeweller could put a price on. At night it shone like the day.
 Then a dry year came. Faces that had been round as the full moon grew thin as the new moon. The ruler saw that the people had neither rest nor strength, and he did not think it decent to be comfortable himself. Who can swallow sweet water while he sees poison in the throats of others?
 He had the stone sold for silver. In one week he gave all the money away to the poor and the needy.
@@ -166,7 +162,6 @@ fa.blurb: برای سلطان روم تنها یک قلعه و یک شهر ما�
 fa.advice: برای آنچه پس از تو می‌آید جانت را نفرسا. تا می‌توانی نیکی کن که تنها همان می‌ماند.
 fa.today: کار نیکی را که مدام به «بعد» می‌اندازی همین امروز انجام بده.
 fa.alt: سلطانی گریان در اتاق بالای قلعه پیش دانشمندی آرام نشسته و خیمه‌های دشمن در دشت پیداست
-scene: In the upper room of a castle a sultan in rich robes, his crown put down beside him, weeps before a calm scholar in a plain cloak. Through the arched window we see the enemy’s tents spread over the plain.
 The Sultan of Rum wept before a good and learned man. “The enemy has taken my last strength,” he said. “Only this castle and this town are left to me. I tried so hard to make my son the leader after me, and now this evil enemy has twisted my hand. What can I do? Grief has worn my soul away.”
 “Brother,” said the wise man, “grieve for yourself. The better and longer part of your life is gone. What you have is enough until you die, and then the world belongs to someone else. Your son will carry his own cares, whether he is clever or not.
 “It is not worth the pain to take the world with the sword and then to leave it. Which of the old kings of Persia, from Faridun, Zahhak and Jamshid on, kept his throne for ever? Gold and treasure are soon trampled underfoot. But whoever leaves some good behind is blessed again and again.
@@ -192,7 +187,6 @@ fa.blurb: مرزبانی ستمگر بارها به دیدار پیری در غ�
 fa.advice: نمی‌شود هم نیکان را گرامی داشت و هم مردم را آزرد. کسی که دوستی نیکان را می‌خواهد، نخست باید دست از ستم بردارد.
 fa.today: اگر می‌خواهی دل کسی را که می‌ستایی شاد کنی، امروز به یکی از عزیزان او نیکی کن.
 fa.alt: فرمانروایی با جامهٔ گران‌بها در غار کوهستانی پیش پیر گوشه‌نشین زانو زده است
-scene: At the mouth of a rocky cave an old hermit in a rough wool cloak turns his face away and draws back his hand. A governor in a gold-embroidered coat bends to kiss it, while his men and horses wait below.
 At the far end of Syria a wise man had left the world and lived in a corner of a cave. His name was Khodadoust, “friend of God”. He was a human being only by his skin. By nature he was an angel. Great people laid their heads at his door, but he bowed his head at nobody’s.
 In that same land there was a cruel governor. He twisted the hand of every weak person he could catch. Some people fled and carried his bad name through the country. Others stayed behind, poor and wounded, and cursed him over their spinning wheels.
 He came to see the old man now and then, and Khodadoust never looked at him. “Good man,” the governor once said, “do not turn away from me in disgust. I want to be your friend. Why are you my enemy? Say that I am not a ruler at all. Even so, I am no less than a beggar. I do not ask you to put me above anyone. Only treat me as you treat everybody.”
@@ -245,7 +239,6 @@ fa.blurb: نیمی از بغداد در آتش است و مردی میان دو�
 fa.advice: وقتی دیگران همه چیزشان را از دست می‌دهند، به این دل خوش نکن که تو در امان مانده‌ای. هر که خار بکارد یاسمن نمی‌چیند.
 fa.today: امروز اگر خبر بدی شنیدی، نخست بپرس حال کسانی که گرفتارش شده‌اند چگونه است.
 fa.alt: شب‌هنگام شعله‌ها از بغداد بالا می‌رود و پیری مغازه‌داری را که دست به شکر برداشته سرزنش می‌کند
-scene: At night golden flames curl over the domes and houses of Baghdad, and people run with water jars. In front of an untouched shop a merchant lifts his hands in thanks, and an old traveller with a staff speaks to him sternly.
 One night the smoke of the people’s sighs lit a fire. Saadi heard that half of Baghdad burned down.
 In the middle of the dust and smoke a man gave thanks. “Our shop was not harmed!” he said.
 A man who had seen the world answered him: “Did you think only of yourself? Is it all right with you if a whole city burns, so long as your house is safe?”
@@ -271,7 +264,6 @@ fa.blurb: پدری سرزمینش را میان دو پسر بخش می‌کند
 fa.advice: آنچه ستمگر در ستم می‌جوید در عدل است. کسی که ناتوان را می‌آزارد، شاخه‌ای را می‌برد که خودش بر آن نشسته است.
 fa.today: امروز از خودت بپرس بار تو بر دوش کیست و کمی از بار او کم کن.
 fa.alt: در باغی پرشکوفه مردی شاخه‌ای را می‌برد که خود بر آن نشسته است؛ باغبان با شگفتی نگاهش می‌کند و دو مرد گفت‌وگو می‌کنند.
-scene: In a walled garden a man in a bright coat sits on a high branch and saws it through between himself and the trunk. The owner of the garden, an old man with a staff, looks up and points at him to a companion.
 In a land in the west there were two brothers, sons of one father. Both were brave, strong, handsome and clever with the sword. The father saw that both were eager for battle. He was afraid that they would draw their swords on each other, and so he divided the land and gave each his part. Then he died.
 Each went his own way. One chose justice, to win a good name. He gave money, cared for the poor, built houses, fed his soldiers well and made a shelter where the needy could spend the night. His treasury grew empty and his army grew full. Shouts of joy rose like thunder. A man as rich as Korah could walk through that land without fear, and in his days no heart was hurt, not even by a rose petal.
 The other chose oppression, to gather money. He raised the taxes of the farmers and reached for the merchants’ goods. In the hope of more he neither gave nor enjoyed anything. While he scraped the gold together by tricks, his army scattered in want.
@@ -299,7 +291,6 @@ fa.blurb: کله‌ای پوسیده با عابدی سخن می‌گوید و �
 fa.advice: آن که می‌خواست سرزمینی را ببلعد، خودش خوراک کرم‌ها شد. مردگان به ما می‌آموزند که به خود غره نشویم.
 fa.today: از کنار گوری کهن یا عکسی قدیمی بگذر و از خودت بپرس صاحبش به تو چه می‌گفت.
 fa.alt: عابدی با عصا بر خاک خشک روی کله‌ای خم شده و دیوارهای ویران پشت سرش پیداست
-scene: On dry ground beside ruined walls a hermit in a patched cloak leans on his staff and bends down to listen to an old white skull. In a cloud above it the painter shows the king it once was, crowned and on horseback.
 Saadi heard that a skull once spoke to a holy man.
 “I had the splendour of a ruler,” it said. “I wore the cap of the great on my head. Heaven helped me and victory was my friend. With fortune’s arm I took Iraq.
 “Then I wanted to swallow Kerman as well. And all at once the worms had swallowed my head.” In Persian this is a bitter joke, for Kerman is a land, and “kerman” also means worms.
@@ -348,7 +339,6 @@ fa.blurb: حجاج ستمگر می‌خواهد مردی نیک را بکشد. �
 fa.advice: ستم دیدن بهتر از ستم کردن است. رنج ستمدیده تمام می‌شود، اما گناه ستمگر بر گردنش می‌ماند.
 fa.today: ستمی را که معمولاً بی‌صدا از کنارش می‌گذری امروز به زبان بیاور.
 fa.alt: پادشاه بر تخت نشسته است و جلاد شمشیرش را بالای سر مردی دست‌بسته و زانوزده بلند کرده است
-scene: In a dark-tiled hall Hajjaj sits frowning on his throne, and an officer has spread a leather mat on the floor. A dervish in white kneels on it with a peaceful smile and tears in his eyes, while Hajjaj’s son pleads for him with open hands.
 They tell of a good man who did not bow to Hajjaj, son of Yusuf. Hajjaj gave his officer a sharp look. It meant: “Spread the leather mat and shed his blood.” When a tyrant has no argument left, he puts on an angry face.
 The man of God laughed, and then he wept. Even the hard heart of Hajjaj was astonished. “Why this laughing and this weeping?” he asked.
 “I weep over my fate,” said the man, “because I have four helpless little children. I laugh at the grace of God, because I go to my grave wronged and not as one who has done wrong.”
@@ -376,7 +366,6 @@ fa.blurb: پدری به پسرش می‌گوید به کوچک‌ترها زور
 fa.advice: همیشه کسی زورمندتر پیدا می‌شود. آنچه از زورمند بر خودت نمی‌پسندی، بر ناتوان روا نکن.
 fa.today: امروز کنار کسی بایست که از دیگران ناتوان‌تر است.
 fa.alt: پدری در حیاط خانه کنار پسرش نشسته و مشت گره‌کردهٔ او را به نرمی در دست گرفته است
-scene: In a courtyard with a small pool a father in a blue robe sits on the edge of a carpet and gently holds the closed fist of his young son. Behind the garden wall two smaller children peep out from a doorway.
 A father was giving his son advice. “My son,” he said, “do not be cruel to those who are small. One day someone bigger may fall upon you. Silly little wolf, are you not afraid that a leopard will tear you apart?”
 “When I was small, I had strong fists, and the weaker children suffered from me. Then I took one blow from the fist of someone stronger. After that I never used force on the thin ones again.”
 Look after those who are below you, Saadi says, and fear the strong hand of time.
@@ -400,7 +389,6 @@ fa.blurb: شاهی بیمار از پیری پارسا دعا می‌خواهد�
 fa.advice: کسی که بخشایش می‌خواهد، نخست باید خودش ببخشاید. و چون از جا برخاستی، مراقب باش دوباره به همان راه نیفتی.
 fa.today: امروز پیش از آن که از کسی خواهشی بکنی، حقی را که دیگری بر گردنت دارد ادا کن.
 fa.alt: پادشاه بیمار نیم‌برهنه در حیاط نشسته و دست‌هایش را سوی پیر سبزپوش دراز کرده است و همراهانش نگاه می‌کنند
-scene: A pale king lies on a richly covered couch with his foot bandaged, while a bent old man in a poor cloak speaks to him sternly with a raised hand. Through a side gate prisoners come out into the light, their chains left on the ground.
 A king had the illness called “the thread”, a worm that grows under the skin of the leg. He grew as thin as a spindle, so weak that he envied his own servants. When strength is gone, even the king on the chessboard is less than a pawn.
 A courtier kissed the ground. “There is a man in this city whose breath is blessed,” he said. “Nobody has ever brought him a trouble that was not solved at once. Call him, and let him pray.” They fetched the old man, a noble figure in poor clothes. “Pray for me,” said the king. “I am tied by the foot with this thread, like a needle.”
 The bent old man shouted at him. “God is kind to those who are just! Show mercy, and you will see God’s mercy. How can my prayer help you, while helpless prisoners sit in your dungeons? First ask pardon for your wrongs, and then ask a holy man for his prayer.”
@@ -430,7 +418,6 @@ fa.blurb: امیری بزرگ در بستر مرگ است و اطرافیان خ
 fa.advice: تنها آنچه بخشیده‌ایم و درست به کار برده‌ایم با ما می‌ماند. دست اکنون می‌تواند کار نیک کند، بعد نمی‌تواند.
 fa.today: امروز چیزی را که برای روز مبادا کنار گذاشته‌ای ببخش.
 fa.alt: امیری رنگ‌پریده بر بستری باشکوه افتاده، یک دستش دراز و دست دیگرش جمع است و پزشکان و خدمتکاران بر او خم شده‌اند
-scene: In a splendid chamber with gold hangings a pale lord lies on a rich bed, one hand stretched out and the other drawn back to his chest. Doctors in white turbans bite their fingers in sorrow, and an old servant bends down to hear his whisper. Through the window the sun is setting over the Nile.
 Saadi heard of a great lord in Egypt. Death brought its army against his days. The light went out of his face, and he turned yellow like the evening sun. The wise men bit their hands, for no medicine book has a cure for death.
 When the day of his life was turning into night, they heard him murmur: “In Egypt there was no one as mighty as I. If this is all that comes of it, it was nothing. I gathered the world and did not taste its fruit. I leave it as the poor do.”
 A dying man, Saadi says, draws in one hand and stretches out the other. His tongue is already tied, and so he tells you with his hands: stretch out one hand in giving, and draw back the other from cruelty and greed.
@@ -456,7 +443,6 @@ fa.blurb: قزل ارسلان قلعه‌اش را به مسافری نشان م
 fa.advice: هیچ دیواری آن‌قدر محکم نیست که راه روزگار را ببندد. تنها آنچه می‌بخشیم برایمان می‌ماند.
 fa.today: چیزی را که به داشتنش می‌نازی به کسی ببخش و به هیچ‌کس نگو.
 fa.alt: قلعه‌ای با برج‌های کاشی‌کاری بر صخره‌های بلند و رنگین زیر آسمان لاجوردی، و مردانی که از باروی آن به پایین نگاه می‌کنند
-scene: On a flowery meadow Qizil Arslan in a red robe points proudly up at his white castle on a green peak, with a road winding round it like a curl of hair. An old traveller with staff and bundle smiles and shakes his head.
 Qizil Arslan had a mighty castle that lifted its neck as high as Mount Alvand. It feared nobody and needed nothing, and its road was as curly as a bride’s hair. It lay in the green like an egg on a blue dish.
 A wise man who had travelled all over the world came to the king. “You have seen so much,” said Qizil. “Have you ever seen another place as strong as this?”
 The man laughed. “It is a pleasant castle, but I do not think it is strong. Did not other proud men own it before you, for a few breaths? Will not other kings own it after you, and eat the fruit of the tree you hoped for? Think of your father’s reign. Time pushed him into such a corner that he could not command a single penny. In the end he had no hope but the grace of God.”
@@ -482,7 +468,6 @@ fa.blurb: فردای خاکسپاری الب ارسلان، دیوانه‌ای 
 fa.advice: آنچه امروز در دست توست فردا مال دیگری است. تا در دست داری با آن نیکی کن.
 fa.today: امروز اختیاری را که داری، هر چند کوچک، برای آسان کردن کار کسی به کار ببر.
 fa.alt: شاه جوان تاج‌برسر از کنار آرامگاهی تازه می‌گذرد و مردی ژنده‌پوش دست بالا برده و سخن می‌گوید
-scene: A young king with a new crown puts his foot in the stirrup and rides past the domed tomb of his father, his guards behind him. At the roadside a ragged, wild-haired man lifts his hand and speaks to the air.
 When Alp Arslan gave his soul back to the One who had given it, his son put the crown on his head. They carried the old king from the throne to the grave. It had been no place to sit, but a target for arrows.
 The next day a madman, who was wiser than he looked, saw the son on his horse. “What a kingdom, and how time runs downhill!” he said. “The father is gone, and the son’s foot is in the stirrup.”
 That is how the world turns, says Saadi, fast and faithless. When an old man’s day is over, a young one lifts his head from the cradle. So do good this year, while you are master of the village.
@@ -506,7 +491,6 @@ fa.blurb: پادشاه غور خر روستاییان را به زور می‌گ
 fa.advice: ستایش رو در رو ارزشی ندارد وقتی مردم در خانه نفرینت می‌کنند. به عیب‌جو گوش بده، چون بیمار را داروی تلخ سود می‌دهد.
 fa.today: خرده‌ای را که از تو گرفته‌اند و رنجانده‌ات به یاد بیاور و صادقانه ببین کجایش راست است.
 fa.alt: در روستایی، مردی آبی‌پوش با شاخهٔ درخت خری سیاه را می‌زند و پایین‌تر دو مرد فقیر راه می‌روند.
-scene: At a feast in a garden pavilion the king of Ghur holds a drawn sword above an old farmer who kneels before the throne with tied hands and speaks to him without fear. The guests hold their cups still and stare.
 One of the kings of Ghur took the villagers’ donkeys by force. Under heavy loads and without fodder the poor beasts died in a day or two. One day the king went hunting, lost his men behind the game, and had to spend the night in a village.
 There he heard an old man speak to his son. “Do not take the donkey to town in the morning. That wretch, whom I would rather see in a coffin than on a throne, does the devil’s orders. Nobody has found peace in this land under him.” “The way is long, and I cannot walk it,” said the boy. “Then take a big stone,” said his father, “and hit the donkey on the head, legs and sides till it is hurt. That vile man will have no use for a lame one. Khidr broke the boat in the same way, to save it from a tyrant.”
 The son did as he was told and beat the poor donkey until it limped. “Now go wherever you must,” said the father. The boy followed a caravan and cursed the king with every bad word he knew. The old man prayed: “God, let me live until I see the end of this tyrant! Otherwise I shall not sleep even in my grave.”
@@ -536,7 +520,6 @@ fa.blurb: درویشی به پادشاهی بزرگ سخن حق می‌گوید 
 fa.advice: هر که بداند دنیا چه کوتاه است، حق را بی‌ترس می‌گوید. چنان زندگی کن که بستایندت، نه این که بر گورت نفرین کنند.
 fa.today: امروز سخنی راست و لازم را که از ترس نگفته‌ای، آرام بگو.
 fa.alt: مردی فقیر در زنجیر از در زندان آرام با فرستادهٔ شاه سخن می‌گوید
-scene: In a small stone cell with one ray of light a poor man in a patched cloak sits in chains, his face quite calm. At the open door a young messenger in court dress listens with lowered eyes.
 A great king was angry with a poor and good man. Probably a true word had come off the man’s tongue. The king sent him from the palace to prison, for power likes to try its strength.
 A friend whispered to him: “It was not wise to say that.” “To pass on God’s truth is obedience,” said the poor man. “I am not afraid of prison. It lasts only an hour.”
 The secret reached the king’s ear at once. He laughed. “He is mistaken. He does not know that he will die in that prison.” A slave carried the message to the dervish.
@@ -564,7 +547,6 @@ fa.blurb: مشت‌زنی گرسنه گل می‌کشد و آرزو دارد گ�
 fa.advice: روزهای شیرین و تلخ هر دو می‌گذرند. تنها کرم می‌ماند، پس ببخش، حتی در تنگدستی.
 fa.today: امروز اگر چیزی به کامت تلخ شد، از خودت بپرس آیا سال دیگر هم مهم خواهد بود.
 fa.alt: مردی با جامهٔ سرخ کلنگش را بالای سر برده و میان سنگ‌های رنگارنگ گودال می‌کند.
-scene: A broad-shouldered man in rolled-up, clay-stained work clothes kneels beside a fresh hole with his spade and holds an old jawbone in thought. A basket of mud stands behind him, and in the distance rich people picnic in a garden.
 A boxer had no luck and no living, neither supper nor breakfast. One cannot eat by one’s fists, and so his stomach forced him to carry mud on his back. He was always bitter. He quarrelled with the world, and then he quarrelled with his fate.
 When he saw how sweetly others lived, he swallowed bitter tears. “Has anyone seen a harder life than this?” he said. “They have honey, chicken and lamb, and my bread never sees a leaf of green. Is it fair that I go bare and the cat has a fur coat? If only my foot would sink into a treasure here in the mud! Then I could shake off this dust and enjoy myself for a while.”
 One day, as he was digging, he found a rotten jawbone. Its string was broken, and the pearls of its teeth had fallen out. The mouth had no tongue, and still it gave him advice: “Sir, make your peace with being poor. This is how a mouth looks under the earth, whether it once ate sugar or its own heart’s blood. Do not grieve over the turning of time. It will turn many a day without us.”
@@ -592,7 +574,6 @@ fa.blurb: مردم از شیخی پیر می‌خواهند فرمانروای �
 fa.advice: پند خوب گوش شنوا می‌خواهد. با سنگدل که بگویی هدر می‌رود و تنها دشمنی می‌آورد.
 fa.today: امروز پیش از پند دادن به کسی، ببین آیا آمادهٔ شنیدن هست.
 fa.alt: مردمی گریان پیش شیخی پیر زانو زده‌اند و او نقش مُهری را در موم کنار سنگی خاکستری نشانشان می‌دهد
-scene: In a simple prayer room townspeople in worn clothes kneel and weep before an old sheikh with a white beard. He holds a signet ring and shows them its clear print in a lump of red wax, beside a grey stone with no mark on it.
 A cruel man once ruled a country. In his time people’s days were as dark as evening, and at night fear let nobody sleep. All day the good suffered under him, and at night they raised their hands in prayer against him.
 Some of them went weeping to the sheikh of that time. “Wise old man,” they said, “tell this young man to fear God.”
 “I am sorry to use the Friend’s name there,” said the sheikh. “Not everyone is fit for his message. When you see a man stand far from the truth, do not lay the truth before him. It will not enter him. He will take you for his enemy, he will be hurt, and he will hurt you.”
@@ -618,7 +599,6 @@ fa.blurb: کسی خاری از پای یتیمی بیرون می‌آورد و �
 fa.advice: سایهٔ کسی باش که سایه‌ای بر سر ندارد. کوچک‌ترین مهربانی به کودکی تنها، بیش از آنچه می‌بینیم گل می‌دهد.
 fa.today: امروز به کودکی، یا به کسی که کسی را ندارد، مهربانی کن.
 fa.alt: مردی در راهی سنگلاخ زانو زده و خاری از پای پسرکی بیرون می‌کشد و گرداگردشان گل سرخ شکفته است
-scene: On a stony path a kind man in a green robe kneels and pulls a thorn from the bare foot of a small boy in patched clothes who sits on a rock. All around them, where thorn bushes stood, red roses are opening.
 When you see an orphan with his head bowed, Saadi says, do not kiss your own child in front of him. If he cries, who will comfort him? If he is angry, who will bear with him?
 Saadi knew this pain himself. “When I could lay my head in my father’s lap,” he says, “I held it as high as a king. If a fly sat on me, several people were troubled. I know what these children suffer, for I lost my father when I was a child.”
 Then he tells of a man who pulled a thorn out of an orphan’s foot. After the man had died, the chief of Khujand saw him in a dream. He was walking in the gardens of Paradise and saying: “What roses have grown for me from that thorn!”
@@ -667,7 +647,6 @@ fa.blurb: مردی زبان‌باز از طلبکار سنگدلش می‌نا�
 fa.advice: به خوب و بد هر دو ببخش. بخشش به خوبان ثواب دارد و بخشش به بدان شر را دور می‌کند.
 fa.today: اگر امروز کسی چیز کوچکی از تو خواست، بی آن که دلیل و گواه بخواهی به او بده.
 fa.alt: پیری سپیدریش دو سکهٔ زر در دست مردی پرگو می‌گذارد و مریدی پشت سرش اخم کرده است
-scene: In a small tiled cell a white-bearded holy man in a plain blue robe slips two gold coins from his sleeve into the hand of a lively beggar in a patched coat. A disciple stands behind him, frowning and raising a warning hand.
 A man with a clever tongue came to a holy man. “I am stuck fast in the mud,” he said. “I owe ten dirhams to a miserable fellow, and every penny of it weighs on my heart like a great stone.”
 “All night I am wretched because of him, and all day he follows me like my shadow. You would think that God has given him nothing since his birth but these ten dirhams. The sun is not yet over the mountain when the scoundrel knocks at my door. What generous man will help me against that heart of stone?”
 The kind old man listened and put two gold coins into his sleeve. The storyteller took the gold and went out with a face as bright as the gold itself.
@@ -695,7 +674,6 @@ fa.blurb: پسری آنچه را پدرش اندوخته بود می‌بخشد 
 fa.advice: دارایی تا زنده‌ای از آن توست. حالا خودت بخور و به دیگران هم برسان، وگرنه با حسرت می‌گذاری و می‌روی.
 fa.today: چیز خوبی را که برای «روز مبادا» نگه داشته‌ای، امروز با کسی قسمت کن.
 fa.alt: جوانی کنار درِ باز خانه‌ای زیبا سکه و نان می‌بخشد و مردی ترش‌رو انگشتش را به سوی او بلند کرده است
-scene: At the wide open door of a rich house a young man in a green robe hands bread and coins to dervishes and dusty travellers. A stiff older man in a dark turban lifts a warning finger beside him.
 A rich man died and left a hundred thousand dinars. His son was wise and good-hearted. He did not close his fist on the gold as misers do. His door was never without poor people, and travellers slept in his guest house. He made strangers and relatives happy, and did not lock up silver and gold as his father had done.
 Someone scolded him. “You let everything blow away like the wind! It takes a year to fill a barn, and it is not manly to burn it in a moment. The lady of the village told her daughter: ‘Lay something by on the good days. Keep your waterskin and jug full, for the stream does not always run.’”
 “Beggars will never grow strong through you,” he went on. “I only fear that you will grow thin. And if your hand is empty, no friend will answer you.”
@@ -723,7 +701,6 @@ fa.blurb: زنی می‌خواهد از نانوای بهتری نان بخرن�
 fa.advice: حالا که ایستاده‌ای دست افتاده را بگیر. نیک‌مردان از دکانی خرید می‌کنند که مشتری ندارد.
 fa.today: امروز چیز کوچکی از دکان یا بساطی بخر که کمتر کسی سراغش می‌رود.
 fa.alt: مردی از دکانی کوچک و فقیرانه نان می‌خرد که مگس‌ها گرد نان‌هایش می‌چرخند و زنش بازار شلوغ را نشان می‌دهد
-scene: In a narrow lane a kind-faced man takes a flat loaf from an anxious shopkeeper in a shabby stall where flies circle over the bread. His wife, in a long veil, points towards the crowded wheat market behind them.
 A woman came to her husband with a complaint. “Do not buy bread from the man in our street again,” she said. “Go to the market of the wheat sellers. This one shows wheat and sells barley.”
 “Nobody has seen his face for a week, and that is not because of all the customers. It is because of the flies!”
 But her husband knew that the shopkeeper was in need. “Light of my life,” he said gently, “let us put up with him. He opened his little shop here because he hoped for us. It would not be right to take his living away.”
@@ -747,7 +724,6 @@ fa.blurb: پیرمردی در راه مکه در هر گام نماز می‌خ�
 fa.advice: به عبادتت نناز. آسوده کردن یک دل با نیکی از هزار رکعت نماز بهتر است.
 fa.today: امروز کاری کن که نگرانی‌ای از دل کسی برداشته شود.
 fa.alt: زائری پیر در بیابان پرخار بر سجاده‌ای کوچک زانو زده و شگفت‌زده به آسمانی با ابرهای زرین نگاه می‌کند
-scene: In a wide desert of thorn bushes an old barefoot pilgrim in white kneels on a small prayer mat, thorns in his feet. He looks up in surprise at swirling golden clouds, from which a voice seems to come.
 An old man was travelling to Mecca, and at every step he stopped and said two prayers. He went so eagerly along the road to God that he did not even pull the thorns out of his feet.
 But in the end a whisper troubled his mind, and he began to like what he saw in himself. The devil tricked him into a pit: he thought that nobody could walk this road better than he.
 If God’s mercy had not found him, his pride would have turned him from the road. A voice called to him from the unseen: “Fortunate man, do not think that your worship is a present which you bring to this court. One heart comforted by kindness is better than a thousand prayers at every stop.”
@@ -771,7 +747,6 @@ fa.blurb: سلطان روزه می‌گیرد و در خانه‌ای فقیر �
 fa.advice: روزه وقتی ارزش دارد که نانِ نخورده‌ات به گرسنه برسد. وگرنه از خودت می‌گیری و باز خودت می‌خوری.
 fa.today: امروز اگر از چیزی گذشتی، آنچه را نگه داشته‌ای به دیگری بده.
 fa.alt: زنی پیش شوهر سرهنگش سر به زیر انداخته و بچه‌هایشان به آشپزخانهٔ بی‌دود کاخ نگاه می‌کنند
-scene: In a bare room a woman in a faded dress sits with bowed head before her husband, who wears an officer’s belt and cap. Their small children lean at the window and look towards the palace kitchen, where no smoke rises.
 The wife of one of the sultan’s officers said to her husband: “Get up, and go and earn our bread. Go to the palace, so that they give you a share from the table. Your children are watching the road.”
 “The kitchen is cold today,” he answered. “Last night the sultan made up his mind to fast.”
 The woman lost hope and bowed her head. With a heart sore from hunger she said to herself: “What does the sultan want with this fast? The day on which he eats again is a feast for our children.”
@@ -795,7 +770,6 @@ fa.blurb: جوانمردی پول ندارد که زندانی‌ای را آز�
 fa.advice: دل زنده تا دیگری در بند است آرام نمی‌گیرد. کسی که نام نیک به جا بگذارد نمرده است.
 fa.today: به کسی که نمی‌توانی با پول کمکش کنی، ساعتی از وقتت را بده.
 fa.alt: مردی آرام پشت پنجره‌ای میله‌دار در زنجیر نشسته و دورتر مردی آزادشده مثل پرنده از تپه‌ها می‌گریزد
-scene: In a stone prison a gentle man in worn clothes sits with chains on his feet and speaks to a pious visitor in white. Through the barred window the freed debtor is seen running over the hills, and a sparrow flies above him.
 There was a man who had a generous heart and no means. May the mean never be rich, says Saadi, and may the generous never be poor! He gave more than he had, and so his purse was always thin.
 A poor man wrote to him: “Kind friend, help me with a few dirhams. I have been in prison for a long time.” The man would gladly have given anything, but he did not own a single coin. So he sent word to the creditors: “Let go of him for a little while. If he runs away, I am answerable for him.”
 Then he went to the prisoner and said: “Get up, and flee from this town as fast as your feet will carry you.” When a sparrow sees the cage open, it does not wait a moment. The man was gone, faster than the wind.
@@ -850,7 +824,6 @@ fa.blurb: غلامی شبانه برای گدایی غذا می‌برد و با
 fa.advice: روزگار می‌گردد و گردشش ستم نیست. درویش را از در نران، شاید روزی خودت بر درِ او بایستی.
 fa.today: امروز به کسی که چیزی از تو می‌خواهد با روی خوش جواب بده، حتی اگر نتوانی بدهی.
 fa.alt: خدمتکاری سینی به دست، کنار دری روشن از چراغ، پیش گدایی پیر و ژنده‌پوش اشک می‌ریزد و صاحب خانه نگاه می‌کند
-scene: By lamplight at a carved door a young servant holding a tray of food weeps before an old beggar in rags. Inside, the kind master in a gold-brown robe rises from his carpet and looks at them with a knowing smile.
 A poor man told his troubles to a rich man with a hard face. The rich man gave him not even a penny, but shouted at him. The beggar’s heart bled. “How strange!” he said. “Why should a rich man look so sour? Is he not afraid that one day he may taste the bitterness of begging?” The rich man told his slave to drive him away with insults.
 He did not thank God for what he had, and his luck turned against him. Fate sat him down as bare as a clove of garlic. No goods were left, and no beasts to carry them. His hands and his purse were empty, like a juggler’s.
 His slave came to another master, a man with an open heart and an open hand, who was as happy to see a poor man as a poor man is to see money. One night someone begged for a mouthful at the door. His steps were weak from hardship. “Make the poor man happy,” the master told the slave.
@@ -905,7 +878,6 @@ fa.blurb: سعدی گمان می‌کند ریسمان گوسفند را دنب�
 fa.advice: نیکی از هر ریسمانی محکم‌تر می‌بندد. حتی جانور درنده و آدم بد را هم رام می‌کند.
 fa.today: امروز چیزی را که می‌خواهی با زبان خوش بخواه، نه با دستور.
 fa.alt: جوانی در راهی سبز می‌رود و گوسفندی آزاد پشت سرش می‌دود؛ ریسمان در دست جوان است و سعدی نگاه می‌کند
-scene: On a green path among flowers a young man in a short red coat walks with a loose rope and collar in his hand and a little barley in his palm. A white sheep runs after him of its own will, and Saadi, in a turban and long robe, watches in wonder.
 On the road Saadi met a young man, and behind him ran a sheep. “It is this rope and this strap,” said Saadi, “that bring the sheep after you.”
 At once the young man took off its collar and chain. He began to run to the left and to the right, and still the sheep ran after him, because it had eaten barley and green corn from his hand.
 When he had finished his happy game, he came back to Saadi. “It is not the rope that makes it follow me,” he said. “Kindness is the noose around its neck.”
@@ -956,7 +928,6 @@ fa.blurb: سعدی و یارانش به دیدار پارسایی نامدار �
 fa.advice: حرف خوش و دعای دراز کسی را سیر نمی‌کند. بزرگواری در دست باز و نان دادن است.
 fa.today: به مهمان بعدی‌ات، پیش از آن که سر صحبت باز شود، چیزی برای خوردن یا نوشیدن بده.
 fa.alt: مسافران گرسنه بر فرش‌های زیبا بیدار نشسته‌اند و میزبان کنار دیگی سرد با تسبیحش دعا می‌خواند
-scene: In a rich room at night a host in a fine white turban prays with his beads, his eyes turned upward. Saadi and four dusty travellers sit on the carpets holding their empty stomachs, and beside the wall stands a cold pot on a hearth without fire.
 Saadi heard of a good man at the far end of the land of Rum, a man of pure life who knew the way to God. With a few other desert travellers he set out to see him.
 The man kissed each of them on the head, the eyes and the hands, and seated them with great honour. He had gold and fields, servants and goods, but he was as ungenerous as a tree without fruit. His manner was warm, but his stove was terribly cold.
 All night he had no rest and no sleep, because he was praising God. The guests had none either, because they were hungry. At daybreak he tied his belt, opened the door, and began again with the same kindness and the same polite questions.
@@ -1009,7 +980,6 @@ fa.blurb: شاهی حسود مردی را برای کشتن حاتم می‌فر
 fa.advice: بخشندگی حتی کسی را که با شمشیر آمده شکست می‌دهد. نام نیک وقتی راست است که کار هم با آن همراه باشد.
 fa.today: از کسی که موفقیتش کمی حسودت می‌کند به نیکی یاد کن.
 fa.alt: پادشاه یمن با جامهٔ نارنجی در بزمی نشسته و نوازندگان و مهمانان بر فرشی پرگل دور او هستند.
-scene: At dawn before a black desert tent young Hatim, in a simple white and green robe, bows his head and holds out his empty hands. The armed messenger has thrown down his sword and quiver and kneels to kiss the ground before him.
 A king in Yemen was so generous that people called him a cloud of kindness, for his hand rained silver. But nobody could speak of Hatim before him without making him furious. “How long must I hear of that windbag?” he would say. “He has no land, no power and no treasure!”
 Once he gave a royal feast. Someone began to speak of Hatim, and another joined in his praise. Envy turned to hatred in the king. “As long as Hatim lives, I shall never be famous for goodness,” he thought, and he sent a man to kill him.
 On the way to Hatim’s tribe the man met a handsome youth, wise and sweet of speech, who took him home for the night. He was so kind and so attentive, and asked pardon so often for giving too little, that he won the heart of the evil-minded guest. In the morning he kissed the stranger’s hands and feet and said: “Stay with us a few days.”
@@ -1039,7 +1009,6 @@ fa.blurb: میان اسیران قبیله‌ای شکست‌خورده، زنی
 fa.advice: جوانمردی نیست که خودت تنها آزاد شوی و یارانت در بند بمانند. گوهر پاک در روز سختی پیداست.
 fa.today: اگر امروز امتیازی به تو دادند، بپرس آیا به دیگران هم می‌رسد.
 fa.alt: زنی که زنجیرش باز شده با دست‌های برافراشته میان مرد شمشیردار و اسیران قبیله‌اش ایستاده است
-scene: In a desert camp a dignified woman in a dark blue veil, her chains lying open at her feet, stands between a man with a drawn sword and a line of bound prisoners. She lifts her hands and pleads to share their fate.
 In the time of the Prophet the tribe of Tayy did not accept the call to the faith. He sent an army against them, and many were taken prisoner. The order was given to put them to the sword, because they were held to be unclean, and unclean in their religion.
 A woman among them said: “I am the daughter of Hatim. Ask this famous ruler to spare me. Honoured lord, be generous to me, for my father was one of the generous.” By command of the kind-hearted Prophet they took the chains from her hands and feet.
 But the others were to be killed without mercy. Then the woman turned in tears to the swordsman. “Cut off my head with all the rest,” she said. “There is no honour in going free alone while my friends are in the noose.”
@@ -1065,7 +1034,6 @@ fa.blurb: پیرمردی از حاتم کمی شکر می‌خواهد و همس
 fa.advice: دیگران به اندازهٔ نیازشان می‌خواهند. تو به اندازهٔ جوانمردی خودت ببخش و هر چه می‌توانی نیکی کن.
 fa.today: امروز اگر کسی چیزی از تو خواست، کمی بیشتر از خواسته‌اش بده.
 fa.alt: حاتم کنار چادرش می‌خندد و خدمتکاری بار بزرگی شکر برای پیرمردی می‌برد؛ همسر حاتم با تعجب از چادر نگاه می‌کند
-scene: In an Arab camp a servant carries a huge sack of sugar to a small bent old man who holds only a little bowl. Hatim stands laughing before his tent in a red cloak, and his wife looks out from the opening with a raised hand.
 An old man from Hatim’s camp asked him for ten dirhams’ weight of sugar candy, a mere handful. The story goes that Hatim sent him a whole load of sugar.
 “What kind of sense is that?” his wife called from the tent. “The old man needed only ten dirhams’ weight!”
 The famous man of Tayy heard her and laughed. “Light of our camp,” he said, “he asked for what fitted his need. But where would the generosity of Hatim’s house be, if I gave no more than that?”
@@ -1091,7 +1059,6 @@ fa.blurb: مردی در شبی بارانی به همه ناسزا می‌گوی
 fa.advice: بدی را با بدی پاسخ دادن آسان است. مرد آن است که به کسی که بدی کرده نیکی کند.
 fa.today: امروز اگر کسی با تو تندی کرد، اول ببین پشت حرفش چه گرفتاری‌ای هست.
 fa.alt: در باران و تاریکی، شاهی سوار بر اسب پوستینی به مردی گل‌آلود می‌دهد که خرش در گل مانده است
-scene: In a stormy grey night a mud-covered old man stands beside his donkey, which has sunk to its belly in the mire. A king on a fine horse leans down and holds out a fur-lined coat to him, while a guard with a half-drawn sword looks on in surprise.
 A man’s donkey was stuck in the mud, and he was sick with worry. He was out in the wilderness, in the rain and the cold and the running water, and darkness had fallen over everything.
 All night until morning he raged and cursed. Nobody was safe from his tongue, neither friend nor enemy, nor the sultan who owned that land.
 As it happened, the lord of that wide plain came by at the ugliest moment. He heard it all. He could not bear to listen, and he did not know what to answer. Ashamed, he looked at his men and asked: “Why is this man so angry with me?” “Cut him down with your sword, my king!” said one. “He has insulted everybody’s wife and daughter.”
@@ -1119,7 +1086,6 @@ fa.blurb: مغروری در را به روی گدایی می‌بندد، اما
 fa.advice: با هر که از راه می‌رسد نیکی کن، چون نمی‌دانی کدام یک برکت می‌آورد. مغرور در را به روی بخت خودش می‌بندد.
 fa.today: کسی را که تنهاست دعوت کن که با تو بنشیند و چیزی بخورد.
 fa.alt: مردی نابینا گریبان درویشی را گرفته و او را به خانهٔ کوچک و روشنش می‌برد و آن سوی کوچه دری بزرگ بسته است
-scene: In an evening lane a blind man with closed eyes and a friendly smile pulls a poor dervish by the collar towards his small door, where a lamp and a spread cloth with bread can be seen. Across the lane the tall carved gate of a rich house is shut.
 A man drunk with pride shut his door in a beggar’s face. The poor man sat down in a corner with a burning heart and cold sighs.
 A blind man heard him and asked what had made him so bitter. Weeping in the dust of the street, the beggar told him how he had been treated. “Let it go, friend,” said the blind man, “and break your fast with me tonight.” With kind words he drew him by the collar into his house and spread the table.
 When the dervish had eaten and rested, he said: “May God give you light!” In the night a few drops ran from the blind man’s eyes. At dawn he opened them and saw the world.
@@ -1147,7 +1113,6 @@ fa.blurb: پدری در تاریکی اردوگاه دنبال پسرش می‌�
 fa.advice: با هر که روبه‌رو می‌شوی چنان باش که گویی همان گمشدهٔ توست. این‌گونه سرانجام به انسانی راستین می‌رسی.
 fa.today: امروز به ناشناسی چنان گرم سلام کن که گویی چشم به راهش بوده‌ای.
 fa.alt: پدری در نور فانوس، میان چادرهای کاروان، پسر گمشده‌اش را در آغوش گرفته و ساربانی نگاه می‌کند
-scene: Under a dark blue night sky full of stars a father in a travelling cloak hugs his small son between the coloured tents of a caravan. A camel driver with a lantern stands beside them, and the camels rest behind.
 A man lost his son on a journey. At night he went all through the caravan. He asked at every tent and ran in every direction, until in the darkness he found the light of his eyes.
 When he came back to the others, he said to the camel driver: “Do you know how I found him? Whoever came towards me, I said to myself: this is he.”
 That is why good-hearted people run after everybody, says Saadi. They hope to meet one true man some day. For the sake of one heart they bear many loads, and for one rose they suffer many thorns.
@@ -1171,7 +1136,6 @@ fa.blurb: در تاریکی لعلی از تاج شاهزاده‌ای میان 
 fa.advice: پاکان ناشناس میان مردم‌اند، مثل لعل در میان سنگ‌ها. حرمت همه را نگه دار تا آن یک نفر را از دست ندهی.
 fa.today: امروز به کسی احترام بگذار که دیگران او را جدی نمی‌گیرند.
 fa.alt: شاه و پسرش در نور مشعل، در سنگلاخی شبانه سنگ جمع می‌کنند و میان سنگ‌های خاکستری یکی سرخ می‌درخشد
-scene: At a night camp on stony ground a young prince with a crown bends down with a torch, and his father the king points to a heap of stones gathered on a cloth. Among the grey stones one small ruby glows red.
 One night, where a caravan was resting, a ruby fell out of a prince’s crown among the stones.
 His father said to him: “In this black night, how can you tell which is the jewel and which is a stone? Look after all the stones, my son, and then the ruby will not be lost.”
 It is the same with people, says Saadi. The pure ones are mixed in with the ignorant and the rough, like the ruby in that dark place. So bear gladly with every fool, and you may come upon one whose heart is awake. For the love of one, put up with a hundred.
@@ -1197,7 +1161,6 @@ fa.blurb: خسیسی زرش را در خاک پنهان می‌کند و پسر�
 fa.advice: زری که فقط نگهش داری با سنگ فرقی ندارد. پیش از آن که مرگ قسمتش کند، با عزیزانت از آن بهره ببر.
 fa.today: یکی از چیزهای خوبی را که دست‌نخورده در گنجه نگه داشته‌ای، امروز به کار ببر.
 fa.alt: پیرمردی کنار گودالی زانو زده و سنگی در دست دارد و پسرش کنار چنگ‌نواز و نی‌نواز می‌خندد
-scene: In a courtyard at dawn an old man in patched clothes kneels by an open hole, a plain stone in his hands, his face full of despair. His laughing son, bareheaded and without his cloak, stands near with a harpist and a flute player.
 A man had gold but did not dare to spend it. He did not eat, to give his heart some ease, and he did not give, so that it might help him tomorrow. Day and night he was the prisoner of his gold and silver, and the gold and silver were the prisoners of the miser.
 One day his son lay in hiding and saw where the old man had put the gold in the ground. He dug it up, scattered it to the winds, and laid a stone in its place.
 The gold did not last with the young man. It came into one hand and was gone from the other. He was such a reckless gambler that his cap was at the market and his wrap was in pawn. The father clutched his own throat in grief, and the son brought in a harpist and a flute player.
@@ -1225,7 +1188,6 @@ fa.blurb: جوانی را به کشتنگاه می‌برند و گدایی پی
 fa.advice: نیکی مثل دانه است. حتی کوچک‌ترینش شاید روزی که سخت درمانده‌ای بار بدهد.
 fa.today: امروز سکه‌ای کوچک یا کمکی اندک بده و آن را ناچیز نشمار.
 fa.alt: در دشتی پرگل، مردی با جامهٔ سرخ و جوانی آبی‌پوش کنار چوبهٔ دار ایستاده‌اند و یک زندانی با بالاتنهٔ برهنه و دست‌های بسته زیر دار است.
-scene: Before a throne in a tiled hall a ragged old dervish, bound by the neck between two Turkish guards, speaks to the king with an open face. Through the gate behind them a young man runs away across the square while the crowd looks the other way.
 A young man had once given an old beggar a small coin and made his wish come true. Then heaven seized the young man for some crime, and the sultan sent him to the place of execution.
 The Turkish guards ran about, and people crowded at the doors, in the streets and on the roofs. The old dervish saw the young man a prisoner in the middle of it all, and his heart ached for him, because the boy had once made his heart glad.
 He began to wail: “The sultan is dead! He has left the world, and taken his good character with him!” He wrung his hands. The guards with their drawn swords heard it, cried out, and beat their heads and faces. They ran to the palace on foot, and there they saw the king sitting on his throne.
@@ -1255,7 +1217,6 @@ fa.blurb: کسی در خواب زمین را مثل مس گداخته می‌ب�
 fa.advice: درختی باش که هم میوه دارد و هم سایه. اما بر ستمگر سایه نینداز، که رحم بر او ستم بر جهان است.
 fa.today: جای نشستنت، سایه‌ات یا نوبتت در صف را به کسی بده.
 fa.alt: در دشتی سوزان و پر از مردم، مردی با گردن‌آویزی از گوهر آرام زیر سایهٔ تاکی سبز نشسته است
-scene: On a copper-red plain under a huge sun crowds of people in white lift their arms. In the middle one man with a jewelled collar sits calmly under a green vine, while the dreamer in a blue robe bends towards him with a question.
 Someone saw the Day of Judgment in a dream. Under the sun the ground was like molten copper. The people’s cries went up to heaven, and their brains were boiling with the heat.
 One man among them all sat in the shade, with an ornament from paradise around his neck. “You who shine in this company,” the dreamer asked, “who spoke for you here?”
 “I had a vine at the door of my house,” the man answered, “and once a good man slept in its shade. In this hour of despair he asked God to forgive my sins. ‘Lord,’ he said, ‘have mercy on this servant of yours, for once I found rest with him.’”
@@ -1281,7 +1242,6 @@ fa.blurb: زنی دلش بر زنبورهای سقف می‌سوزد و شوهر
 fa.advice: نیکی به کسی که مردم را می‌آزارد گستاخ‌ترش می‌کند. جلوی بدی را تا کوچک است بگیر.
 fa.today: امروز به گرفتاری کوچکی برس که اگر رهایش کنی بزرگ می‌شود.
 fa.alt: زنی با فریاد از در خانه بیرون می‌دود و زنبورها گرد سرش می‌چرخند و شوهرش لانه را در سقف نشان می‌دهد
-scene: At the door of a brick house a woman in an orange dress runs out with her arms raised, a cloud of wasps around her veil. Her husband, just back from his shop, points up to the grey nest hanging from the roof beam.
 Wasps had built a nest in the roof of a house, and the man of the house was worried. “What do you want of them?” said his wife. “Leave them alone. The poor things will be miserable if they lose their home.”
 So the foolish man went about his work. One day the wasps fell upon his wife with their stings.
 She ran crying from the door to the roof and down the street. “Wife, do not make such a sour face at people,” said her husband. “It was you who told me not to kill the poor wasps!”
@@ -1309,7 +1269,6 @@ fa.blurb: شمعی دامن رقصنده‌ای را می‌سوزاند و پس
 fa.advice: کسی که به‌راستی دوست دارد، دیگر از خودش دم نمی‌زند. آن که خدا را یافته گم نشده، بلکه خودش را پیدا کرده است.
 fa.today: امروز یک ساعت هیچ جمله‌ای را با «من» آغاز نکن.
 fa.alt: در جشنی شبانه در باغ، رقصنده‌ای نزدیک شمعی پوشیده می‌رقصد و مهمانان و نوازندگان نگاه می‌کنند.
-scene: At an evening gathering a grown woman in a long red and gold robe stops in the middle of her dance and looks down at a small flame on her hem beside a tall candle. A lute player lifts his hand from the strings, and one of the guests speaks to her calmly.
 A musician played, and someone as lovely as a fairy began to dance. So many burning hearts stood around that the flame of a candle caught the dancer’s hem.
 The dancer was upset and angry. “What does it matter?” said one of those who loved her. “The fire has burned the edge of your robe, my friend. It has burned my whole harvest at one stroke.” If you love, says Saadi, do not speak of yourself.
 An old man who knew much told Saadi another story. A young man, drunk with the love of God, went away into the desert. His father could not eat or sleep without him, and people blamed the son for it.
@@ -1337,7 +1296,6 @@ fa.blurb: مردی از تشنگی جان می‌دهد و به غرق‌شدگ�
 fa.advice: کسی که به‌راستی چیزی را می‌خواهد، بهایش را نمی‌پرسد. آسایش پس از رنج می‌آید، مثل خواب خوش پس از خرمن.
 fa.today: امروز اول سخت‌ترین بخش کارت را تمام کن و بعد با دل آسوده استراحت کن.
 fa.alt: مردی تشنه در بیابان خشک زانو زده و دستش را به سوی آبگیری نیلگون دراز کرده و جوانی با تعجب نگاهش می‌کند
-scene: In a dry yellow desert a worn man in a torn robe kneels and stretches out his hand towards a deep blue pool in the distance. A well-fed young man with a waterskin stands beside him, shaking his head in wonder.
 A man was dying of thirst, and with his last breath he said: “Happy is the lucky man who died in water!”
 A simple fellow said to him: “How strange! Once you are dead, what does it matter whether your lips are wet or dry?”
 “Shall I not at least wet my mouth,” he answered, “when I give my sweet life for it?” A thirsty man throws himself into the deep pool, because he knows that the drowned man dies with his thirst quenched.
@@ -1363,7 +1321,6 @@ fa.blurb: گدایی دری را می‌زند و نمی‌داند خانهٔ �
 fa.advice: جوینده باید صبور و بردبار باشد. از درِ بخشنده زود برنگرد.
 fa.today: کاری را که یک بار در آن جواب رد شنیده‌ای، امروز یک بار دیگر امتحان کن.
 fa.alt: گدایی پیر با دست‌های برافراشته بر درِ مسجدی بزرگ نشسته و به قندیل‌ها و محراب نگاه می‌کند
-scene: At the blue-tiled gate of a mosque an old beggar in a patched robe sits on the threshold with raised hands. Inside, glass lamps glow before a richly patterned prayer niche, and a passer-by with a small oil lamp bends over him in the early dawn.
 One morning an old man went out to beg. He saw the door of a mosque and called out. “This is not a house where people live,” someone told him. “Nobody will give you anything here. Do not stand there so boldly!”
 “Whose house is it then,” asked the old man, “that he has no pity on anyone?” “Be quiet, what wicked words are those!” said the other. “The master of this house is our Lord.”
 The beggar looked in and saw the lamps and the prayer niche, and a burning cry came from his heart. “It would be a pity to go any further,” he said. “I have never left any street without a gift. Why should I be ashamed at God’s door? I shall hold out my hand here.”
@@ -1391,7 +1348,6 @@ fa.blurb: آوازی به پیری می‌گوید دعایش پذیرفته ن�
 fa.advice: کسی که جز یک در نمی‌شناسد از آن نمی‌رود، حتی اگر بسته بنماید. وفاداری در را باز می‌کند، نه هنر.
 fa.today: امروز به کار خوبی وفادار بمان، حتی اگر کسی از تو تعریف نکند.
 fa.alt: پیری شبانه کنار شمعی گریان سر نزدیک زمین آورده و مریدی در آستانهٔ در ایستاده است
-scene: In a bare cell at night a white-bearded old man bows weeping towards the ground beside a single candle. A young disciple stands at the door with a troubled face, and through the window a band of golden light breaks into the dark blue sky.
 An old man stayed awake a whole night, and at dawn he lifted his hands to God with a prayer. A voice from the unseen spoke in his ear: “It is useless. Go your own way. At this door your prayer is not accepted. Leave in shame, or stay and weep.”
 The next night he did not sleep either, but prayed and remembered God. A disciple learned of it and said: “You have seen that the door is closed on that side. Do not try so hard for nothing.”
 Tears red as rubies ran down the old man’s face. “My boy,” he said, “I would give up this road if I could see another. He has pulled his reins away from me, but do not think that I shall let go of his saddle straps. A beggar who is refused at one door does not grieve if he knows a second. I have heard that I may not enter this street. But I see no other way.”
@@ -1417,7 +1373,6 @@ fa.blurb: پسری پیش از نماز شب خوابش می‌برد و پدر�
 fa.advice: بی‌کوشش کسی به جایی نمی‌رسد. اگر از زیان نترسی، از سود هم بهره‌ای نمی‌بری.
 fa.today: وظیفهٔ کوچکی را که همیشه تا وقت خواب‌آلودگی عقب می‌اندازی، امروز زودتر انجام بده.
 fa.alt: پدری در نور چراغ، در اتاقی ساده، روی پسرش خم شده که کنار سجاده خوابش برده است
-scene: In a simple room in Nishapur an oil lamp burns in a niche. A father in a brown robe bends over his son, who lies fully dressed and asleep beside an unrolled prayer mat, and touches his shoulder with a serious face.
 Do you know what a man in Nishapur said, when his son had fallen asleep without saying the night prayer?
 “My son, do not expect to get anywhere without effort. One who does not take a step is of no use to anybody. It is as if he were not there at all. Wish for gain and be afraid of loss, for those who do not care get no share.”
 می‌دانی مردی در نیشابور چه گفت، وقتی پسرش نماز شب را نخوانده خوابید؟
@@ -1439,7 +1394,6 @@ fa.blurb: نوعروسی از شوهری می‌نالد که هرگز لبخن�
 fa.advice: سعدی می‌گوید با تندی کسی که مانندش را پیدا نمی‌کنی بساز. اول ببین چه از دست می‌دهی.
 fa.today: پیش از آن که از نزدیکی گله کنی، بگو اگر نبود دلت برای چه چیزش تنگ می‌شد.
 fa.alt: نوعروسی با چهره‌ای غمگین پیش پیری سپیدریش نشسته و پیر با مهربانی دستش را برای سخن گفتن بلند کرده است
-scene: On a carpet beneath a flowering tree a newly married woman in a red veil sits with lowered eyes before a kind white-bearded old man. He raises one hand as he speaks, and in the background a sour-looking husband walks away through the garden gate.
 A young bride complained to an old man about her unkind husband. “Do not let it go on,” she said, “that my days pass in such bitterness with this boy.”
 “Nobody else in this house is as unhappy as I am. The other husbands and wives are such friends that you would think them two kernels in one shell. In all this time I have not once seen my husband smile at me.”
 The old man had lived long and knew how to speak. He gave her a sweet answer: “If he is handsome, bear his burden. It is a pity to turn away from someone whose like you will not find again. Why rebel against the one who can cross out your whole life if he turns from you?”
@@ -1465,7 +1419,6 @@ fa.blurb: بیماری غریب در مرو فقط از یک چیز می‌تر�
 fa.advice: عشق از نیرومندترین عقل‌ها هم زورمندتر است. سعدی می‌گوید وقتی گوش عقل را مالید، هوش دیگر سر بلند نمی‌کند.
 fa.today: یک کار را که از روی دل می‌کنی و نه از روی عقل، پیش خودت بپذیر.
 fa.alt: بیماری در بستر با شادی به طبیبی نگاه می‌کند که کنار سینی شیشه‌های دارو نبضش را گرفته است
-scene: In a tiled room in Marv a pale grown man lies on a couch under a quilt and smiles at the doctor who feels his pulse. The doctor, a dignified adult in a long green robe, looks only at the pulse, and beside them stands a tray of glass bottles and herbs.
 In Marv there was a doctor with a face as lovely as a fairy’s, who stood like a cypress in the garden of the heart. The doctor knew nothing of the wounded hearts of the sick, nor of the longing in their eyes.
 A stranger who was ill there tells his tale: “For a time I was very happy with this doctor. I did not want to get well, for then my doctor would not come to see me any more.”
 Many a strong and skilful mind has been thrown down by love, says Saadi. When love has boxed reason’s ears, good sense does not lift its head again.
@@ -1489,7 +1442,6 @@ fa.blurb: مردی برای خودش پنجه‌ای آهنین می‌سازد 
 fa.advice: عقل پنجهٔ آهنین است و عشق شیر. عشق که بیاید، عقل در دستش مثل گوی در برابر چوگان است.
 fa.today: امروز با کسی که عاشق یا سوگوار است بحث نکن. فقط کنارش بمان.
 fa.alt: مردی با دستکش آهنین درخشان زیر پنجهٔ شیری بزرگ و زرین افتاده و مردی دیگر از پشت صخره فریاد می‌زند
-scene: In a rocky valley with a few flowering bushes a great golden lion holds a man down under one paw. The man lies helpless in a short blue coat, his shining iron glove useless beside him, and a friend waves and shouts from behind a rock.
 A man made himself a fist of iron, because he wanted to try his strength against a lion.
 But when the lion pulled him in with its claws, he found no strength left in his own hand. “Why are you lying there like a woman?” someone shouted. “Hit him with your iron fist!”
 The poor man was heard to say from under the lion: “You cannot take on a lion with this fist.”
@@ -1515,7 +1467,6 @@ fa.blurb: دختر و پسرعمویی با هم پیوند می‌بندند؛ 
 fa.advice: هر چه تو را از یار بازدارد، دلدار راستین تو همان است. عشق راستین بها نمی‌پذیرد.
 fa.today: امروز ببین چه چیزی تو را از عزیزی دور نگه می‌دارد و یک ساعت کنارش بگذار.
 fa.alt: عروسی پیش پیران ده چهرهٔ اشک‌آلودش را در دست‌ها پنهان کرده و داماد خندان گله‌ای را نشان می‌دهد
-scene: On a carpet in a village courtyard sit the white-bearded elders. The bride in a jewelled red dress weeps into her hands, while her husband laughs with relief and points through the gate at a flock of sheep.
 Two cousins were married, both of noble birth, with faces like the sun. To one the marriage was a great joy. The other was unwilling and stubborn.
 She was as kind and gentle as a fairy, and he turned his face to the wall. She made herself beautiful, and he prayed to God for death.
 The elders of the village made the young man sit down. “You do not love her,” they said. “Give her the bride money and let her go.” He laughed: “A hundred sheep! That is no loss, if it frees me from my chains.”
@@ -1543,7 +1494,6 @@ fa.blurb: کسی گمان می‌کند مجنون لیلی را فراموش ک
 fa.advice: اگر کسی دور مانده، گمان نکن دیگر دوست ندارد. در عشق راستین از نام خود چیزی نمی‌ماند.
 fa.today: برای کسی که دور است و بسیار به یادش هستی چیزی بنویس.
 fa.alt: مجنون لاغر در بیابان میان آهوان و شیر و پلنگ نشسته و با مردی سرخ‌پوش که به دیدنش آمده گفت‌وگو می‌کند.
-scene: Under a lonely tree in the desert sits Majnun, thin, with long hair and a worn blue cloth wrapped around him, gazelles resting at his side. A well-dressed traveller with a staff leans towards him, and Majnun lifts his hand to refuse, tears on his cheeks. Far off stand the tents of Leyli’s tribe.
 Someone said to Majnun: “Good man, what has happened, that you no longer come to the camp of the tribe? Has your passion for Leyli gone? Have your thoughts changed, and is there no longing left?”
 When the poor man heard this, he wept bitterly. “Sir, leave me alone,” he said. “My heart is sick and sore already. Do not rub salt in the wound. To be far away does not mean that I can bear it. Often distance cannot be helped.”
 “Faithful friend,” said the other, “tell me the message that you have for Leyli.”
@@ -1596,7 +1546,6 @@ fa.blurb: کشتیبان پیری بی‌پول را در ساحل جا می‌�
 fa.advice: کسی را که در خدا غرق است خدا نگه می‌دارد، مثل کودکی در دست شناگر. اما تو که در خشکی می‌لغزی، پا بر دریا نگذار.
 fa.today: امروز کاری را که در آن کسی مورد اعتمادت هوایت را دارد، بی‌ترس انجام بده.
 fa.alt: درویشی پیر روی سجاده‌اش بر آب تیره نشسته و کنار کشتی بادبانی می‌رود و مسافران با شگفتی نگاهش می‌کنند.
-scene: On a dark blue sea with curling white waves an old dervish in a patched robe stands calmly on a small red prayer mat. Beside him sails a wooden ship with dark-skinned sailors at the oars, and Saadi leans over the rail with his finger at his lips in wonder.
 By chance Saadi and an old man from Faryab came to a great water in the west. Saadi had one dirham, so the sailors took him on board. They left the dervish behind. The black crew drove the ship along like smoke, for the captain did not fear God.
 Saadi wept for his companion. But the old man laughed out loud at his tears. “Do not be sad for me, wise friend,” he said. “He who moves the ship will bring me too.”
 He spread his prayer mat on the water. Saadi thought that it was a fancy or a dream, and in his amazement he did not close an eye all night.
@@ -1651,7 +1600,6 @@ fa.blurb: شاه به مردی جامه‌ای گرانبها می‌بخشد و
 fa.advice: سعدی می‌گوید عزت و خواری از خداست، نه از این و آن. تلخی را از دست او مثل داروی طبیب بگیر.
 fa.today: امروز اگر کسی از تو تعریف کرد یا سرزنشت کرد، بگذار بگذرد و راه خودت را برو.
 fa.alt: مردی پیش درباریان شگفت‌زده جامه‌ای زرین را از تن انداخته و به سوی تپه‌های بیابان می‌دود
-scene: Before the throne of Sa’d the son of Zangi a man in a plain white shirt has thrown a heavy golden robe on the carpet and runs with open arms towards the desert hills. The king and his courtiers stare after him, and in the gold border of the robe there is a band of woven writing.
 A man recited praises of King Sa’d, the son of Zangi, may God’s mercy rest on his grave. The king gave him silver and a robe of honour, and raised him in rank.
 Then the man saw some words worked in gold on the robe: “God, and that is enough.” Something burned in his soul. He tore off the robe, leaped up, and ran into the desert.
 “What did you see that changed you so?” asked one of those who lived there. “First you kissed the ground before the king. You should not have kicked it all away at the end.” He laughed: “At first I trembled like a willow with fear and hope. Then came the power of those words, ‘God, and that is enough’, and nothing and nobody counted in my eyes any more.”
@@ -1677,7 +1625,6 @@ fa.blurb: پدری بارها نی پسرش را می‌سوزاند، تا شب
 fa.advice: کسی که می‌خواهد شنا کند باید جامهٔ سنگین را درآورد. اگر می‌خواهی به دوست برسی، نام و ناموس و ریا را رها کن.
 fa.today: امروز به یک آهنگ گوش بده و در آن هنگام هیچ کار دیگری نکن.
 fa.alt: شبانه پدری پشت پرده دست بر دل ایستاده و به نی زدن پسرش گوش می‌دهد
-scene: In a courtyard under a full moon a young man in a simple blue robe sits by a pool and plays the reed flute. Behind a half-drawn curtain stands his father, one hand on his heart, his face wet with sweat, and the ashes of burned flutes lie in the brazier beside him.
 A young man was learning to play the reed flute, and he played so that hearts burned like reeds in the fire.
 His father shouted at him many times, and in his anger he threw the flute into the flames. But one night he listened to his son’s playing. The music shook him and took away his senses.
 Sweat stood on his face, and he said: “This time it is the flute that has set fire to me!”
@@ -1705,7 +1652,6 @@ fa.blurb: کسی به پروانه پند می‌دهد که به جای شمع 
 fa.advice: پند جلوی عاشق راستین را نمی‌گیرد. پند باد است و عشق آتش، و باد آتش را تیزتر می‌کند.
 fa.today: امروز پیش از آن که به کسی پند بدهی، بپرس آیا می‌خواهد بشنود.
 fa.alt: شبانه پروانه‌ای کوچک نزدیک شعلهٔ شمعی بلند می‌چرخد و مردی با انگشت برافراشته با آن حرف می‌زند
-scene: In a dark blue room at night a tall candle burns in a golden candlestick, and a small moth with bright wings circles close to the flame. A man in a scholar’s turban sits on the carpet with a raised finger and gives it advice.
 “You poor little thing,” someone said to the moth, “go and find a friend who suits you. Take a road where you can see some hope. What have you to do with the love of the candle? You are no salamander, so keep away from the fire. You need to be strong before you go to war.”
 “It is not wise to choose as your friend the one who is your enemy. Kings and sultans turn their faces towards the candle. Do you think that it will be kind to a beggar like you? It is soft with everyone, and only you, poor thing, will feel its heat.”
 Hear what the burning moth answered: “What does it matter if I burn? I have a fire in my heart like Abraham’s, and to me this flame is a rose. I do not throw myself into it. The chain of longing pulls me by the neck. I was burned already while I was still far away, and not only now.”
@@ -1783,7 +1729,6 @@ fa.blurb: از جوانی می‌خواهند مسجد را جارو کند و �
 fa.advice: اول آلودگی را در خودت بجوی، نه در دیگران. تنها نردبانی که بالا می‌رود فروتنی است.
 fa.today: جایی را که دیگران هم از آن استفاده می‌کنند تمیز کن و به کسی نگو.
 fa.alt: بیرون مسجدی سفید در کنار دریا، جوانی مسافر پیش مردی جارو به دست می‌گرید و دست بر سینه گذاشته است
-scene: On a road beside a harbour with small sailing ships a young traveller in a simple robe weeps with his hand on his chest. Before him stands the mosque servant with a broom in his hand, and behind them gleams a white mosque with a blue dome.
 A wise young man of good family came from the sea to a port in the land of Rum. People saw that he was learned and poor and sensible, and they gave him a place of honour in the mosque.
 One day the head of the holy men said to him: “Sweep the dust and litter out of the mosque.” As soon as the traveller heard it, he went out, and nobody saw him there again.
 The old man and his followers thought that he did not care to serve. The next day a servant met him on the road and said: “That was wrong of you. Do you not know, you conceited boy, that men become something by serving?”
@@ -1832,7 +1777,6 @@ fa.blurb: گنهکاری شرمسار از دور ایستاده و عابدی �
 fa.advice: گنهکار شرمسار به خدا نزدیک‌تر است تا پارسای مغرور. هر که خودش را از نیکان بشمارد، بد است.
 fa.today: به کسی فکر کن که او را پایین‌تر از خودت می‌بینی و یک چیز پیدا کن که در آن از تو جلوتر است.
 fa.alt: عیسی با هاله‌ای از شعله جلوی حجرهٔ عابدی ایستاده؛ عابد اخم کرده و پیری ژنده‌پوش از دور می‌گرید
-scene: On a rocky hillside Jesus, in a plain robe with a flame halo around his head, stands before the small cell of a hermit. The hermit in clean white kneels at his feet but turns with a frown towards a ragged old sinner, who stands far off with bowed head and weeps.
 In the days of Jesus, peace be upon him, there was a man who had wasted his life. He was so hard and so wicked that he put the devil himself to shame. No heart had ever found comfort through him. His head was empty and his belly was fat with stolen bites, and he was drunk day and night. His book of sins was so full that no room was left to write.
 One day Jesus came in from the desert and passed the cell of a hermit. The holy man came down from his room and fell at his feet. The sinner saw them from far away and stood amazed, like a moth before the light.
 He was ashamed, and tears ran from his eyes like rain. “I have thrown away my precious life,” he said, “and I have no good deed in my hand. Better to have died as a child than to be so ashamed in old age. Creator of the world, forgive my sins!”
@@ -1862,7 +1806,6 @@ fa.blurb: مردی کهنه‌جامه را به پایین مجلس می‌فر
 fa.advice: جامه و مقام ارزش کسی را بالا نمی‌برد. خر اگر جل اطلس هم بپوشد باز خر است.
 fa.today: امروز به حرف کسی گوش بده که در جمع هیچ‌کس نظرش را نمی‌پرسد.
 fa.alt: قاضیان زیر ایوانی بلند و کاشی‌کاری‌شده نشسته‌اند و خدمتکاری سرخ‌پوش دستاری را به سوی دانشمندی می‌برد که دارد می‌رود.
-scene: In a splendid tiled hall the judge sits bareheaded and embarrassed on his cushion. In the middle a scholar in a worn, patched coat pushes away with both hands the huge white turban that a bowing usher holds out to him, while the other scholars stare with their fingers at their lips.
 A poor scholar in an old coat sat down in the front row in a judge’s hall. The judge gave him a sharp look, and the usher took him by the sleeve. “Get up! Do you not know that this place is too high for you? Sit lower down, or go away, or stand. Do not play the lion if you have no claws.”
 The wise man saw that luck was against him. He sighed like smoke from a fire and sat down lower. Then the scholars began to argue. They stretched their necks and shouted yes and no, like fighting cocks with beak and claw. One was beside himself with anger, and another beat the floor with both hands. They got into a knot which nobody could untie.
 From the very last row the man in the old coat roared like a lion: “Proofs must be strong and full of sense. The swollen veins of your neck are no proof! I too can play this game.” “Speak, if you know it so well,” they said.
@@ -1892,7 +1835,6 @@ fa.blurb: شاهزاده‌ای مست مسجد را به هم می‌ریزد �
 fa.advice: حرف نرم کسی را عوض می‌کند که زندان و تندی عوضش نکرده است. با زیردست و بالادست مهربان باش.
 fa.today: حرفی را که می‌خواستی با سرزنش بگویی، امروز با مهربانی بگو.
 fa.alt: خدمتکاران در حیاط کاخ خم‌های شراب و چنگی را می‌شکنند و شاهزادهٔ جوان پیش پارسایی پیر و آرام سر خم کرده است
-scene: In a palace courtyard servants break tall wine jars with stones and snap the neck of a harp, and red wine runs over the marble into a drain. In the middle a young prince in a jewelled robe bows his bare head before a calm white-bearded holy man in wool.
 In Ganja there was a king’s son who was wicked and violent. One day he came into the mosque singing and drunk, with a cup in his hand. A holy man lived there, with a sweet tongue and a pure heart, and people had gathered to hear him.
 The prince behaved so badly that their hearts were broken. But who dares to speak when the king himself does wrong? If you can stop evil with your hand, says Saadi, do not sit still. If you cannot, speak. And if neither hand nor tongue is free, men show their strength by prayer.
 One of them wept before the holy man: “Pray against this drunken villain, for we have neither tongue nor hand.” The wise man lifted his hands: “Lord, this boy is happy in his life. Keep him happy at all times!” “Why do you ask for good for such a bad man?” someone cried. “Do not be angry if you have not understood,” he said. “I asked the Creator to let him repent. This pleasure lasts five days. Whoever gives it up finds pleasure without end.”
@@ -1922,7 +1864,6 @@ fa.blurb: مردی اخمو به عسل‌فروشی خنده‌رو حسد می
 fa.advice: روی خوش و زبان شیرین خرجی ندارد و بی آن عسل هم خریدار پیدا نمی‌کند. آدم بدخو بخت خودش را نگون می‌کند.
 fa.today: امروز به نخستین فروشنده‌ای که می‌بینی با لبخندی از ته دل سلام کن.
 fa.alt: عسل‌فروشی خندان در بازار میان خریداران ایستاده است و مردی اخمو با طبقی بر سر از کنار نگاهش می‌کند
-scene: In a tiled bazaar a smiling honey seller in a green robe serves a crowd of buyers from big jars, with bees and flies around him. At the edge a scowling man in brown balances a tray of honey on his head and nobody looks at him.
 There was once a honey seller with such a sweet laugh that it stole people’s hearts. There were more customers around him than flies. If he had picked up poison, they would have eaten it from his hand like honey.
 A sour man watched him at work and envied his busy stall. The next day he ran all over town himself, with honey on his head and vinegar on his eyebrows.
 He shouted up and down the streets, but not even a fly sat down on his honey. When night came he had not earned a coin. He sat in a corner, as gloomy as a sinner who hears of his punishment, as gloomy as a prisoner on a feast day.
@@ -1950,7 +1891,6 @@ fa.blurb: مستی گریبان مردی نیک را می‌گیرد و او ر�
 fa.advice: کسی که عقلش سر جایش نیست حریف تو نیست. آدم بزرگ جفا می‌بیند و مهربان می‌ماند.
 fa.today: اگر امروز کسی خواست عصبانی‌ات کند، نخستین جوابی را که به زبانت می‌آید نگو.
 fa.alt: مردی مست در کوچه گریبان دانشمندی پیر را گرفته است؛ دانشمند سر به زیر دارد و رهگذری دستش را بالا برده است
-scene: In a narrow street before a blue-tiled wall a dishevelled drunkard with a loosened turban pulls a white-bearded scholar by the collar. The scholar in a plain blue robe keeps his head bowed, and a passer-by in red lifts his hand in protest.
 A drunken lout once caught a wise and God-fearing man by the collar. The wise man’s heart was clean and the other’s was dark. He took the blows, kept quiet and did not even raise his head.
 “Are you not a man too?” somebody asked him. “It is a pity to be so patient with this lout.”
 “Do not talk to me like that,” said the good man. “A foolish drunkard tears at a man’s collar. Who would think of wrestling with a raging lion? A sober man with sense does not lay hands on a drunken fool.”
@@ -1997,7 +1937,6 @@ fa.blurb: مردی نیک غلامی دارد که هیچ کاری را درست
 fa.advice: آدم‌های بدخو می‌توانند به ما بردباری بیاموزند. صبر اول تلخ است و وقتی عادت شد شیرین می‌شود.
 fa.today: به کسی فکر کن که بیش از همه حوصله‌ات را سر می‌برد و امروز یک بار بیشتر از همیشه با او مدارا کن.
 fa.alt: غلامی ژولیده مرغی را در چاه حیاط می‌اندازد و خواجه‌اش آرام روی فرش کنار دوستی شگفت‌زده نشسته است
-scene: In a walled courtyard with a plane tree a tousled, scowling servant drops a hen into the well, with thorn twigs strewn over the path. His master in a white turban smiles calmly on a carpet, while a guest in a rich orange robe points at the servant in dismay.
 There was a great man, known everywhere for his fine qualities, and he had a slave with terrible ones. The slave’s hair was wild and his face looked as if he had rubbed it with vinegar. His eyes were always running and he smelled of onions.
 When it was time to cook, he scowled. When the food was ready, he sat down knee to knee with his master and ate. But if the master had been dying, he would not have handed him a drink of water. Neither words nor the stick made any difference. He threw thorns in the path and hens into the well, and when he was sent on an errand he did not come back.
 “What do you want from this fellow?” someone asked. “Good manners, or skill, or beauty? He is not worth the trouble. I shall find you a good slave. Take this one to the slave dealer. If you are offered one small coin, do not refuse. Even for nothing he is too dear.”
@@ -2023,7 +1962,6 @@ fa.blurb: معروف کرخی شب‌های پیاپی از غریبه‌ای ب
 fa.advice: حرف تلخ آدم دردمند را ببخش. شکر تندرستی این است که بار ناتوانان را بکشی و همین است که از آدم به یاد می‌ماند.
 fa.today: به بیماری پیام بده و اگر جوابش کوتاه و سرد بود، نرنج.
 fa.alt: در نور چراغ پیرمردی خسته کنار بستر بیمار به خواب رفته است؛ بیمار نیم‌خیز شده و سرزنشش می‌کند و زنی از پشت پرده گوش می‌دهد
-scene: In a night room lit by one oil lamp, Ma’ruf, an old man in a patched robe with a belt around his waist, has fallen asleep sitting beside a bed. The thin, bald sick man sits up and shakes his hand at him, while Ma’ruf’s wife listens from behind a flowered curtain.
 A guest once came to Ma’ruf of Karkh, so ill that he was close to death. His hair had fallen out, his face had lost its colour, and his life hung by a single hair. He put his head on the pillow and began at once to cry and groan.
 He did not sleep for a moment, and nobody else could sleep either. He had a rough temper. He did not die himself, but he was killing everyone around him. In the end they all ran away, and only the sick man and Ma’ruf were left.
 Night after night Ma’ruf stayed awake and did whatever the man asked. But how long can anyone go without sleep? One night his eyes closed, only for a moment, and the guest began to rave. “A curse on this filthy breed!” he shouted. “They are nothing but name and show. They wear clean clothes and sell their piety. What does a glutton drunk with sleep know of a poor man who cannot close his eyes?”
@@ -2053,7 +1991,6 @@ fa.blurb: گدایی که دستش خالی مانده در کوچه به مرد
 fa.advice: عیب ما را هیچ‌کس بهتر از خودمان نمی‌داند، پس از بدگویی دیگران نباید تعجب کنیم. و کسی که بدگویی را به گوش دوستش می‌رساند، بیشتر از بدگو آزارش می‌دهد.
 fa.today: یکی از عیب‌هایت را که تا امروز کسی به تو نگفته روی کاغذ بنویس.
 fa.alt: پارسایی پیر خندان بر در خانه نشسته است و مریدی خم شده چیزی به او می‌گوید؛ آن‌سوتر گدایی خشمگین برای مردم فریاد می‌زند
-scene: A white-bearded holy man in a patched woollen robe sits smiling in his doorway, his empty purse beside him, as a young follower bends to his ear. Further down the lane an angry beggar with a bowl waves his arms before a few listeners.
 A shameless beggar asked a holy man for money. The good man would have scattered gold like dust, but at that moment his belt and his hands were empty.
 So the beggar ran out and began to abuse him in the street. “Beware of these silent scorpions,” he shouted, “these leopards dressed in wool! They sit like cats with their knees drawn up, and when prey comes by they jump like dogs. They have set up their shop of tricks in the mosque. They show wheat and sell barley. They are too old and weak to stand at prayer, but watch how young they are when they dance! All they know of religion is the midday nap and the meal before dawn.” Here Saadi stops. “I will not say more,” he remarks, “for it is a shame to describe one’s own ways.”
 A follower repeated all this to the holy man, and that was not clever of him. Someone who speaks ill behind my back is bad, says Saadi, but the friend who brings it to me is worse. The one shot an arrow that fell on the road and did me no harm. The other picked it up and stuck it into my side.
@@ -2079,7 +2016,6 @@ fa.blurb: پادشاهی ناشناس در شهر می‌گردد و می‌شن
 fa.advice: کسی که می‌خواهد فردا در به رویش باز باشد، باید امروز در را به روی درویش باز کند. تنها تخمی میوه می‌دهد که امروز بکاری.
 fa.today: امروز گله‌ای را که از تو دارند بشنو و از خودت دفاع نکن.
 fa.alt: در تالاری باشکوه و کاشی‌کاری‌شده، پادشاهی روی تشکی نشسته و به درویش پیری با شال آبی گوش می‌دهد و جوانی کنار او نشسته است.
-scene: In a dark tiled mosque before dawn two beggars in thin rags huddle together under an arch, one speaking angrily with raised hand. Behind a pillar stands King Salih in a plain cloak, half his face wrapped in a scarf in the Arab way, with one servant holding a small lantern.
 Malik Salih was one of the kings of Syria. At dawn he used to go out with a servant and wander through the bazaars and lanes, with half his face covered in the Arab way. He had a sharp eye and he loved the poor.
 One day he found two dervishes lying in a mosque. They had not slept all the cold night, and they waited for the sun like lizards. “There will be a judgment day too,” one of them was saying. “If these proud kings, who live for games and pleasure, are let into paradise with us poor people, I will not lift my head from my grave. Paradise is ours, because we wear the chains of sorrow today. If Salih comes near the wall of that garden, I will knock his brains out with my shoe!”
 Salih heard this and thought it better not to stay. When the sun was up, he sent for both men. He received them in all his majesty and gave them seats of honour. He let gifts rain on them and washed the dust of misery away. After cold and rain and flood they sat among the great lords, and the beggars who had spent the night without clothes now scented their robes over burning aloe wood.
@@ -2130,7 +2066,6 @@ fa.blurb: بنده‌ای پیش جلاد ایستاده است و دعایش ب
 fa.advice: سخن نرم آتش خشم را خاموش می‌کند. نرمی شمشیر تیز را هم کند می‌کند.
 fa.today: در گفت‌وگویی که دلت می‌خواهد صدایت را بالا ببری، صدایت را پایین بیاور.
 fa.alt: شاهی جوان بر تخت زرین به سخن مردی ریش‌دار گوش می‌دهد؛ پایین، نگهبانان با شمشیر کشیده زندانی تیره‌پوست نیمه‌برهنه‌ای را به سوی دروازه می‌برند.
-scene: In a palace courtyard a slave in a simple white shirt kneels with his palms raised in prayer, and an executioner in red stands beside him with his blade still low. The king on his golden throne leans forward with a changed, astonished face.
 A slave was angry with his king and ran away. The king had him searched for, but he was not found.
 When he came back, the king was still full of rage and told the swordsman to shed his blood. The pitiless executioner drew out his blade, like the tongue of a thirsty man.
 Then they heard the slave speak from his sad and wounded heart. “O God,” he said, “I forgive the king my blood. I always lived in comfort and honour through his good fortune. Let him not be punished for my death tomorrow, to the joy of his enemies.”
@@ -2156,7 +2091,6 @@ fa.blurb: کسی از ویرانه‌ای صدای سگ می‌شنود، به �
 fa.advice: راه بالا رفتن از فروتنی می‌گذرد. سیلی که با هیبت می‌آید سرنگون می‌شود و شبنم کوچک به آسمان می‌رسد.
 fa.today: امروز جای بهتر را به دیگری بده و خودت پایین‌تر بنشین.
 fa.alt: پیرمردی ژنده‌پوش تنها در ویرانه‌ای نشسته است و مهمانی شگفت‌زده را از درگاه شکسته به درون می‌خواند
-scene: Among broken mud-brick walls with grass growing on top, a white-bearded mystic in a patched cloak sits on a mat and beckons. In the crumbling doorway a townsman in blue has stopped halfway in turning to leave, ashamed and puzzled, and no dog is to be seen.
 A man passed the ruined home of a holy man dressed in rags, and he heard a dog barking inside. “What is a dog doing here?” he thought. “And where is the good dervish?” He went in.
 He looked everywhere and found no trace of a dog. There was nobody but the holy man. The visitor was ashamed to ask about it, and he began to steal away.
 The holy man heard his footsteps. “Why do you stand at the door?” he called. “Come in! Do not think, light of my eyes, that a dog barked here. It was I.”
@@ -2182,7 +2116,6 @@ fa.blurb: همه گمان می‌کنند حاتم کر است، تا روزی �
 fa.advice: ستایش چشم ما را بر خودمان می‌بندد. خوشحال باش که عیبت را آزادانه بگویند و بعد آن را کنار بگذار.
 fa.today: از کسی که با تو روراست است بپرس چه کاری را می‌توانی بهتر انجام دهی.
 fa.alt: حاتم پیر میان یارانش نشسته و به گوشه‌ای نگاه می‌کند که مگسی در تار عنکبوت آویزان است
-scene: In a simple whitewashed room at morning, old Hatim in a grey cloak sits in a half circle of followers and gazes up at a corner of the arch, where a fly struggles in a fine web. One follower leans forward with a finger to his ear in amazement.
 Many people say that Hatim was deaf. Do not believe it, says Saadi.
 One morning a fly began to buzz. It had fallen into the ring of a spider’s web. The spider had kept still and looked weak, but that was a trick. The fly had taken the web for sugar, and it was a trap.
 Hatim looked at it and drew a lesson from it. “Hold still, prisoner of your own greed!” he said. “There is not sugar and honey everywhere. In the corners there are hunters and nets.”
@@ -2210,7 +2143,6 @@ fa.blurb: مردی شب‌زنده‌دار دزدی را فراری می‌ده
 fa.advice: نیکان حتی به کسی که سزاوار نیست خوبی می‌کنند. بدان از نیکی نیکان زندگی می‌کنند.
 fa.today: به کسی که خوبی تو را به دست نیاورده خوبی کن و به هیچ‌کس نگو.
 fa.alt: در مهتاب مردی بر دوش دزدی ایستاده است و از بالای دیوار خانه‌ای کوچک جامه‌ها را پایین می‌دهد
-scene: On a moonlit night in Tabriz an old devout man in his shirt leans over the low wall of his own little house, his feet on the thief’s shoulders. He drops his coat and turban into the lifted skirt of the thief, who wears dark clothes and carries a coiled rope.
 At the far end of Tabriz lived a good man who was always awake at night to pray. One night he saw a thief throw his rope up to a roof.
 He called the neighbours. There was a great noise, and men came from every side with sticks. The thief thought it was no place to stay, and ran away just in time.
 But the good man’s heart grew soft as wax, because the poor thief had got nothing for his night’s work. He took another road through the dark and met him. “Friend, do not go!” he said. “I am one of yours. I have never seen a man as brave as you. There are only two kinds of courage. One is to face the enemy like a man, and the other is to save your life from the fight. You have both. If you like, I shall take you to a place I know. The house is low, the door is locked, and I do not think the owner is there. We can put one lump of clay on another, and one of us can climb on the other’s shoulders. Take what you can get. It is better than going home with empty hands.”
@@ -2263,7 +2195,6 @@ fa.blurb: جنید نانش را با سگی ازکارافتاده نصف می�
 fa.advice: هیچ‌کس نمی‌داند پایان کار خودش چیست. پس خودت را از هیچ آفریده‌ای بهتر ندان، حتی از سگی پیر.
 fa.today: برای حیوانی بی‌پناه آب بگذار یا چند دقیقه با او مهربان باش.
 fa.alt: در دشتی گسترده جنید با چشم گریان زانو زده است و نیمی از نانش را به سگی لاغر و پیر می‌دهد
-scene: On the golden plain of Sana’a, Junayd in a dervish cloak kneels and holds out half a loaf to a lean, scarred old hunting dog lying on the ground. Tears run down his cheeks, and behind them a few sheep graze by low hills.
 On the plain of Sana’a, Junayd saw a dog whose hunting teeth had gone. Once his paws could have seized a lion. Now he lay there helpless as an old fox. He used to run down mountain sheep and deer, and now the sheep of the village kicked him.
 Junayd saw him weak and wounded, and gave him half of the food he had for his journey.
 Then he wept and said: “Who knows which of us two is the better? Today I seem to be better than he. But what will fate bring down on my head? If my foot does not slip from the faith, I shall wear the crown of God’s pardon. If I lose the robe of knowing him, I am far less than this dog. For whatever bad name a dog may have, when he dies nobody will take him to hell.”
@@ -2312,7 +2243,6 @@ fa.blurb: مردی پیش جمعیتی خندان گوشه‌نشینی آرام
 fa.advice: اگر سرزنش درست است، عیبت را درست کن. اگر نادرست است، باد هواست. خیرخواه ما کسی است که عیبمان را به ما نشان دهد.
 fa.today: آخرین انتقادی را که آزارت داد به یاد بیاور و بگرد ببین کجایش درست بود.
 fa.alt: گوشه‌نشینی گریان در درگاه خانه دست به دعا برداشته است و مردی با جامهٔ رنگین پیش مردان و زنان او را مسخره می‌کند
-scene: At the door of a small hermitage in the green valley of Vakhsh an old hermit in white raises his hands and weeps. In front of him a man in a loud yellow and red coat mocks him with wide gestures, and a ring of men and women looks on, amused.
 In the land of Vakhsh a noble man lived hidden in a quiet corner. He was free of the world in truth, and not one of those who are holy only by their cloak and hold out a hand to the people. The door of happiness stood open to him, and he had shut all other doors.
 A man with a quick tongue and little sense set out to blacken his name. “Beware of these tricks and lies!” he said. “He sits there like the demon on Solomon’s throne. Such people wash their faces like cats, again and again, because they are after the mice of the street. They suffer hunger only for fame. An empty drum is heard from far away.” A crowd gathered around him, and men and women were amused.
 The wise man of Vakhsh wept when he heard it. “Lord,” he said, “grant this man repentance. But if what he said is true, pure God, then grant repentance to me, so that I am not lost. I am glad of the man who looks for my faults, because he has shown me my bad ways.”
@@ -2338,7 +2268,6 @@ fa.blurb: علی به پرسشی دشوار پاسخ می‌دهد و کسی ا�
 fa.advice: آدم بزرگ از این که اشتباهش را بگویند خوشحال می‌شود و آشکارا می‌پذیرد. کسی که از خودش پر است حرف حق را نمی‌شنود.
 fa.today: امروز اگر جایی اشتباه کردی، بلند بگو: «حق با توست، من اشتباه کردم.»
 fa.alt: علی با چهرهٔ پوشیده و هاله‌ای از نور گرد سر، میان حلقه‌ای از مردان نشسته و رو به مردی ساده‌پوش کرده است که سخن می‌گوید
-scene: In a simple mosque courtyard Ali sits on a mat in a green robe, his face hidden by a white veil and a golden flame around his head. A circle of men listens as a plainly dressed man among them stands and explains with open hands, and Ali inclines toward him.
 Someone brought a difficult question to Ali and hoped that he would make it clear. The commander who tied up enemies and opened countries answered him from his knowledge and good sense.
 But a man in that gathering said: “It is not so, Abu’l-Hasan.” Ali was not offended. “If you know something better,” he said, “then say it.”
 The man said what he knew, and he said it well. One cannot hide the spring of the sun with mud. Ali was pleased with the answer. “I was wrong,” he said, “and he was right. There is only One who speaks with more knowledge than all of us, and no knowledge is above his.”
@@ -2364,7 +2293,6 @@ fa.blurb: گدایی بر سر کسی که پایش را لگد کرده فری�
 fa.advice: فرمانروای دادگر از گدا هم پوزش می‌خواهد. اگر از روز حساب می‌ترسی، از خطای کسی که از تو می‌ترسد بگذر.
 fa.today: برای خطای کوچکی که همیشه از آن می‌گذری پوزش بخواه و بهانه نیاور.
 fa.alt: در کوچه‌ای تنگ و شلوغ گدایی پابرهنه پایش را گرفته و به مردی بلندقامت با ردایی ساده پرخاش می‌کند و او دست بر سینه خم شده است
-scene: In a tight lane between mud-brick walls a barefoot beggar in rags sits holding his foot and scolds a tall man. The man, Umar, wears a plain patched cloak and white turban, is seen from behind and bows with a hand on his breast, while people in the lane stand still in fright.
 In a narrow place Umar stepped on a beggar’s foot. The poor man did not know who he was. A person in pain cannot tell an enemy from a friend.
 “Are you blind?” he shouted angrily. “I am not blind,” said Umar, the just ruler. “But I made a mistake. I did not know. Forgive me.”
 How fair the great men of the faith were, says Saadi, that they behaved like this to people below them! Tomorrow the humble will be proud, and the proud will hang their heads in shame.
@@ -2388,7 +2316,6 @@ fa.blurb: مردی مهربان می‌میرد و کسی در خواب از ا�
 fa.advice: هر که بر مردم آسان بگیرد، بر او آسان می‌گیرند.
 fa.today: امروز بر کسی که اشتباهی کرده یا دیر جواب داده آسان بگیر.
 fa.alt: مردی خفته در خواب مردی خندان را می‌بیند که در باغی پر از گل سرخ کنار بلبلی ایستاده است
-scene: In the lower half a man sleeps on a rug beneath a night-blue window. Above him, in a curl of cloud, the dead friend stands laughing in a garden of red roses, dressed in light green, with a nightingale on a branch beside him.
 There was a man of good deeds and good temper, who had a kind word even for bad people.
 When he died, somebody saw him in a dream. “Tell me,” he asked, “what happened to you?”
 The man’s mouth opened in a smile like a rose, and he spoke in a voice as sweet as a nightingale’s. “They were not very hard on me,” he said, “because I was never hard on anyone.”
@@ -2412,7 +2339,6 @@ fa.blurb: مردم از ذوالنون می‌خواهند برای باران �
 fa.advice: پیش از آن که گناه را گردن دیگران بیندازی، به خودت نگاه کن. نیکان هیچ‌کس را از خودشان بدتر نمی‌دیدند.
 fa.today: امروز اگر کاری خراب شد، اول بپرس سهم خودت در آن چه بود.
 fa.alt: پیرمردی عصا به دست در راه بیابان دور می‌شود و پشت سرش ابرهای سیاه باران بر زمین خشک مصر جمع می‌شوند
-scene: Old Dhu’l-Nun in a pale dervish robe walks away with a staff on a desert road toward the hills of Midian. Behind him lie the cracked fields and palm trees of Egypt by a shrunken Nile, where people raise their hands as the first black clouds roll in.
 One year the Nile gave Egypt no water. Crowds of people went up into the hills and begged for rain. They wept until their tears ran like a stream, but the sky did not weep.
 Someone brought the news to Dhu’l-Nun. “The people are in great distress,” he said. “Pray for them. The word of a man whom God loves is not refused.” But Dhu’l-Nun fled to Midian. Not long after that, the rain poured down.
 After twenty days the news reached Midian that the black clouds had wept over Egypt. The old man set out for home at once, now that the spring floods had filled the pools.
@@ -2440,7 +2366,6 @@ fa.blurb: سعدی نیرومندترین جنگاوری را که می‌شنا
 fa.advice: زور و دلیری به‌تنهایی پیروز نمی‌شود. وقتی بخت روی برگرداند، نیرومندترین آدم هم حریفش نیست و فهمیدن این ننگ نیست.
 fa.today: یک چیز را که از دست تو برنمی‌آید نام ببر و امروز با آن نجنگ.
 fa.alt: مردی خمیده با موی سپید سر بر زانو نشسته است، کمان و کلاهخودش بر دیوار آویخته و سعدی با او سخن می‌گوید
-scene: In a plain room in Isfahan a once mighty warrior, bent and snow-haired in a faded red coat, sits with his head near his knees. His unstrung bow, quiver and steel helmet hang on the wall, and Saadi in a traveller’s cloak kneels before him with a sorrowful face.
 In Isfahan Saadi had a friend who was a fighter, bold and daring. His hand and his dagger were always red. He never went a day without his quiver. He was as strong as a bull, and lions were in fear of him. He could seize a man by the belt and lift him, and if the man had been a mountain he would have torn it from its place. When his axe hit a man in armour, it went through him and struck the saddle. In courage and in kindness he had no equal, and he liked Saadi’s company so much that he hardly let him go.
 Then fate took Saadi from there to Syria, and he stayed a good while, in joy and trouble. At last he longed for home, and his road led through Iraq again. One night he thought of that friend whose bread and salt he had eaten, and he went to Isfahan to find him.
 The young man had grown old. His body, once straight as an arrow, was bent like a bow, and his rosy face was yellow. His head was a mountain under snow. “Lion-catcher,” said Saadi, “what has worn you down like an old fox?”
@@ -2468,7 +2393,6 @@ fa.blurb: تیراندازی که تیرش از پیل می‌گذرد با جو
 fa.advice: هنر ما تا جایی کارگر است که قضا بخواهد. وقتی اجل برسد زره سودی ندارد و تا نرسیده پیراهنی بس است.
 fa.today: امروز کارت را هر چه بهتر انجام بده و بعد دلت را از نتیجه‌اش آسوده کن.
 fa.alt: جوانی با جامهٔ نمدی خاکستری که پر از تیر است تیراندازی آهن‌پوش را با کمند از پا می‌اندازد
-scene: On a stony field near Ardabil a young warrior in a thick grey felt coat bristling with arrows throws a rawhide lasso around an archer in shining steel. The archer’s bow falls from his hand, his quiver is empty, and tents stand in the distance.
 In Ardabil there was a man with an iron fist, who could shoot an arrow right through an elephant. A young man dressed in felt came to fight him. He was a fierce warrior, eager for battle like Bahram Gur, with a rawhide lasso on his shoulder.
 When the archer saw the ragged felt, he strung his bow and drew the string to his ear. He hit him with fifty arrows, and not one of them went through the felt.
 Then the young man came on like the hero Sam, caught him in his lasso and dragged him off to the camp. There he tied the archer’s hands to his neck, like a murderer’s.
@@ -2496,7 +2420,6 @@ fa.blurb: پزشکی می‌گوید کُرد بیمار تا صبح زنده ن
 fa.advice: ساعت مرگ را هیچ‌کس نمی‌داند، نه مرگ دیگری را و نه مرگ خودش را. دانا هم نباید چنان حرف بزند که انگار می‌داند.
 fa.today: امروز پیش از گفتن «مطمئنم» از خودت بپرس از کجا می‌دانی.
 fa.alt: مردی روستایی کنار کاسه‌ای برگ مو روی حصیر پهلویش را گرفته است و پزشکی با دستار بزرگ سر تکان می‌دهد
-scene: At night in a village house a sturdy Kurd in wide trousers and a sash lies on a mat holding his side, an almost empty bowl of vine leaves beside him. A learned doctor in a large white turban sits by the lamp, one finger raised, shaking his head.
 One night a Kurd could not sleep because of a pain in his side. There was a doctor in that place, and he said: “The way this man eats vine leaves, I shall be surprised if he lives until morning. A Tatar’s arrow in the chest is better than a heavy meal that does not agree with you. If one bite gets twisted in the gut, a fool’s whole life comes to nothing.”
 As fate would have it, the doctor died that night. That was forty years ago, and the Kurd is still alive.
 شبی مردی کُرد از درد پهلو خوابش نبرد. پزشکی در آن‌جا بود و گفت: «این‌طور که او برگ مو می‌خورد، تعجب می‌کنم اگر شب را به صبح برساند. پیکان تیر تاتار در سینه بهتر است از سنگینی غذای ناسازگار. اگر یک لقمه در روده بپیچد، همهٔ عمر نادان به باد می‌رود.»
@@ -2518,7 +2441,6 @@ fa.blurb: مردی روستایی سر خر مرده‌اش را در باغ م�
 fa.advice: از چیزی که نتوانست به خودش کمک کند کمک نخواه. طبیب هم روزی خودش از بیماری می‌میرد.
 fa.today: یکی از کارهایی را که برای خوش‌یمنی می‌کنی پیدا کن و صادقانه بپرس اثری هم دارد یا نه.
 fa.alt: پیرمردی رهگذر می‌خندد و به جمجمهٔ خری بر چوب تاک اشاره می‌کند و نگهبان کشتزار به آن نگاه می‌کند
-scene: In a sunny vineyard a bleached donkey’s skull sits on a pole above the vines. An old traveller with a staff and white beard laughs and points up at it, and the young field keeper in a short blue tunic scratches his head.
 A villager’s donkey died. He set up its head on a vine in his garden, to keep off the evil eye.
 An old man who had seen the world came past. He laughed and said to the keeper of the field: “My dear boy, do not think this donkey will protect the crops from the evil eye. It could not even keep the stick off its own head and ears, until it died, weak and covered with sores.”
 How can a doctor take away another’s pain, Saadi asks, when the poor man will die of an illness himself?
@@ -2542,7 +2464,6 @@ fa.blurb: بینوایی تنها سکهٔ زرش را گم می‌کند و ه�
 fa.advice: همه‌چیز به کسی نمی‌رسد که بیشتر می‌کوشد. بسیاری از بخت ما کار خودمان نیست، پس نه به آن بنازیم و نه نومید شویم.
 fa.today: به چیز خوبی فکر کن که بی آن که دنبالش بگردی به تو رسید.
 fa.alt: بینوایی سر به زیر دور می‌شود و پشت سرش مرد دیگری خم شده و سکه‌ای درخشان از راه برمی‌دارد
-scene: On a dusty road outside a town gate a poor man in a torn brown coat walks off with drooping shoulders. A few steps behind him a passer-by in a blue robe bends down in surprise to a single gold coin gleaming in the dust.
 A poor man dropped a dinar. He searched for it a long time, and in the end he gave up hope and went away.
 Then somebody else came by and found it, without having looked for anything.
 Good and bad luck were written for us before we were born, says Saadi. Many a clever man died in misery, and many a helpless one came through safe and sound.
@@ -2566,7 +2487,6 @@ fa.blurb: پیری پسرش را با چوب می‌زند و پسر می‌پر
 fa.advice: شکایتت را پیش خدا ببر، نه این که از خدا شکایت کنی. و کسی که پناه آخر دیگری است، پیش از بلند کردن دستش به این فکر کند.
 fa.today: فکر کن چه کسی به تو پناه می‌آورد و امروز با او نرم‌تر باش.
 fa.alt: پدری پیر چوبی را بالا برده است و پسرش پیش او زانو زده و با دست‌های گشوده سخن می‌گوید
-scene: In a house courtyard an angry white-bearded father in a dark robe holds a stick in the air. His grown son in a light yellow tunic kneels before him with open hands and looks up, and the father’s arm has stopped halfway.
 An old man was beating his son with a stick. “Father,” said the son, “do not hit me. I have done nothing wrong.”
 “When other people are unjust to me, I can come and weep to you. But when you are unjust to me yourself, what is left for me to do?”
 So it is with God, Saadi says. Cry out to the Judge, if you have sense, but do not cry out against him.
@@ -2590,7 +2510,6 @@ fa.blurb: مردی تهیدست به خانه می‌آید و زنش می‌پ�
 fa.advice: هیچ‌کس خوش‌بخت بودن را خودش انتخاب نمی‌کند. سرزنش کردن آدم‌ها برای قسمتی که خودشان برنگزیده‌اند انصاف نیست.
 fa.today: در خانه از کسی برای چیزی که ربطی به پول ندارد تعریف کن.
 fa.alt: مردی لاغر با جامهٔ پشمی دست خالی پیش زن خشمگینش ایستاده است و از پنجره همسایهٔ توانگر دیده می‌شود که زر پیمانه می‌کند
-scene: In a bare room at nightfall a thin man in a woollen cloak shows his empty palms to his wife, who scolds him with one hand on her hip. Through the window the bright house next door is seen, where the rich Bakhtiyar scoops gold from a measure like wheat.
 There was a man born under a lucky star, and his name was Bakhtiyar, the friend of fortune. He was powerful and rich, and he measured his gold in bushels like wheat. His house stood in the street of the poor. When a poor man sees a rich one living in comfort, his own need burns him all the more.
 One night a poor man of that street came home with empty hands, and his wife began to quarrel. “Nobody is as unlucky and as poor as you!” she cried. “You are like a red wasp. You have nothing but a sting. Learn from the neighbours how to be a man! After all, I am not a whore to be had for nothing. Other people have gold and silver, land and goods. Why are you not lucky like them?”
 The man had a clear heart and wore the wool of a dervish. A cry came from his empty belly, as from a drum. “I have no power over anything,” he said. “Do not twist the hand of fate. Nobody gave me the choice to make myself a Bakhtiyar.”
@@ -2614,7 +2533,6 @@ fa.blurb: درویشی پیر در کیش به همسرش می‌گوید درب
 fa.advice: بعضی چیزها را می‌شود پاک و درست کرد و بعضی همان‌اند که هستند. سعدی می‌گوید در برابر آن‌چه عوض نمی‌شود سپری جز رضا نیست.
 fa.today: امروز در آینه نگاه کن و یک چیز را همان‌طور که هست بپذیر.
 fa.alt: درویشی پیر روی حصیر نشسته و با همسرش سخن می‌گوید که آینه‌ای گرد و جعبهٔ کوچک سرخاب در دست دارد؛ دریا پشت سرشان پیداست
-scene: In a poor hut on the island of Kish, open to the blue sea, an elderly wife in a red headscarf holds a round mirror and a little box of rouge. Her old husband in a patched cloak sits opposite on a mat and lifts his hand in advice.
 On the island of Kish an old dervish said to his wife, who was ugly: “Since the hand of fate has made your face ugly, do not plaster rouge on it.”
 Saadi calls this well said, and he goes on in the same way. Who can get good fortune by force? Who can make a blind eye see with eye paint? Dogs do not learn to sew. All the philosophers of Greece and Rome cannot make honey from a bitter thorn tree.
 Try as you like, he says, no rose grows on a willow branch, and a black man does not come white out of the bath. What fate has shot off, nobody turns back.
@@ -2665,7 +2583,6 @@ fa.blurb: شاگرد حریربافی سیمرغ و پیل و زرافه می‌
 fa.advice: سعدی پشت هر چه بر ما می‌گذرد دست خدا را می‌بیند. پس خودت را در سرزنش این و آن گم نکن.
 fa.today: امروز اگر از کارت تعریف کردند، نام کسی را ببر که آن را به تو یاد داده است.
 fa.alt: بافنده‌ای جوان پشت دستگاهی بلند نشسته و پارچهٔ حریری با نقش سیمرغ و پیل و زرافه می‌بافد و استاد نقشه را بالای سرش گرفته است
-scene: In a workshop hung with coloured silks a young apprentice sits at a tall draw loom. On the cloth a golden phoenix, an elephant and a giraffe are taking shape, and the old master sits high on top of the loom and guides the pattern threads.
 A silk weaver’s apprentice had woven a phoenix, an elephant and a giraffe into his cloth. And how well he spoke about it! “No picture comes from my hand,” he said, “unless the master has first tied the pattern up above.”
 It is the same with your life, says Saadi. Whether it looks good or bad, the hand of fate has drawn it. When you say “Zayd hurt me” or “Amr wounded me,” there is a hidden kind of idol worship in it. If God gives you eyes, you will no longer see Zayd and Amr at all.
 And if a servant of God keeps silent, Saadi does not think that God will strike out his daily bread. May he who made the world open the door for you, for if he locks it, who can unlock it?
@@ -2689,7 +2606,6 @@ fa.blurb: شتربچه‌ای خسته از مادرش می‌خواهد کمی 
 fa.advice: همه چیز به دست ما نیست. سعدی می‌گوید چشم به دست مردم نداشته باش و تنها به خدا امید ببند.
 fa.today: امروز یک چیز را که نمی‌توانی عوض کنی نام ببر و دست از کشمکش با آن بردار.
 fa.alt: شتربچه‌ای در کاروانی دراز میان بیابان به مادر بارکشش نگاه می‌کند
-scene: A long caravan of loaded camels winds through golden hills under a lapis sky. In front a tired young camel lifts its head to its mother, who carries red carpets and chests and is led by a rein in the hand of a camel driver.
 A young camel said to its mother: “We have walked such a long way. Lie down and sleep a little!”
 “If the rein were in my own hand,” said the mother, “nobody would ever see me carrying loads in this line.”
 Fate takes the ship where it wishes, Saadi says, even if the captain tears his clothes. Do not keep your eyes on other people’s hands. God alone is the giver.
@@ -2713,7 +2629,6 @@ fa.blurb: بر سر کودکی روزه‌دار بادام و زر می‌ری�
 fa.advice: کار نیکی که تنها برای دیده شدن باشد ارزشی ندارد. کودک از گرسنگی پنهان کرد، اما بزرگسالی که برای مردم نماز می‌خواند باید بهتر بداند.
 fa.today: امروز کار نیکی بکن و نگذار هیچ‌کس بفهمد.
 fa.alt: پسربچه‌ای پشت پرده پنهانی نان می‌خورد و در اتاق کناری پدر و مادرش کنار ظرفی از بادام و سکهٔ زر سربلند نشسته‌اند
-scene: In a house with flowered curtains a small boy in a festive green coat crouches behind a hanging and bites into a piece of bread, glancing over his shoulder. On the other side his proud father and mother sit with relatives by a dish of almonds and gold coins.
 A child who was still too young for it kept the fast. With a hundred pains he held out until the late morning.
 The servant did not take him to school that day, for people thought it a great thing that so small a child should worship so well. His father kissed his eyes and his mother kissed his head, and they poured almonds and gold over him.
 When half the day was gone, the fire in his stomach began to burn. “If I eat a few bites,” he said to himself, “how will Father or Mother know what is hidden?” It was his parents he had been thinking of, and the family. So he ate in secret and went on fasting in public.
@@ -2739,7 +2654,6 @@ fa.blurb: پسری پدر مرده‌اش را در خواب می‌بیند و 
 fa.advice: آدم نیکِ ساده بهتر از خوش‌نامی است که درونش خراب باشد. مهم آن است که در انبان چیست و مردم آن را نمی‌بینند.
 fa.today: یک کار امروزت را چنان انجام بده که انگار کسی نگاهت می‌کند.
 fa.alt: پسری خفته پدرش را در خواب می‌بیند که از نردبانی به سوی شعله‌های سرخ تیره فرو می‌افتد
-scene: A young man sleeps on a rug in a night-blue room. In a swirling dream cloud above him his father, in the white turban and long robe of a pious man, falls head first from a wooden ladder toward stylised red and gold flames.
 A man who did black deeds fell off a ladder and died on the spot. His son wept for a few days, and then he sat with his friends again.
 One night he saw his father in a dream. “How did you get through it all,” he asked, “the rising of the dead and the questions?” “My son,” said the father, “do not tell me such stories. I fell from the ladder straight into hell.”
 Saadi says that he likes a robber in the night better than a sinner in the shirt of a saint. If you wear yourself out at people’s doors, why should God pay you on the last day? If you work in Zayd’s house, do not ask Amr for your wages. Such a man is like the ox at the oil press with its eyes bound. It walks until night, and at night it stands where it began. If you turn your back on the prayer niche, the whole street calls you an unbeliever. But you have your back to it even in prayer when your heart is not turned to God.
@@ -2767,7 +2681,6 @@ fa.blurb: سعدی از یک حاجی هدیه‌ای زیبا می‌گیرد،
 fa.advice: کسی که به اندک خود خرسند است ناچار نیست برای هدیه‌ای توهین بشنود. طمع را که کنار بگذاری، خودت پادشاهی.
 fa.today: امروز به چیزی که نیازی به آن نداری مؤدبانه نه بگو.
 fa.alt: سعدی شانه‌ای از عاج را روی فرش پیش حاجی خوش‌جامه‌ای می‌اندازد که جا خورده است
-scene: On a patterned carpet in a garden pavilion Saadi, in a simple blue robe and white turban, tosses a carved ivory comb down in front of a well-dressed pilgrim. The pilgrim, in a gold-trimmed cloak, draws back in embarrassment.
 A pilgrim once gave Saadi a comb of ivory. God bless the pilgrims for their good manners!
 Then Saadi heard that this man, who bore him some grudge, had once called him a dog. He threw the comb down. “I do not need this bone,” he said. “Do not call me a dog again.”
 Be content with little, he tells himself, and you will see that sultan and beggar are the same. But if you worship yourself, then make your belly into a drum and pray at every man’s door.
@@ -2791,7 +2704,6 @@ fa.blurb: مردی طمعکار پیش شاه به خاک می‌افتد و پ�
 fa.advice: طمع ما را به هر سو خم می‌کند. کسی که قانع است سربلند می‌ماند.
 fa.today: ببین کجا بیش از آن‌چه در دل داری خوش‌رویی می‌کنی، چون به چیزی امید بسته‌ای.
 fa.alt: مردی زردپوش جلوی پادشاهی سرخ‌پوش به خاک افتاده و دامن او را می‌بوسد و خدمتکاران، سربازان و شترها منتظرند.
-scene: In the early light of a blue and gold palace a man in a showy robe lies with his forehead on the ground before the Khwarazmshah on his throne. His son in a plain tunic stands beside him and points the other way with a puzzled face.
 Early one morning a very greedy man went to the king of Khwarazm. When he saw him, he bent double and stood up straight, and then he rubbed his face in the dust and rose again.
 “Dear father,” said his son, “I have a hard question for you. Did you not tell me that we face Hijaz when we pray? Then why did you pray in this direction today?”
 Do not obey your greedy self, says Saadi, for every hour it turns to a new place. Greed pours a man’s honour away. If you can drink your fill from the stream, why spill your good name for a little ice? Roll up the scroll of greed, and you need not sign yourself “your slave and servant” to anyone.
@@ -2815,7 +2727,6 @@ fa.blurb: به بیماری تب‌دار می‌گویند از چه کسی ش�
 fa.advice: پی هر چه دلت می‌خواهد ندو. تنگی شکم آسان‌تر از تنگی دل است.
 fa.today: امروز یکی از هوس‌هایت را بی‌پاسخ بگذار تا ببینی که می‌توانی.
 fa.alt: مرد پارسایی بر بالش تکیه داده و دراز کشیده است و همراهی از او پرستاری می‌کند
-scene: A pale holy man lies propped on cushions under a quilt and lifts his hand to say no. A friend kneeling beside him points out through the open door to a rich house, where a frowning man in a proud turban guards a dish of sugar.
 A holy man had a fever. “Ask So-and-so for some sugar,” someone said to him.
 “My son,” he answered, “I would rather taste the bitterness of death than bear his sour face.”
 Do not run after everything your heart wants, says Saadi. Feeding the body wears down the light of the soul. If you eat whatever you like, whenever you like, the days without food will be a disaster. A glutton carries the weight of his belly, and when he finds nothing he carries the weight of his grief. “I would rather have a tight stomach,” he says, “than a tight heart.”
@@ -2839,7 +2750,6 @@ fa.blurb: سعدی با چند همراه از کنار نخلستانی می‌
 fa.advice: شکم‌پرستی گاهی گران‌تر از آن تمام می‌شود که می‌ارزد. بندهٔ شکم آزاد نیست.
 fa.today: امروز وقتی هنوز غذا به دهانت مزه می‌دهد دست از خوردن بکش.
 fa.alt: درویشان زیر نخل‌های بلند گرد مردی افتاده ایستاده‌اند، کدخدا از آنان می‌پرسد و سعدی شاخه را نشان می‌دهد
-scene: At the edge of a date grove near Basra a stout man in a patched cloak lies still at the foot of a tall palm, dates scattered around him. Saadi and a few dervishes stand by, and Saadi points up to the broken frond as the angry village headman with a staff questions him.
 “Do you know what wonder I brought back from Basra?” asks Saadi. “A story sweeter than fresh dates.”
 A few of us, he tells, were passing a date grove in the cloaks of honest dervishes. One of us had a storehouse for a stomach, and his gluttony had made him a poor sight. The wretch tied up his belt, climbed a tree, and fell down hard on his neck.
 Not every time can you eat dates and carry some away. The luckless sack of a man had eaten his fill, and he died. The village headman came. “Who killed this man?” he asked. “Do not shout at us,” I said. “His own belly pulled him off the branch.”
@@ -2865,7 +2775,6 @@ fa.blurb: صوفی‌ای دو سکه‌اش را خرج دو خوشی می‌ک
 fa.advice: لذت در پی نیاز راستین می‌آید. کسی که بی‌گرسنگی بخورد و بی‌میل شهوت خود را برانگیزد، تنها به خودش زیان می‌زند.
 fa.today: امروز تا راستی گرسنه نشده‌ای چیزی نخور.
 fa.alt: صوفی‌ای با خرقهٔ وصله‌دار کنار ظرفی خالی نشسته و کیسهٔ خالی پولش را به دوستش نشان می‌دهد
-scene: In a dervish house in the evening a Sufi in a patched blue cloak sits with a rueful face beside an empty dish and turns his little purse inside out. His friend, an older man in brown, leans toward him to ask a quiet question.
 A Sufi was the slave of his belly and of his lust, and he spent two dinars on the two of them.
 “What did you do with both your coins?” a friend asked him in private. “With one,” he said, “I bought myself pleasure in bed. With the other I spread a table for my belly. It was low of me, and stupid. The belly is still not full, and the desire is still not gone.”
 Food tastes good, plain or fine, when it has been long in coming, says Saadi. Go to bed when sleep overcomes you. Speak when there is room for it. Do not go to your wife beyond measure, for you are not mad enough to turn a sword on yourself. To stir up desire when you feel none is to shed your own blood gladly.
@@ -2889,7 +2798,6 @@ fa.blurb: نیشکرفروشی به مردی پارسا پیشنهادی دوس�
 fa.advice: چیزی که نسیه بخری، وقتی طلبکار بیاید شیرینی‌اش می‌رود. از چیزی گذشتن آسان‌تر از بدهکار بودن است.
 fa.today: امروز از خرید چیزی که باید بعداً پولش را بدهی بگذر.
 fa.alt: فروشنده‌ای با طبق نیشکر پیش پیرمردی در گوشهٔ ده خم شده است و پیر با لبخند دستش را به نشانهٔ نه بالا می‌آورد
-scene: At the corner of a mud-brick village an old holy man sits on a small mat under a mulberry tree and smilingly raises his palm. A seller in a striped coat bends toward him with a round tray of green and purple sugar cane.
 A man had sugar cane on a tray and went left and right in search of buyers. In a corner of the village he said to a holy man: “Take some, and pay me when you have the money.”
 The wise man gave him an answer that one should write on one’s eyes. “You may have no patience with me,” he said, “but I can be patient without sugar cane.”
 مردی نیشکر بر طبق داشت و چپ و راست در پی مشتری می‌گشت. در گوشهٔ ده به صاحبدلی گفت: «بگیر و هر وقت دستت رسید پولش را بده.»
@@ -2911,7 +2819,6 @@ fa.blurb: به مردی روشن‌دل حریری گران‌بها می‌بخ
 fa.advice: از هدیه شاد باش، اما آزادی‌ات را به آن نفروش. چیز سادهٔ خودت تو را آزاد می‌گذارد.
 fa.today: امروز یکی از چیزهای کهنهٔ خودت را بپوش یا به کار ببر و از این که مال خودت است لذت ببر.
 fa.alt: درویشی با خرقهٔ وصله‌دار لبخندزنان بر دست پیکی خم شده است که حریری تاشده و درخشان را پیش آورده است
-scene: Before a dervish’s simple cell a court messenger in a Central Asian robe and fur-edged hat holds out a folded length of crimson and gold silk. The old dervish in a patched cloak bows with a beaming face to kiss his hand, and does not take off his own cloak.
 The prince of Khotan gave a length of silk to a man whose heart was full of light.
 He opened with joy like a laughing rose petal. He did not put it on. He kissed the hand and said: “How beautiful is the prince’s gift! And more beautiful still is my own old cloak.”
 امیر ختن به مردی روشن‌ضمیر طاقه‌ای حریر داد.
@@ -2933,7 +2840,6 @@ fa.blurb: به بینوایی می‌گویند خجالت را کنار بگذ�
 fa.advice: نان ساده‌ای که خودت به دست آورده‌ای از سفرهٔ رنگین دیگران خوش‌تر است. طمع سزایش را با خودش می‌آورد.
 fa.today: امروز غذایی ساده برای خودت آماده کن و آهسته بخور.
 fa.alt: جلوی در خانه‌ای اعیانی، دربان چوبش را بر سر مردی بلند کرده است و در حیاط آشپزها غذا می‌پزند و خدمتکارها ظرف‌های پر می‌آورند.
-scene: In a bare little house a man in a torn coat sits on a mat with his arm in a sling and tears on his cheeks. Before him on a cloth lie a round barley loaf and two onions, and through the door the crowded public feast can be seen far away.
 A poor man had nothing to eat with his bread but onions. He had none of the good things that others had.
 “You wretch,” said a silly fellow, “go and get something cooked from the open table! Ask, sir, and be afraid of nobody. The shy ones go without their share.”
 So he tied up his coat, rolled up his sleeves and reached out quickly. They tore his coat and broke his arm.
@@ -2984,7 +2890,6 @@ fa.blurb: کودکی نخستین دندانش را درمی‌آورد و پد�
 fa.advice: نگذار ترس فردا تو را بخورد. کسی که قانع است از پادشاه ناخرسند آسوده‌تر می‌خوابد.
 fa.today: یکی از نگرانی‌های فردا را روی کاغذ بنویس و کاغذ را تا فردا کنار بگذار.
 fa.alt: پدری سرش را در دست گرفته و نشسته است و همسرش خندان کودک را با نخستین دندانش به او نشان می‌دهد
-scene: In a humble lamp-lit room a father in a patched brown coat sits with his head in his hands. His wife in a red dress and white headscarf stands upright beside him, holding a laughing baby and pointing to its first tooth.
 A baby had cut its first teeth, and the father sank deep in thought. “Where shall I get bread and food for it?” he said. “And it would not be right to leave it.”
 See how bravely his wife answered him. “Do not let the devil scare you to death,” she said. “He who gives teeth gives bread too. God is strong enough to send us our food, so do not burn yourself up. A man who buys a slave feeds him. How much more will he who created the slave! You do not trust your maker as much as a slave trusts his master.”
 You have heard, Saadi says, that in old times stones turned to silver in the hands of holy men. Do not think it is nonsense. Once you are content, silver and stone are the same to you. To a baby, too, a handful of gold is no more than a handful of dust.
@@ -3012,7 +2917,6 @@ fa.blurb: نیکمردی که دستش می‌رسد بهتر بسازد، بر�
 fa.advice: ما در این جهان رهگذریم. عمرت را خرج خانه‌ای نکن که باید بگذاری و بروی.
 fa.today: یکی از چیزهایی را که در خانه تنها جا گرفته به کسی ببخش.
 fa.alt: مردی خندان در درگاه خانه‌ای کوچک، درست به بلندی قد خودش، ایستاده است و همسایه‌ای عمارت‌های بلند پشت سر را نشان می‌دهد
-scene: Beside a road a cheerful old man in a white turban stands in the door of a tiny mud-brick house whose roof is level with his head. A well-dressed neighbour points to tall tiled domes in the background, and a caravan of camels passes by.
 A good man with a wise heart built himself a house no higher than his own body.
 “I know that you have the means,” someone said to him. “You could build a better house than this.” “Enough!” he said. “What should I do with a high dome? This will do for a thing that I have to leave behind.”
 Do not build in the path of the flood, says Saadi. Nobody ever finished that building.
@@ -3036,7 +2940,6 @@ fa.blurb: پادشاهی بی‌وارث هنگام مرگ کشورش را به 
 fa.advice: قدرت از دور شیرین است و آرامش آدم را می‌برد. نیم نانی و خوابی آسوده خودش گنج است.
 fa.today: امروز کاری یا مقامی را که تنها آرامشت را می‌گیرد نپذیر.
 fa.alt: شیخی ریش‌دار با زره بر باروی قلعه‌ای در محاصره زیر باران تیر ایستاده است و نامه‌ای به پیکی می‌دهد
-scene: On the battlements of a besieged fortress the old sheikh, a coat of mail over his dervish robe and a crown on his turban, hands a folded letter to a messenger. Arrows and stones fly up from the tents and banners of the armies that ring the walls.
 The sun of a mighty king was going down behind the mountain. He had nobody to follow him, and so he left the country to a sheikh who lived there.
 When the hermit heard the drum of power, he found no more joy in his quiet corner. He led armies left and right, and the hearts of brave men began to fear him. His arm became so strong and his claws so sharp that he looked for war with warriors.
 He killed many of a scattered people. The rest came together, of one mind and back to back, and they shut him up so tightly in his fortress that he could do nothing against the rain of arrows and stones.
@@ -3087,7 +2990,6 @@ fa.blurb: مردم از دور و نزدیک گرد مردی می‌آیند ک�
 fa.advice: خاموشی برای دانا وقار است و برای نادان پرده. سخنی را که نگفته‌ای همیشه می‌توانی بعد بگویی.
 fa.today: امروز در یک گفت‌وگو آن حرف زیرکانه‌ای را که می‌خواستی بزنی نگه دار.
 fa.alt: مردی با جامهٔ کهنه با قلم نی بر طاق مسجدی می‌نویسد و کولهٔ سفرش کنار پایش است
-scene: Under the striped arch of an Egyptian mosque a man in a worn but clean robe writes on the wall with a reed pen, his face full of shame. A travelling bundle and staff lie at his feet, and a few former admirers walk away in the background.
 There was a pleasant man in ragged clothes in Egypt, who for some time did not say a word. Wise people from near and far gathered around him, like moths looking for light.
 One night he thought: “A man is hidden under his tongue. If I keep my head down like this, how will people know that I am learned?”
 So he spoke. And friend and enemy found out that the most ignorant man in Egypt was he. The company broke up and his affairs went badly. He left on a journey, and on the arch of the mosque he wrote: “If I had seen myself in a mirror, I would not have been so foolish as to tear my veil. I showed my ugly face because I thought that it was handsome.”
@@ -3115,7 +3017,6 @@ fa.blurb: مردی در دعوا حرف زشتی می‌زند و آخر پیر�
 fa.advice: یک حرف زشت ممکن است گران تمام شود. لازم هم نیست از خودت تعریف کنی، که ارزش راستین خودش پیداست.
 fa.today: امروز یک جمله را که در تعریف از خودت است نگو.
 fa.alt: مردی با پیراهن دریده گریان بر زمین نشسته است و پیری بوتهٔ گل سرخی با غنچه‌های بسته و گل‌های باز را نشان می‌دهد
-scene: By a garden wall a dishevelled man sits weeping on the ground, his collar and shirt ripped open over a plain undershirt. A calm white-bearded man leans on a staff and points to a rose bush, where closed buds stand beside wide open flowers, as the quarrelling men walk away.
 In a quarrel a man said something ugly. They seized him by the collar and tore his clothes.
 Beaten and half naked, he sat there and cried. A man who knew the world said to him: “You are too full of yourself. If you had kept your mouth shut like a bud, your shirt would not be torn open like a rose.”
 Only a confused person chatters wildly, says Saadi. He is like a lute, hollow and full of boasting. The tongue is a fire, but you can put it out in a moment with a little water. If a man has a skill, the skill will speak, not the man. Why swear that your gold is pure? The touchstone will tell.
@@ -3141,7 +3042,6 @@ fa.blurb: عضد برای شفای پسرش همهٔ پرندگان خوش‌آ�
 fa.advice: سخنی که می‌گوییم ما را گرفتار می‌کند. تا خاموشی، کسی از تو دلیل نمی‌خواهد.
 fa.today: امروز پیش از آن که نظری بدهی، از خودت بپرس می‌توانی ثابتش کنی یا نه.
 fa.alt: شاهزاده‌ای جوان و رنگ‌پریده خندان زیر طاق کاخ ایستاده است؛ بلبلی در قفس می‌خواند و قفس‌های شکسته و خالی پایین افتاده‌اند
-scene: At daybreak in a palace garden a pale young prince in a light blue robe stands laughing under a tiled arch. One nightingale sings in a hanging gilded cage, while broken empty cages lie among the flowers and the last freed birds fly off over the cypresses.
 King Azud’s son was very ill, and the father could find no peace.
 “Set the wild birds free from their cages,” a holy man advised him. So the cages of the morning singers were broken open. Who stays in prison when the prison is broken? But the king kept one famous nightingale with a beautiful voice on the arch of the garden house.
 At daybreak the son hurried to the garden and found no bird there but that one. He laughed. “Sweet-voiced nightingale,” he said, “your own talking has kept you in the cage.”
@@ -3167,7 +3067,6 @@ fa.blurb: مریدی در بزم ترکان مست سازهای مطرب را م
 fa.advice: کسی که با مستان زورمند درمی‌افتد خودش کتک می‌خورد. جایی که اعتراض جز زیان چیزی ندارد، سرت را پایین بینداز.
 fa.today: امروز از کنار دعوایی که حل کردنش کار تو نیست بگذر.
 fa.alt: در بزمی، درویشی کنار چنگی شکسته و دفی پاره ایستاده است؛ خدمتکاران خشمگین او را گرفته‌اند و مطرب دست‌هایش را بالا برده است
-scene: In a lamplit pavilion with wine jugs and carpets a young dervish in a patched cloak stands over a snapped harp and a torn tambourine. Two servants in Turkish caps grip him by the arms and hair, drunken lords rise from their cushions, and the musician throws up his hands.
 At a feast of drunken Turks a disciple broke the musician’s tambourine and harp.
 At once the servants pulled him by the hair like the strings of a harp, and beat him in the face like a tambourine.
 The blows and slaps hurt so much that he did not sleep that night. The next day his old master taught him: “If you do not want a face as sore as a tambourine, brother, hang your head like a harp.”
@@ -3191,7 +3090,6 @@ fa.blurb: دو نفر می‌بینند که کفش و سنگ در هوا می�
 fa.advice: خودت را به دعوایی که به تو ربطی ندارد نکشان و دربارهٔ همه داوری نکن. چشم و گوش و هوش برای آن است که راه خودت را بیابی.
 fa.today: امروز یک ساعت دربارهٔ هیچ‌کس داوری نکن.
 fa.alt: در کوچه‌ای پر از گرد و خاک کفش و سنگ در هوا می‌پرد، مردی از گوشه‌ای دور می‌شود و دیگری در میان دعوا سرش را گرفته است
-scene: In a dusty bazaar street a brawl swirls, with sandals and stones flying through the air above the turbans. At the left a man in blue calmly turns the corner and leaves, and in the middle another man in orange holds his head with both hands.
 Two men saw dust and uproar and a fight, with sandals scattered about and stones flying.
 One saw the trouble and went around it. The other stepped in between and got his head broken.
 You were given eyes and ears in your head, says Saadi, a mouth to speak with, and a heart to think with. They are there so that you can tell uphill from downhill, and not so that you can say: “This one is short and that one is long.”
@@ -3215,7 +3113,6 @@ fa.blurb: مردی خبر مستی یک صوفی را برای پیرش می‌�
 fa.advice: آبروی دوستت را پیش مردم نبر. اگر ببری، روزی نوبت آبروی خودت می‌رسد.
 fa.today: اگر امروز لغزشی از کسی دیدی، بی‌صدا کمکش کن و به هیچ‌کس نگو.
 fa.alt: مردی خمیده با خرقهٔ وصله‌دار صوفیِ خفته‌ای را بر پشت از میان بازار می‌برد و مردم آن دو را با انگشت نشان می‌دهند
-scene: In a crowded bazaar street a young dervish in a patched blue cloak, his face red with shame, carries a sleeping drunken Sufi on his back. Shopkeepers and passers-by in bright turbans point and laugh.
 Someone sat down before the holy man Dawud Tai and said: “I saw such and such a Sufi lying drunk. His turban and his shirt were filthy, and a pack of dogs stood round him.”
 The old man’s face darkened at the story. He was angry for a while, and then he said: “My friend, today is a day when a kind companion is useful. Go and bring him away from that shameful place. The law forbids what he did, and it is a disgrace to our cloak. Take him on your back like a man, for a drunkard does not hold his own reins.”
 The man’s heart sank. He was stuck in his thoughts like a donkey in the mud. He did not dare to disobey, and he could not bear to carry a drunkard. He twisted and turned and found no way out. So he tied up his belt and took the Sufi on his shoulders.
@@ -3243,7 +3140,6 @@ fa.blurb: سعدیِ دانشجو از همدرس حسودش پیش استاد �
 fa.advice: حسادت عیب است و بدگویی از حسود هم عیب است. این یکی بهانه‌ای برای آن یکی نمی‌شود.
 fa.today: وقتی خواستی از کسی گله کنی، اول ببین خودت هم همان‌قدر بدی نمی‌کنی.
 fa.alt: آموزگاری ریش‌دار زیر چراغی زرین روی فرشی کوچک نشسته است و شاگردانش با کتاب‌های باز روبه‌رویش زانو زده‌اند.
-scene: In the tiled courtyard of the Nizamiyya college a white-bearded professor in a large turban sits on a carpet with books and raises his hand sternly at the young Saadi kneeling before him. Another student peers sourly from behind a pillar.
 Saadi had a grant to study at the Nizamiyya, the great college in Baghdad. Day and night he learned and repeated his lessons.
 One day he said to his teacher: “Wise master, such and such a fellow is jealous of me. Whenever I explain a tradition really well, that wicked heart of his boils over.”
 The teacher grew angry. “How strange!” he said. “You did not like it that your friend is envious. But who told you that it is a good thing to speak ill of him behind his back? He is going to hell by the road of envy. You will catch up with him by this other road.”
@@ -3267,7 +3163,6 @@ fa.blurb: جوانی از حاکمی خون‌خوار بد می‌گوید و �
 fa.advice: ستمگر پاسخ ستمش را می‌دهد و آن که از او بدگویی می‌کند پاسخ بدگویی‌اش را.
 fa.today: یک روز تمام از هیچ‌کس بد نگو، حتی از کسی که سزاوارش است.
 fa.alt: پیری عصا به دست در میدان با جوانی خشمگین سخن می‌گوید و دورتر کاخی تیره بر تپه پیداست
-scene: In a town square an old man in a brown cloak, leaning on a staff, lays a hand on the arm of an angry young man in green who points towards the dark palace of the governor on a hill.
 “Hajjaj drinks blood!” said a young man. “His heart is a piece of black stone. He does not fear the sighs and cries of the people. O God, take from him what he owes them!”
 An old man who had seen much of the world gave him an old man’s advice. “He will be asked to pay for every poor creature he has wronged,” he said. “But others will be asked to pay for what they have done to him. Leave him and his fortunes alone. Time itself will bring him low. I do not enjoy his cruelty, and I do not like your slander.”
 Saadi adds a bitter picture. One wretch has filled his cup and blackened his book, and his sins drag him to hell. Another comes running behind him with his gossip, so that the first need not go there alone.
@@ -3291,7 +3186,6 @@ fa.blurb: همسایه‌ای پارسا به سعدیِ خردسال وضو گ�
 fa.advice: سخن پاک از دست پاک مهم‌تر است. پشت سر مردم همان را بگو که پیش رویشان می‌توانی بگویی.
 fa.today: پیش از آن که از کسی که نیست حرف بزنی، خیال کن دم در ایستاده است.
 fa.alt: کنار حوض باغچه مردی ریش‌دار به پسرکی یاد می‌دهد که چگونه دستش را بشوید و پیام‌آوری از در می‌آید
-scene: Beside a small tiled pool a self-satisfied devout man in a white turban shows a little boy how to pour water over his hands from a brass ewer. A messenger from the village headman enters through the garden gate.
 When Saadi was so small that he did not know left from right, he wanted to keep the fast. A pious man in his street taught him how to wash for prayer.
 “First say the name of God,” he told him. “Then make your intention, and wash your palms. Rinse your mouth and nose three times. Rub your front teeth with a finger, but not after midday, for that is forbidden in a fast. Then wash your face with three handfuls of water, and your arms up to the elbows. Wipe your head, wash your feet, and end with the name of God.”
 And then he added: “Nobody knows all this better than I do. Have you not seen how senile the old headman of the village has become?”
@@ -3319,7 +3213,6 @@ fa.blurb: صوفی‌ای غیبت را آغاز می‌کند و دوستی ا�
 fa.advice: نام نیک دوستِ غایب را مثل مالش نگه دار. کسی که پیش تو غیبت می‌کند، پشت سر تو هم می‌گوید.
 fa.today: وقتی غیبت شروع شد، حرف را به چیز خوبی بکشان.
 fa.alt: درویشان در اتاقی کوچک گرد هم نشسته‌اند؛ یکی خم شده و پچ‌پچ می‌کند و دیگری با دست باز پاسخش را می‌دهد
-scene: Five dervishes in patched cloaks of different colours sit in a ring on a carpet in a plain vaulted room. One leans forward with a sly face to gossip, and the one opposite him opens his hand with a cool question.
 Some men who were firm on the Sufi path sat together in private. One of them began to gossip and opened the door to talk about some poor fellow.
 “Dear friend,” one of the others asked him, “have you ever fought in the wars against the Franks?”
 “I have never in my life set foot outside my own four walls,” he replied.
@@ -3349,7 +3242,6 @@ fa.blurb: دزدی به سیستان می‌آید و مال خودش را می�
 fa.advice: کم‌فروشی هم دزدی است. دکان آبرومند آن را پاک نمی‌کند.
 fa.today: امروز یک حساب یا خرید را دوباره نگاه کن و اگر چیزی از دیگری پیش توست، پسش بده.
 fa.alt: بقالی در دکانش میان میوه‌ها و سبدها نشسته و ترازویش را بالا گرفته و مشتریان جلوی او ایستاده‌اند
-scene: At the city gate of Sistan a dusty thief with a rope and an empty sack lifts his arms to heaven in outrage in front of a grocer’s stall. The plump grocer sits among sacks of rice and jars, holding his scales with an innocent face.
 A thief came in from the desert and passed through the gate of Sistan. He bought something from a grocer, and the grocer cheated him of half a dang, a tiny coin.
 The black-hearted thief cried aloud: “O God, do not burn us night thieves in your fire! Here in Sistan they rob people by day!”
 دزدی از بیابان آمد و از دروازهٔ سیستان گذشت. از بقالی خرید کرد و بقال نیم دانگ از او دزدید.
@@ -3371,7 +3263,6 @@ fa.blurb: کسی می‌خواهد به صوفی بگوید پشت سرش چه �
 fa.advice: کسی که حرف تلخ را از این به آن می‌رساند، کار دشمن را می‌کند. از سخن‌چین دوری کن.
 fa.today: اگر کسی گفت «می‌دانی پشت سرت چه گفتند؟»، با مهربانی بگو که نمی‌خواهی بدانی.
 fa.alt: صوفی و مهمانی زیر درختی پرشکوفه نشسته‌اند و با هم سخن می‌گویند
-scene: Under a flowering tree a serene Sufi in a white cloak lifts a finger to his lips. An eager visitor in a yellow robe bends towards him and points back over his shoulder, and behind him a small fire burns with a bundle of wood beside it.
 “Do you know what so-and-so said about you behind your back?” someone asked a pure-hearted Sufi.
 “Hush, brother, and go to sleep,” said the Sufi. “It is better not to know what an enemy said. Those who carry an enemy’s message are worse than the enemy. Nobody brings a foe’s words to a friend unless he is on the foe’s side. My enemy did not dare to say to my face the things that make me tremble now. You are the worse enemy, for you say aloud what he said in secret.”
 The talebearer makes an old war new, says Saadi, and drives even a good and gentle man into a rage. Run as far as you can from the companion who tells sleeping trouble to get up. It is better to lie in a black pit with your feet tied than to carry mischief from place to place. A quarrel between two people is a fire, and the talebearer brings the wood.
@@ -3395,7 +3286,6 @@ fa.blurb: به فریدون می‌گویند وزیرش به همهٔ مردم 
 fa.advice: کسی که میان دو دوست آتش می‌افروزد، خودش در آن می‌سوزد. پیش از باور کردن بدگویی، حرف طرف دیگر را هم بشنو.
 fa.today: وقتی گله‌ای از کسی شنیدی، از خودش هم بپرس که ماجرا چه بوده است.
 fa.alt: وزیری پیش تخت شاهی که گرز گاوسر کنارش است زمین را می‌بوسد و سخن‌چین میان درباریان رنگ باخته است
-scene: King Fereydun sits on a golden throne with his ox-headed mace beside him, his stern look softening into a smile. The dignified vizier in a dark green robe bows to the ground with a hand on his heart, and at the side the informer in yellow shrinks back.
 King Fereydun had an excellent vizier with a bright heart and far-seeing eyes. He looked first to what pleased God, and then to the orders of the king. A mean official squeezes the people and calls it good government. But if you do not keep to God’s side, says Saadi, harm will come to you from the king as well.
 One morning a man came to the king. “May every day bring you peace and joy!” he said. “Take this as honest advice. Your vizier is your secret enemy. There is nobody left in the army or among the people who has not borrowed silver and gold from him. And the condition is that they pay it back when the king dies. This selfish man does not want you to live, in case he never sees his money again.”
 The king gave his vizier a threatening look. “Before me you look like a friend,” he said. “Why are you my enemy at heart?”
@@ -3425,7 +3315,6 @@ fa.blurb: سعدی دربارهٔ واعظی شوخی کوچکی می‌کند �
 fa.advice: عیب‌جو همه جا عیب پیدا می‌کند و عیب خودش را نمی‌بیند. گل را ببین و خار را بگذار.
 fa.today: به کسی که آزارت می‌دهد فکر کن و یک کار پیدا کن که واقعاً خوب انجام می‌دهد.
 fa.alt: واعظی جوان از منبر چوبی سخن می‌گوید؛ پایین منبر پیری با چهرهٔ برافروخته رو به سعدی کرده و بوتهٔ گل سرخی را در حیاط نشان می‌دهد
-scene: In a mosque courtyard a young preacher in a blue robe speaks from a carved wooden pulpit to a seated crowd. In front, an old man with a flushed face turns to Saadi and points with an open hand to a rose bush full of flowers and thorns.
 There was a wise and gifted young man who was a quick and fearless preacher. He had a good name and a good heart, and he served God truly. His speech was powerful and his grammar was perfect, but he could not pronounce the letters of the alphabet properly.
 Saadi said to a man of insight: “So-and-so has no front teeth!” The other turned red at this silliness. “Do not say such foolish things again,” he said. “You saw the one fault that he has. Are your eyes closed to all his gifts? On the Day of Judgment, those who saw good in others will meet no evil.”
 “If a man of learning and sense slips once,” he said, “do not be hard on him for one small thing. Roses and thorns grow together. Why do you care about the thorns? Tie a bunch of roses! The man with an ugly nature sees nothing of the peacock but its ugly feet.”
@@ -3478,7 +3367,6 @@ fa.blurb: پزشکی یونانی گردن شاهزاده‌ای را درمان
 fa.advice: از کسی که به تو نیکی کرده روی برنگردان. زبان و گوش و چشم را برای سپاس داده‌اند، نه برای آزار.
 fa.today: از کسی که روزی کمکت کرد و درست تشکر نکردی، سپاسگزاری کن.
 fa.alt: شاهزاده بر تخت روی برگردانده و پزشک یونانی سرافکنده می‌رود؛ خدمتکاری عودسوزی در دست دارد که از آن دود برمی‌خیزد
-scene: In a palace hall a young prince in crimson sits on his throne with his face turned aside. A Greek doctor in a long robe walks away with his head bowed, and a servant holds a golden incense burner with a curl of smoke.
 A prince fell from his black horse, and the bones of his neck were pushed into one another. His neck sank into his body like an elephant’s. He could not turn his head without turning his whole body.
 The doctors were helpless. Only a wise man from Greece knew what to do. He twisted the head back, and it was straight again. Without him the prince would have been a cripple.
 Later the wise man came to the prince again, but the prince did not even look at him. The doctor bowed his head in shame, and as he left he said softly: “If I had not turned his neck yesterday, he would not turn his face from me today.”
@@ -3533,7 +3421,6 @@ fa.blurb: دزدی همهٔ شب دست‌بسته است و در تاریکی �
 fa.advice: هر چه کم داشته باشی، کسی کمتر از تو دارد. برای آنچه برایت مانده شکر کن.
 fa.today: به دو دستت نگاه کن و سه کار را به یاد بیاور که امروز آزادانه با آن‌ها کردی.
 fa.alt: شب است و مردی دست‌بسته کنار دیوار نشسته و با گدایی گریان در کوچه حرف می‌زند و شبگردی با فانوس ایستاده است
-scene: Under a dark blue sky with stars and a thin moon a thief with bound hands sits against a wall, guarded by a watchman with a lantern and a stick. He turns his head to a ragged beggar who sits weeping in the lane.
 The night watch had caught a thief and tied his hands together. All night he lay there, miserable and worn out.
 In the darkness he heard a man moaning about his poverty. “How long will you go on crying, poor man?” called the thief in his bonds. “Go to sleep! Go and thank God that you are only short of money. The watchman has not tied your hands tight together.”
 شبگردان دزدی را گرفته و دستش را بسته بودند. همهٔ شب پریشان و دل‌خسته بود.
@@ -3555,7 +3442,6 @@ fa.blurb: مرد برهنه‌ای سرانجام چیزی برای پوشیدن
 fa.advice: چیزی که برای تو بار است شاید در چشم دیگری آزادی باشد. پیش از گله کردن شکر کن.
 fa.today: یکی از چیزهایی را که از آن غر می‌زنی در نظر بیاور و ببین چه کسی آرزویش را دارد.
 fa.alt: مردی با جامه‌ای خشک از چرم زیر آفتاب عرق پیشانی‌اش را پاک می‌کند و زندانی‌ای از چاهی با در مشبک صدایش می‌زند
-scene: In bright sunlight a poor man in a stiff pale coat of untanned hide wipes his brow and looks up at the sky in complaint. At his feet, through the grating of a prison pit, a bound prisoner looks up and calls to him.
 A man who had nothing to wear borrowed one silver coin and got himself a coat of raw hide.
 “O my unruly luck!” he groaned. “I am being cooked by the heat under this raw skin.”
 The raw fellow was boiling with rage at his misfortune, when a voice called out of a prison pit: “Be quiet! Thank God that you have no raw hide round your hands and feet, as we have.”
@@ -3579,7 +3465,6 @@ fa.blurb: مردی به اشتباه درویشی را می‌زند و در ب�
 fa.advice: آنچه هستی مهم‌تر از آن است که مردم تو را چه می‌پندارند. دل نیک از نام نیک بهتر است.
 fa.today: اگر کسی تو را به جای چیزی گرفت که نیستی، با لبخندی از آن بگذر.
 fa.alt: درویشی پیراهنش را به مردی می‌دهد که شرمنده دست بر دهان ایستاده است
-scene: On a village road a gentle dervish in a long undershirt and trousers holds out his folded outer shirt with both hands. The man who struck him, in a red coat, stands before him with his hand to his mouth in shame.
 Someone walked past a pious man and took him for a Jew by his looks. He struck him hard on the back of the neck. The dervish gave him his shirt.
 The man was ashamed. “What I did was wrong,” he said. “Forgive me! But why do you give me a present?”
 “I would stand on my head for thankfulness,” said the dervish, “because I am not the man you took me for.”
@@ -3605,7 +3490,6 @@ fa.blurb: مسافری که در بیابان جا مانده گمان می‌ک
 fa.advice: هر چه هم از دست داده باشی، هنوز آدمی. همین به‌تنهایی جای شکر دارد.
 fa.today: امروز راه کوتاهی را به جای سواری پیاده برو و شاد باش که پاهایت تو را می‌برند.
 fa.alt: مردی خسته در بیابان بر سنگی نشسته و گریه می‌کند، پیری مسافر با او حرف می‌زند و کاروانی از خران باربر در دوردست می‌رود
-scene: In a golden desert with a few thorn bushes a weary man with worn shoes sits weeping on a rock. An old traveller with a staff bends to him kindly, and on the horizon a line of heavily laden donkeys climbs a hill.
 A man had fallen behind on the road and was weeping. “Who in this desert is more wretched than I am?” he cried.
 An old man who had seen the world spoke to him. “Be sensible, and listen to this one word if you are a man. Go and give thanks! You have no donkey to sit on, but you are a human being, and you are not the donkey.”
 مردی از کاروان جا مانده بود و گریه می‌کرد: «در این دشت از من بیچاره‌تر کیست؟»
@@ -3627,7 +3511,6 @@ fa.blurb: فقیهی مغرور از کنار مستی افتاده می‌گذ�
 fa.advice: اگر نیفتاده‌ای شکر کن و مغرور نشو. به افتادگان نخند.
 fa.today: به خطایی فکر کن که فقط از بخت خوش نکردی و دربارهٔ یک نفر نرم‌تر داوری کن.
 fa.alt: دانشمندی با دستار بزرگ سر بالا گرفته و می‌گذرد و جوانی که پای دیوار افتاده سر برداشته و با او حرف می‌زند
-scene: In a narrow street a scholar with a huge white turban and a book under his arm strides past with his chin raised. A dishevelled young drunkard lying at the foot of a wall props himself on one elbow and speaks up to him.
 A scholar of the law passed a drunkard who was lying on the ground. He was proud of his own clean life, and in his arrogance he did not give the man a glance.
 The young man raised his head. “Old man,” he said, “go and give thanks that you live in God’s favour. Pride brings loss. If you see a man in chains, do not laugh, or you may find yourself in chains. Could fate not have you lying here drunk tomorrow, just like me?”
 If heaven has written the mosque on your page, says Saadi, do not mock another who is in the temple. Fold your hands, Muslim, and give thanks that God did not tie the belt of the Magians round your waist. Not everyone who seeks Him walks there on his own. The grace of the Friend pulls him along by force. Look where fate has come from. Only the blind lean on anyone else.
@@ -3651,7 +3534,6 @@ fa.blurb: سعدی در بتخانهٔ سومنات می‌بیند که بتی 
 fa.advice: وقتی کار نیکی می‌کنی مغرور نشو. توانش را به تو داده‌اند.
 fa.today: امروز وقتی کاری را خوب انجام دادی، با خودت بگو چه کسی و چه چیزی آن را ممکن کرد.
 fa.alt: پشت پرده‌ای گوهرنشان کاهنی ریسمانی را می‌کشد و بتی از عاج بر کرسی زرین دست بلند کرده است؛ سعدی با چراغی از کنار پرده نگاه می‌کند
-scene: At night in the temple of Somnath an ivory idol set with jewels sits on a golden chair upon a teak throne, one arm raised. Behind a curtain sewn with gold a priest crouches with the end of a rope in his hand, and Saadi, holding a small lamp, draws back the edge of the curtain in astonishment.
 Saadi tells this about himself. In Somnath in India he saw an ivory idol covered with jewels, so beautiful that nothing finer could be imagined. Caravans came from every land to see it. “Why do living people worship a lifeless thing?” he wondered. He asked a priest who shared his room and was his friend. “It cannot move its hands or walk,” he said. “If you throw it down, it cannot get up.” The friend became an enemy and told the others, and they fell on Saadi in fury.
 He felt like a drowning man and saw no way out but gentleness. So he praised the chief Brahmin loudly. “I like this idol too,” he said. “But I am a stranger here and do not know its meaning. Explain it to me, and I shall be the first to worship it.” The Brahmin’s face shone with joy. “You ask well,” he said. “I have seen many idols that know nothing. But this one lifts its hands to God every morning. Stay tonight, and tomorrow you will see.” It was a night as long as the Day of Judgment. At dawn the temple filled until there was no room for a needle, and suddenly the idol raised its hand. The crowd roared like the sea.
 When the people had gone, the Brahmin smiled at him. “Now you have no more doubts.” Saadi saw that it was useless to speak the truth. He shed false tears, said that he was sorry, and kissed the idol’s hand, cursing it in his heart. For some days he played the Brahmin, until they trusted him in the temple. Then one night he locked the door and ran left and right like a scorpion. Behind a curtain sewn with gold he found a priest with the end of a rope in his hand. When he pulled the rope, the idol had to raise its arm.
@@ -3681,7 +3563,6 @@ fa.blurb: جوانان شادمان پیری خاموش را به جمع خود 
 fa.advice: هر سنی وقت خودش را دارد. جوان می‌تواند شادی کند، اما اگر جوانی را به خطا بگذراند در پیری باید بر آن بگرید.
 fa.today: از سالخورده‌ای بپرس اگر دوباره جوان می‌شد چه می‌کرد.
 fa.alt: جوانان در باغی بهاری دور سفره‌ای از میوه آواز می‌خوانند و می‌خندند و یکی از آنان پیری سپیدریش را که تنها زیر درختی نشسته دعوت می‌کند
-scene: On a spring evening a circle of young men in bright coats sing around a cloth with fruit and jugs in a garden with a nightingale. One of them bends with an outstretched hand to a white-bearded old man who sits apart under an old willow, leaning on his staff.
 One night, when Saadi was young and life was good, he sat with some friends. They sang like nightingales, their faces were fresh as roses, and their fun filled the whole street with noise.
 An old man sat apart from them. His night-black hair had turned to day. His mouth was closed like a hazelnut, while theirs were open with laughter like pistachios. One of the young men went to him. “Old man, why do you sit so sadly in the corner of regret? Lift your head and come and enjoy yourself with us.”
 The old man raised his head. “When the wind of spring blows, it suits the young tree to dance,” he said. “The green corn sways, but when it turns yellow it breaks. It is your turn now to sit at this table. I have washed my hands of it. Snow has fallen on the crow’s feathers. The peacock shows off his beauty, but what do you want from a hawk that has lost its wings?”
@@ -3709,7 +3590,6 @@ fa.blurb: پیری پیش طبیب می‌نالد که پایش از جا بر�
 fa.advice: جوانی برنمی‌گردد، همان‌طور که آب رفته به جوی بازنمی‌گردد. تا روز تمام نشده کار اصلی‌ات را بکن.
 fa.today: آن کار مهمی را که مدام عقب می‌اندازی، حتی ده دقیقه، شروع کن.
 fa.alt: طبیبی میان شیشه‌ها و کتاب‌ها نبض پیری خمیده را گرفته است و بیرون پنجره جویی روان است
-scene: In a small room with shelves of medicine jars a doctor in a green robe holds the wrist of a very old, bent man seated on a cushion. Through the arched window one sees a running stream and fresh grass.
 A very old man came to the doctor, moaning as if he were close to death. “Put your hand on my pulse, good man,” he said. “My feet will not move from the spot. My bent body feels as if I had sunk into clay.”
 “Go and let go of the world,” said the doctor. “Your feet will come out of that clay on the Day of Resurrection.”
 Do not look for the joy of youth in the old, says Saadi, for running water does not come back to the stream. If you kicked and splashed when you were young, be sensible when you are old. After forty, stop thrashing about, for the water is already over your head. How can green grass refresh my heart, when grass will soon grow out of my clay?
@@ -3735,7 +3615,6 @@ fa.blurb: سعدی در بیابان به خواب می‌رود و شتربان
 fa.advice: پیش از آن که طبل کوچ را بزنند، بارت را ببند. وقت کار نیک همین حالاست که نفس می‌کشی.
 fa.today: فردا کمی زودتر برخیز و آن وقت را به کار نیکی بگذران.
 fa.alt: شب است و در بیابان شتربانی افسار به دست بر سر سعدیِ خفته خم شده و کاروان زیر ستارگان به راه افتاده است
-scene: Under a deep blue starry sky a camel driver in a striped cloak stands over the sleeping Saadi and swings a camel’s halter to wake him. Behind them a drummer beats a drum on a camel, and the caravan winds away over the dunes.
 One night in the desert of Fayd sleep tied Saadi’s feet, and he could walk no further. A camel driver came up, rough and angry, and struck him on the head with a camel’s rein.
 “Get up!” he shouted. “Have you made up your mind to stay behind and die, that you do not rise at the sound of the bell? I would love to sleep too, just like you. But the desert lies before us. If the call to leave does not wake you from your sweet sleep, when will you ever get there?”
 Happy are the wise, says Saadi, who tie up their bundles before the drummer beats his drum. When the sleepers by the roadside lift their heads, there is no trace left of those who have gone.
@@ -3761,7 +3640,6 @@ fa.blurb: سوگواری گریبان می‌درد و مردی تیزهوش م�
 fa.advice: مرگ به سراغ همه می‌آید. تنها بر مرده گریه نکن. به فکر سفر خودت باش و قدر همین دم را بدان.
 fa.today: کسی را که از دنیا رفته به یاد بیاور و یک کار را همان‌طور انجام بده که او خوب انجام می‌داد.
 fa.alt: مردان و زنان در حیاط خانه‌ای سوگواری می‌کنند؛ بعضی چهره پوشانده‌اند و بعضی دست بر سر گذاشته‌اند.
-scene: In a courtyard with a cypress, mourners in dark blue stand round a bier covered with a patterned cloth. One man tears at his collar in grief, and a calm white-bearded man raises his hand and speaks to him.
 Fate cut the thread of a man’s life, and another tore his collar with grief at his death.
 A sharp-minded man heard the cries and wailing. “If the dead man had hands,” he said, “he would tear his shroud because of you people. He would say: ‘Do not twist yourself in pain for me. I left only a day or two before you. Have you forgotten your own death, that mine hurts you so?’”
 Whoever sees the truth and throws earth on the dead, says Saadi, feels sorry for himself and not for the other. Why weep for the little child who has gone into the ground? He came pure, and he went pure. You came pure too, so take care, for it is a disgrace to go to the earth unclean.
@@ -3787,7 +3665,6 @@ fa.blurb: جمشید عزیزی را در ابریشم به خاک می‌سپا
 fa.advice: نه ابریشم جلوی مرگ را می‌گیرد و نه زیبایی. به یاد داشته باش که هر چه داریم امانت است.
 fa.today: مدتی به گلی یا درختی نگاه کن، انگار بار آخر است که می‌بینی‌اش.
 fa.alt: جمشیدِ تاج‌دار با چراغی در دخمه‌ای طاق‌دار پیش تابوتی سنگی ایستاده که ابریشمی پاره بر آن است
-scene: King Jamshid, wearing a golden crown and a dark cloak, stands with an oil lamp in a painted vault. Before him is a closed stone coffin with a worn, tattered silk cloth over it, and through the doorway one sees a tree in spring blossom.
 Somebody dear to Jamshid died. The king had a shroud of silk made, as fine as the silkworm’s own.
 After some days he went to the tomb to weep there with a burning heart. He saw that the silken shroud had rotted. He thought for a while and said to himself: “I took it from the worm by force, and the worms of the grave have taken it back.”
 No cypress ever grew tall in this garden, says Saadi, that the wind of death did not tear up by the roots. Fate never drew a picture as beautiful as Joseph that the fish of the grave did not swallow, as the whale swallowed Jonah.
@@ -3838,7 +3715,6 @@ fa.blurb: مردی با لبخند بر سر گور کسی می‌رود که ه
 fa.advice: به مرگ دشمن شاد نشو. همان راه پیش روی تو هم هست و کینه در خاک تمام می‌شود.
 fa.today: به کسی فکر کن که با او قهر یا دعوایی داشته‌ای و بی آن که به کسی بگویی خوبی‌اش را بخواه.
 fa.alt: مردی خوش‌جامه در گورستان کنار گوری گشوده زانو زده و گریه می‌کند و سنگ‌تراشی بر سنگ گور خطی می‌کند
-scene: In a graveyard with cypresses a man in a rich red coat kneels at a tomb whose cover slab has been pushed aside, his face in his hands. Nearby a stonemason with a small hammer and chisel carves a line of writing on the gravestone. Nothing of the inside is shown.
 Two men were at war with each other, as proud as leopards. They could not bear the sight of one another, so that the sky itself was too small for them both.
 Death fell upon one of them, and his happy days were over. His enemy was glad. After some time he passed by the grave and saw the tomb plastered with clay. He had once seen that man’s house plastered with gold. He strolled up with a smile on his lips. “How happy is he who lies in a friend’s arms when his enemy is dead!” he said to himself. “Do not weep for a man who has lived even one day longer than his enemy.”
 In his hatred he tore a board off the grave with his strong arm. There lay the head that had worn a crown, in a pit, and the eyes that had seen the world were full of earth. The body was food for worms and plunder for ants. The full moon of his face had become a thin crescent, and his cypress body was a toothpick. The days had taken his strong hands apart, joint by joint.
@@ -3866,7 +3742,6 @@ fa.blurb: پس از توفان دختری خاک را از چشم پدرش پا�
 fa.advice: روزی همهٔ ما خاک می‌شویم. تا می‌توانی عنان هوس را نگه دار، که در سرازیری دیگر دیر است.
 fa.today: برای پدر یا مادرت، یا کسی که روزی از تو نگهداری کرده، کار کوچک مهرآمیزی بکن.
 fa.alt: در راه کاروان دختری با گوشهٔ معجرش خاک را از چهرهٔ پدر پاک می‌کند و توفان پشت سرشان دور می‌شود
-scene: On a desert road a young girl in a white and rose veil gently wipes the dust from the eyes of her seated, white-bearded father with the edge of the cloth. Behind them camels stand with lowered heads, and a yellow-brown cloud of dust rolls away.
 One night Saadi lay down meaning to travel, and at dawn he followed a caravan. A terrible wind came up with dust that made the world dark before people’s eyes.
 On the road was a girl who was wiping the dust from her father with her veil.
 “My lovely child,” said the father, “your heart is troubled for love of me. But so much dust will settle in these eyes one day that no veil will be able to clean them. The wind will blow over this earth until it has carried every grain of us away.”
@@ -3892,7 +3767,6 @@ fa.blurb: پدر برای سعدیِ خردسال انگشتری زرین می�
 fa.advice: عمرت را با شیرینی‌های کوچک عوض نکن. دشمن درونت را هم نپرور که نیرومند می‌شود.
 fa.today: یکی از عادت‌هایی را که وقتت را می‌دزدد انتخاب کن و تا فردا سراغش نرو.
 fa.alt: در بازار مردی خندان خرمایی به پسرکی می‌دهد و انگشتر زرین را از دست او می‌گیرد
-scene: In front of a fruit stall a sly, smiling trader bends to a small boy with a writing tablet under his arm. He offers one brown date between his fingers and with the other hand slips a gold ring from the boy’s hand.
 Saadi thinks back to the days of his father. “May the rain of mercy fall on him every moment!” he says. When Saadi was small, his father bought him a writing tablet and a book, and also a golden ring.
 Along came a buyer and got the ring off his finger for a single date. A small child does not know what a ring is worth, so it can be taken from him for something sweet. “You did not know the worth of life either,” says Saadi, “for you threw it away on sweet pleasures.”
 On the Day of Judgment, he goes on, the good will rise from the depths of the earth to the Pleiades, and you will hang your head, for your deeds will stand all round you. Even the prophets will tremble there, so what will you say? Women who obey God gladly go ahead of men who do not. “Are you not ashamed to call yourself a man?” he asks, as people spoke in his time, and he quotes the poet Unsuri, who said much the same.
@@ -3920,7 +3794,6 @@ fa.blurb: مردی با پادشاهش می‌ستیزد و به دست دشمن
 fa.advice: برای خشنودی دشمن، دوست را نیازار. تا دوستان یکدل باشند، از دشمن کاری ساخته نیست.
 fa.today: به دوستی قدیمی که مدتی از او غافل بوده‌ای پیامی خوب بفرست.
 fa.alt: نگهبانان اسیری سبزپوش را پیش شاهی سوار بر اسبی تیره آورده‌اند و جنگجویان گرداگردشان ایستاده‌اند
-scene: Before a royal tent guards hand a bound man in a torn blue coat over to a grim warrior with a black moustache. The prisoner turns his head to look back with regret at the king, who sits stern under the canopy.
 A man picked a quarrel with a king. The king handed him over to his enemy and told him to shed his blood.
 In the hands of that vengeful man he cried again and again, weeping and burning: “If I had not hurt my friend, when would I have had to suffer this from an enemy?”
 Whoever hurts his friend, says Saadi, will have his skin torn by the enemy. If you are wise, do not turn away from your friend, and no enemy can look at you. Be of one heart and one word with him, and the enemy will be uprooted by himself. It brings an ugly name, he thinks, to hurt a friend in order to please an enemy.
@@ -3944,7 +3817,6 @@ fa.blurb: کلاهبرداری ابلیس را لعنت می‌کند و ابل�
 fa.advice: تا وقتی کار شیطان را می‌کنی، گناه را به گردن او نینداز. همین امروز برگرد که در هنوز باز است.
 fa.today: یکی از اشتباه‌هایت را پیش خودت بپذیر، بی آن که گردن کسی بیندازی.
 fa.alt: در راهی خلوت دیوی شاخ‌دار و خال‌خال جلوی مردی را که کیسهٔ پول سنگینی دارد گرفته و شگفت‌زده دست‌هایش را باز کرده است
-scene: On a lonely road between rocks a spotted demon with horns, golden arm rings and a short skirt, as in old Persian paintings, spreads his hands in mock surprise before a well-dressed man who clutches a fat purse to his chest.
 A man ate up other people’s money by trickery, and whenever he got up from it he cursed the devil.
 One day the devil spoke to him on the road. “I have never seen such a fool! You and I are at peace. Why do you raise your head to fight me?”
 What a shame, says Saadi, that an angel must write against you what an ugly demon ordered. Find a way back, make peace, look for someone to speak for you, and ask for pardon. When your cup is full, there will not be a moment’s grace. The Prophet speaks for those who walk on his road. But you run after a worthless demon, so how will you reach the good? You are like the oil-presser’s ox with its eyes covered. It runs until night, and at night it is where it was.
@@ -3972,7 +3844,6 @@ fa.blurb: سعدیِ خردسال روز عید با پدر بیرون می‌ر
 fa.advice: در راهی که نمی‌شناسی، دامن راه‌دانان را بگیر. راهنمایی خواستن ننگ نیست.
 fa.today: از کسی که بیشتر از تو می‌داند بخواه کاری را که بلد نیستی یادت بدهد.
 fa.alt: بیرون دیوارهای تبریز جمعیتی بزرگ با جامه‌های رنگین دور مردان و گرگ‌ها فریاد می‌زنند و طناب می‌کشند و طبالی طبل می‌زند.
-scene: On a feast day outside the city walls, among jugglers, sweet-sellers and people in bright new clothes, a bearded father bends down to a crying little boy in a red coat and takes him by the ear, while the other hand points to the hem of his own robe.
 Saadi remembers a feast day when he was little and went out with his father. He was busy watching people play, and in the noise of the crowd he lost him.
 He screamed with fear and terror. Suddenly his father was there and pulled his ear. “You cheeky boy!” he said. “How many times have I told you not to let go of my robe?”
 A small child cannot go alone on a road he has never seen. You are a child on the road too, says Saadi, so take hold of the robe of those who know it. Do not sit with base people. Pupils are weaker than children, and the masters are like a firm wall. Learn from the little child how he walks, holding on to the wall for help.
@@ -3998,7 +3869,6 @@ fa.blurb: مردی همهٔ خرمنش را گرد آورده و آسوده اس
 fa.advice: زندگی خوب آهسته گرد می‌آید و زود می‌سوزد. پیش از رسیدن کیفر، درِ بخشش را بزن.
 fa.today: از یک چیز که سال‌ها برایش زحمت کشیده‌ای، مثل تندرستی یا دوستی یا نام نیک، مراقبت کن.
 fa.alt: مردی ژنده‌پوش کنار توده‌ای سیاه که دود می‌کند در کشتزار خوشه‌های تک‌تک را برمی‌چیند و پدری او را به پسرش نشان می‌دهد
-scene: In a harvested yellow field a ragged man bends to pick up single ears of wheat beside a blackened, still smoking heap of grain. At the edge of the field a well-dressed father points him out to his young son.
 In the hot month of Mordad a man heaped up his grain. Now he need not worry about the winter.
 One night he got drunk and lit a fire. The luckless fool burned down his whole harvest. The next day he sat down to pick up stray ears of corn, for he did not have one grain left.
 When people saw the poor man so lost, one of them said to the boy he was bringing up: “If you do not want to end like him, do not burn your own harvest in madness.”
@@ -4024,7 +3894,6 @@ fa.blurb: مردی سرگرم کار زشتی است که پیر نیک کوچه
 fa.advice: در تنهایی همان‌طور رفتار کن که پیش کسی که به او احترام می‌گذاری.
 fa.today: امروز کاری را درست و کامل انجام بده که هیچ‌کس هرگز متوجهش نمی‌شود.
 fa.alt: مردی سرخ از شرم کنار دیوار باغی سر به زیر نشسته و پیری روشن‌چهره عصا به دست با او حرف می‌زند
-scene: By a garden wall a young man sits with his head bowed and his cheeks red, hiding a wine jug behind his back. An old man with a luminous, kind but stern face and a staff stands before him and points one finger to the sky.
 A man was busy with some wicked deed when a person of good name came past. The man sat there with sweat on his face for shame. “Oh dear,” he said, “I am disgraced before the old man of our street!”
 The bright-souled old man heard it and was angry. “Young man,” he said, “are you not ashamed before yourself? God is here, and you are ashamed before me?”
 Nobody else can give you peace, says Saadi. Keep to God’s side, and that is enough. Be as ashamed before your Lord as you are before strangers and family.
@@ -4048,7 +3917,6 @@ fa.blurb: سعدی دور از وطن مردانی را در زنجیر می‌�
 fa.advice: کسی که به هیچ‌کس ستم نکرده آسوده است. از کار بد بیشتر بترس تا از زورمندان.
 fa.today: یک حساب یا نوشته یا قول را مرتب کن تا اگر کسی از آن پرسید، دلواپس نشوی.
 fa.alt: بر سکویی بلند کنار راهی در حبشه چند مرد با پاهای زنجیرشده نشسته‌اند و سعدی با بقچه‌اش شتابان می‌گذرد و مردی محلی با او حرف می‌زند
-scene: Beside a road at the edge of an Abyssinian town several men with chained feet sit on a high stone platform. Saadi in a traveller’s cloak, with a bundle on his shoulder, hurries by with a frightened look, and a tall dark-skinned man in white calmly speaks to him.
 Saadi came as a stranger to the land of Abyssinia. He had no worries, and his mind was full of pleasant things. Then he saw a high platform by the road, with some poor men on it whose feet were in chains.
 At that very moment he got ready to leave, and he took to the desert like a bird out of its cage.
 “Those prisoners are night thieves,” someone told him. “They take no advice and do not listen to what is right. If you have wronged nobody, why should you worry, even if the whole world turns police?”
@@ -4074,7 +3942,6 @@ fa.blurb: مهتر دامغان کسی را با چوگان می‌زند و ش�
 fa.advice: به‌موقع بگو که پشیمانی. اگر شب آمرزش بخواهی، روز شرمنده نمی‌شوی.
 fa.today: امشب پیش از خواب روزت را مرور کن و برای یک چیز آن پوزش بخواه.
 fa.alt: در برگی کهن بزرگی بر فرش نشسته و گماشته‌اش مردی را در حیاط می‌زند و پیری خرقه‌پوش عصا به دست، دستش را بلند کرده تا جلویش را بگیرد
-scene: In a poor house at night a man lies awake on a straw mat, holding his aching back. At the open door, under a sky full of stars, a pious man in white stands with a small oil lamp and looks in with a grave face.
 The lord of Damghan beat a man with a polo stick until he boomed like a drum. That night the man could not sleep for pain and restlessness.
 A pious man came past and said: “If he had carried his burning heart to the governor by night, his sin would not have taken away his honour by day.”
 So it is with God, says Saadi. Nobody will be ashamed on the Day of Judgment who has carried his burning heart to His door by night. If you still want peace, why be afraid? The Generous One does not shut the door on those who ask for pardon. He brought you from nothing into being. It would be strange if He did not take your hand when you fall.
@@ -4100,7 +3967,6 @@ fa.blurb: در صنعا فرزندی از سعدی می‌میرد و او از 
 fa.advice: تنها چراغی که در گور روشن می‌ماند کار نیک ماست. تا زنده‌ای روشنش کن.
 fa.today: به یاد کسی که دلت برایش تنگ شده کار نیکی بکن.
 fa.alt: غروب است و سعدی کنار گوری کوچک در صنعا زانو زده، سنگی در دست دارد و کنار گل‌ها نوری ملایم می‌تابد
-scene: At dusk, before the tall white-patterned houses of Sanaa, Saadi in a dark blue cloak kneels weeping beside a small grave with red flowers. He holds one stone of it in his hands, and a soft golden light, like that of a lamp, glows in the air beside him. The inside of the grave is not shown.
 “In Sanaa I lost a child,” says Saadi. “How can I tell what came over me then?”
 Fate never drew a face as beautiful as Joseph’s that the fish of the grave did not swallow. No cypress grew tall in this garden that the wind of death did not tear out by the roots. A young plant needs thirty years to become a tree, and one hard wind pulls it up. It is no wonder that flowers bloom from the earth, when so many people like flowers sleep in it.
 “Die, you disgrace among men!” he said to his heart. “The child goes pure, and the old man goes stained.” In his grief and longing for that small figure he pulled a stone from the grave. The place was so dark and narrow that terror seized him, and his face lost its colour.
@@ -4128,7 +3994,6 @@ fa.blurb: کسی مردی سیه‌چرده را زشت می‌خواند و پ�
 fa.advice: هیچ‌کس صورت خودش را نساخته، پس کسی را برای چهره‌اش سرزنش نکن. توان نیکی هم بخشش خداست و باید از او خواست.
 fa.today: به کسی دربارهٔ کاری که می‌کند حرف خوبی بزن، نه دربارهٔ چهره‌اش.
 fa.alt: مردی سیه‌چرده با ردای سفید آرام و باوقار با مردی خوش‌جامه حرف می‌زند و او سردرگم چشم به زیر انداخته است
-scene: In a street with a flowering tree a dark-skinned man in a simple white cloak stands upright and speaks calmly, one hand raised towards heaven. The richly dressed man who insulted him lowers his eyes and puts a finger to his lips in confusion.
 Someone called a dark-skinned man ugly. The man gave him an answer that left him amazed.
 “I did not make my own face,” he said, “that you should blame me for doing it badly. If I am ugly, what is that to you? I am not the one who paints the ugly and the beautiful.”
 From there Saadi turns to God. “I have done no more and no less than what You wrote on my forehead long ago. You know that I have no power. If You show me the way, I arrive at the good. If You let me lose it, I can go no further. How can a servant keep from sin, if the Maker of the world does not help him?”
@@ -4156,7 +4021,6 @@ fa.blurb: پیری سال‌ها بتی را خدمت کرده و حالا به 
 fa.advice: امیدت را به چیزی نبند که از خودش هم کاری برنمی‌آید. و اگر رحمت خدا به کسی رسید که از او دل بریده بودی، تعجب نکن.
 fa.today: به کسی کمک کن که به نظر تو چندان سزاوارش نیست.
 fa.alt: پیری پیش بتی سنگی که مگسی بر چهره‌اش نشسته بر خاک افتاده و از پنجرهٔ بتخانه نور بر او می‌تابد
-scene: In a dim painted temple an old man in a worn robe lies in the dust before a stone idol on a pedestal, with a fly sitting on its nose. A beam of golden light falls on the old man from a high window, and a pious man watches from the doorway in wonder.
 A Magian had shut his door on the world and tied his belt to serve an idol. After some years fate brought great trouble upon him.
 Hoping for good, the poor man rolled in the dust of the temple at the idol’s feet. “I am helpless, idol, take my hand!” he cried. “I am at the end of my life. Have pity on me!” He wept before it again and again, and nothing was put right. How can an idol look after anyone’s affairs, asks Saadi, when it cannot even drive a fly off itself?
 The man grew angry. “You prisoner of error!” he shouted at it. “I have worshipped you for nothing all these years. Do what I need, or I shall ask God for it.” His face was still dirty with the idol’s dust when the pure God gave him his wish.
@@ -4184,7 +4048,6 @@ fa.blurb: مستی به مسجد می‌دود و بهشت می‌خواهد و 
 fa.advice: کسی حق ندارد درِ رحمت را به روی دیگری ببندد. حتی اگر هیچ نداری، امیدت را بیاور.
 fa.today: امروز به کسی خوشامد بگو که دیگران دوست دارند بیرون بماند.
 fa.alt: در مسجدی کاشی‌کاری مؤذن گریبان پیری گریان با جامهٔ پاره را گرفته و پیر دستش را به سوی چراغ‌ها بلند کرده است
-scene: In a mosque with blue tiles and hanging lamps a strict muezzin in a white turban grips an old, dishevelled man by the collar. The old man, tears on his cheeks, does not fight but raises one trembling hand towards the prayer niche.
 A man who was hot with wine ran into the inner chamber of a mosque. “Lord,” he wept on the threshold of grace, “take me to the highest paradise!”
 The muezzin seized him by the collar. “Hey! What has a dog to do in a mosque, you man without sense or faith? What good have you done, that you ask for paradise? Such airs do not suit such an ugly face.”
 The drunkard wept. “Yes, I am drunk. Take your hand off me, sir! Do you wonder at the kindness of the Lord, that a sinner should have hope? I am not asking you to accept my excuse. The door of repentance is open, and God takes us by the hand. Before His pardon I am ashamed to call my sin great.”

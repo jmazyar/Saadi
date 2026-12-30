@@ -69,9 +69,9 @@ test("every story has its painting in two sizes or none, a colour and a theme wi
   }
 });
 
-test("every picture says where it is from: a named old page with a licence and a link, or painted for the app", () => {
+test("every story has a picture, which says where it is from: a named old page with a licence and a link, or painted for the app", () => {
   const ids = new Set(["hero", ...index.stories.map((s) => s.id)]);
-  assert.deepEqual(Object.keys(credits).filter((id) => !ids.has(id)), []);
+  assert.deepEqual(Object.keys(credits).sort(), [...ids].sort());
   for (const [id, { painted, title, licence, url }] of Object.entries(credits)) {
     if (painted) continue;
     assert.ok(title && licence, id);

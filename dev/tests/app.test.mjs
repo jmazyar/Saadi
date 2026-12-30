@@ -58,14 +58,6 @@ test("the first page gives advice, and another one on a click", async () => {
   assert.ok(seen.has(await page.locator(".wisdom .advice-text").innerText()));
 });
 
-test("a story without a painting shows its verse in a painted border", async () => {
-  const story = stories.find((s) => !credits[s.id]);
-  if (!story) return; // every story has its painting
-  await open(`#/story/${story.id}`);
-  assert.ok((await page.locator("figure .leaf").innerText()).includes([story.verse[0]].flat()[0]));
-  assert.equal(await page.locator("figure img, figcaption").count(), 0);
-});
-
 test("a story ends with its advice, which leads to the place in the book", async () => {
   await open("#/story/children-of-adam");
   assert.match(await page.locator(".wisdom").innerText(), /برای امروز/);

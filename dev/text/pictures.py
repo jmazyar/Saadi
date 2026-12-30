@@ -4,7 +4,7 @@
 
 It reads the recipes of the pictures (../paintings/pages/ID.json; hero-credit.json is the picture of the first page).
 It also writes the list of the later paintings into web/sw.js, for offline use.
-"painted" pictures are new ones, made with AI. A story without a recipe is left out: the app shows its verse in a painted border.
+"painted" pictures are new ones, made with AI.
 --alts DIR also takes the descriptions of the pictures, DIR/ID.json = {"en", "fa"}, into src/stories; run export.py after it.
 """
 import json

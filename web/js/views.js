@@ -23,18 +23,11 @@ export function footer({ lang }) {
   return `<span>${t.by}</span>${credit(t.persianText, t.persianBy)}${credit(t.englishText, t.englishBy)}${credit(t.dictionary, t.dictionaryBy)}${credit(t.simpleText, t.simpleBy)}${credit(t.pictures, t.picturesBy)}<a href="${REPO}">GitHub</a><a href="https://github.com/sponsors/jmazyar">${t.sponsor}</a>`;
 }
 
-const BORDERS = ["lapis", "medallions", "rose", "green", "plain", "grey"];
-/** Where a story has no painting yet: a page as in the old manuscripts, its verse inside a painted border. */
-function leaf(story, index) {
-  const [first] = story.verse;
-  const words = Array.isArray(first) ? first : [first];
-  return `<span class="leaf" aria-hidden="true" style="background-image:url(img/leaf-${BORDERS[index.stories.indexOf(story) % BORDERS.length]}.avif)"><span lang="fa" dir="rtl"${words.join("").length > 90 ? ' class="long"' : ""}>${words.map((half) => `<span>${esc(half)}</span>`).join("")}</span></span>`;
-}
-/** The small picture of a story: its painting, or its verse. */
-const small = (story, index, width, height) => (story.painted ? `<img src="img/${story.id}-small.avif" alt="" width="${width}" height="${height}" loading="lazy">` : leaf(story, index));
+/** The small picture of a story. */
+const small = (story, width, height) => `<img src="img/${story.id}-small.avif" alt="" width="${width}" height="${height}" loading="lazy">`;
 
 /** A story with its picture. */
-const storyCard = (story, index, lang) => `<a class="card" href="#/story/${story.id}">${small(story, index, 440, 616)}
+const storyCard = (story, index, lang) => `<a class="card" href="#/story/${story.id}">${small(story, 440, 616)}
 <small>${WORDS[lang].themes[story.theme]}</small><strong>${esc(story.title)}</strong><span>${esc(story.blurb)}</span></a>`;
 
 /** The Persian words of Saadi: couplets, or a sentence of his prose. */
@@ -102,14 +95,14 @@ ${chapters.map((c) => `<h2 class="of-chapter"><small>${t.books[c.id[0]][0]}</sma
 }
 
 const SOME = 6; // how many advices of each theme, and stories of each chapter, stand where all themes or chapters are together:
-const some = (list) => (list.length > SOME ? [...list.filter((s) => s.painted), ...list.filter((s) => !s.painted)].slice(0, SOME) : list); // those with a painting first
+const some = (list) => list.slice(0, SOME);
 export function advice({ index, lang, only }) {
   const t = WORDS[lang];
   const of = (id) => index.stories.filter((s) => s.theme === id);
   return `<section class="paper full"><h1>${t.adviceTitle}</h1><p class="intro">${t.adviceText}</p>
 ${filter("advice", only, [["", t.all], ...index.themes.map((id) => [id, t.themes[id]])])}
 ${index.themes.filter((id) => !only || id === only).map((id) => `<section class="theme"><h2>${t.themes[id]}</h2><p class="intro">${t.themeText[id]}</p>${(only ? of(id) : some(of(id))).map((s) => `<article class="counsel">
-<a href="#/story/${s.id}" tabindex="-1" aria-hidden="true">${small(s, index, 110, 154)}</a>
+<a href="#/story/${s.id}" tabindex="-1" aria-hidden="true">${small(s, 110, 154)}</a>
 <div><p class="advice-text">${esc(s.advice)}</p>${saadi(s.verse.slice(0, 1))}<p class="today"><b>${t.today}</b> ${esc(s.today)}</p><p><a href="#/story/${s.id}">${esc(s.title)}</a></p></div></article>`).join("")}${only || of(id).length <= SOME ? "" : `<p class="after"><a class="button red" href="#/advice/${id}">${t.allOf} ${t.themes[id]} (${num(of(id).length, lang)})</a></p>`}</section>`).join("")}</section>`;
 }
 
@@ -124,7 +117,7 @@ ${index.books[id].map((c) => {
     const mine = index.stories.filter((s) => s.section.chapter === c);
     return `<div class="chapter" id="chapter-${c.id}"><div><h2><a href="#/read/${c.sections[0].id}">${chapterName(c, lang)}</a></h2>
 <details><summary>${num(c.sections.length, lang)} ${t.parts(c.sections.length)}</summary><ol class="parts">${c.sections.map((s) => `<li><a href="#/read/${s.id}">${listed(s, lang)}</a>${lang === "en" && !s.start.en ? ` <i>${t.onlyPersian}</i>` : ""}</li>`).join("")}</ol></details></div>
-<div class="chapter-stories">${some(mine).map((s) => `<a class="mini" href="#/story/${s.id}">${small(s, index, 60, 84)}<span><strong>${esc(s.title)}</strong><span>${esc(s.blurb)}</span></span></a>`).join("")}${mine.length > SOME ? `<a class="button red-line" href="#/stories/${c.id}">${t.chapterStories} (${num(mine.length, lang)})</a>` : ""}</div></div>`;
+<div class="chapter-stories">${some(mine).map((s) => `<a class="mini" href="#/story/${s.id}">${small(s, 60, 84)}<span><strong>${esc(s.title)}</strong><span>${esc(s.blurb)}</span></span></a>`).join("")}${mine.length > SOME ? `<a class="button red-line" href="#/stories/${c.id}">${t.chapterStories} (${num(mine.length, lang)})</a>` : ""}</div></div>`;
   }).join("")}<p class="source">${t.translation[id]} ${t.oldText}</p></section>`;
 }
 
@@ -173,10 +166,10 @@ function pictureSource(c, lang) {
   return `${t.pictureFrom} ${oldPage(c)}`;
 }
 
-/** The stories whose picture is in the gallery: "old" pages, "new" ones, or all of them, the old ones first. */
+/** The stories in the order of the gallery: "old" pages, "new" ones, or all of them, the old ones first. */
 export const pictured = (index, kind) => {
   const isNew = (s) => Boolean(index.pictures[s.id].painted);
-  const all = index.stories.filter((s) => s.painted);
+  const all = index.stories;
   return [...(kind === "new" ? [] : all.filter((s) => !isNew(s))), ...(kind === "old" ? [] : all.filter(isNew))];
 };
 const frames = (list, kind) => `<div class="gallery">${list.map((s) => `<a href="#/pictures/${s.id}${kind ? `/${kind}` : ""}"><img src="img/${s.id}-small.avif" alt="" width="440" height="616" loading="lazy"><span>${esc(s.title)}</span></a>`).join("")}</div>`;
@@ -213,7 +206,7 @@ export function story({ index, story: s, section, lang, view }) {
 <p class="buttons"><a class="button red" href="#/story/${s.id}/original">${t.readOriginal}</a></p><p class="source">${t.simpleNote}</p>`;
   const original = () => `${heading(s, view, lang)}<p class="blurb">${esc(s.blurb)}</p>${wordHint(lang, view)}${text(section, { lang, view })}${view === "fa" ? "" : `<p class="source">${t.translation[s.place[0]]}</p>`}`;
   return `<div class="reader" style="--ground:${s.colour}">
-<figure>${s.painted ? `<img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption>${pictureSource(index.pictures[s.id], lang)}</figcaption>` : leaf(s, index)}</figure>
+<figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption>${pictureSource(index.pictures[s.id], lang)}</figcaption></figure>
 <article><div class="tools"><nav class="seg" aria-label="${t.how}">${choice("", t.simple, !section)}${choice("/original", t.original, section)}</nav>${section ? viewSwitch(lang, view) : `<a class="tag" href="#/stories/${s.theme}">${t.themes[s.theme]}</a>`}<a href="#/read/${s.place}">${t.inBook}</a></div>
 ${section ? original() : simple()}
 ${turn({ before: index.stories[at - 1], after: index.stories[at + 1], prev: t.prevStory, next: t.nextStory, href: (x) => `#/story/${x.id}${end}` })}<p class="swipe-hint">${t.swipe}</p>
@@ -230,7 +223,7 @@ export function section({ index, at, section: s, lang, view }) {
 <aside><h2><a href="#/${page}">${t.books[id][0]}</a></h2><h3>${chapterName(c, lang)}</h3><ol>${c.sections.map((x) => `<li><a href="#/read/${x.id}"${x === info ? ' aria-current="page"' : ""}>${listed(x, lang)}</a></li>`).join("")}</ol></aside>
 <article><div class="tools">${viewSwitch(lang, view)}<a class="only-small" href="#/${page}">${t.chapters}</a></div>
 <p class="where">${t.books[id][0]}${t.comma} ${chapterName(c, lang)}</p>${heading(s, view, lang)}
-${mine.map((x) => `<a class="belongs" href="#/story/${x.id}">${small(x, index, 60, 84)}<span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
+${mine.map((x) => `<a class="belongs" href="#/story/${x.id}">${small(x, 60, 84)}<span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
 ${wordHint(lang, view)}${text(s, { lang, view })}
 ${view === "fa" ? "" : `<p class="source">${t.translation[id]}</p>`}
 ${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1]), prev: t.prev, next: t.next, href: (x) => `#/read/${x.id}` })}<p class="swipe-hint">${t.swipe}</p>

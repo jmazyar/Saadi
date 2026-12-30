@@ -14,7 +14,6 @@ fa.blurb: مهمانان همهٔ شب از شمع مراقبت می‌کنند�
 fa.advice: سعدی به کسی که خود را برای مال و جاه می‌سوزاند هشدار می‌دهد: آنان که برای این‌ها گردش جمع شده‌اند، وقتی تمام شود روی می‌گردانند. چیزی بیندوز که برایت بماند.
 fa.today: امروز ساعتی را به کاری بده که کسی برایش پول یا آفرین نمی‌دهد، ولی می‌دانی درست است.
 fa.alt: مهمانان از شمعی بر پایه‌ای برنجی روی می‌گردانند و نخستین پرتو آفتاب از طاق به درون می‌تابد
-scene: In a tiled hall at dawn a tall candle still burns on a brass stand in the middle of a carpet. The guests who sat round it rise and turn away, and one bends down to put it out, while the golden sun appears through an open arch.
 In his first sermon Saadi asks his listeners to look at a candle. All night it stands on its brass dish like a sultan. People sit around it, enjoy it, and take good care of it.
 Then the true dawn breaks. At once the same people blow at the flame and cut off the candle’s head. “How strange!” someone says to them. “All night you were its servants. What has happened?”
 “The candle was dear to us as long as it burned itself up and gave us light,” they answer. “Now the sun is here. What use is a candle, and what is it to us?”
@@ -40,7 +39,6 @@ fa.blurb: بلبل همهٔ بهار برای گل آواز می‌خواند و
 fa.advice: روزهای خوش همیشگی نیستند. در بهار عمر به فکر زمستانش باش. منظور سعدی بیش از همه کار نیکی است که با خود می‌بریم.
 fa.today: امروز کاری بکن که سال دیگر از آن خوشحال باشی.
 fa.alt: بلبلی لاغر در باغی برهنه و برفی روبه‌روی موری ایستاده که بر در لانهٔ خویش است
-scene: In a leafless garden dusted with snow a thin nightingale with ruffled feathers stands before a small ant at the opening of its nest between the roots of a tree. Behind the ant grains are piled up; dry rose bushes and a black crow on a branch show the winter.
 A nightingale had its nest on a branch in a garden. Under the same tree lived a weak little ant. Day and night the nightingale flew about the roses and sang its lovely songs. Day and night the ant gathered seeds. The nightingale was proud of its own voice. The ant looked on and thought: “What good will come of all this talk? That will be seen another time.”
 Spring went and autumn came. Thorns took the place of the roses, and the crow sat where the nightingale had been. The leaves turned yellow and fell, and the air grew cold.
 The nightingale came back to the garden and found neither the colour of the rose nor the scent of the hyacinth. It had no strength left, and its song died. Then it remembered: “Did not an ant live under this tree and gather seeds? I shall go to its door. After all, we are neighbours.”
@@ -68,7 +66,6 @@ fa.blurb: زانوی مرد بزرگی درد می‌کند و تنهاست. پ�
 fa.advice: رفتار ما وقتی کسی نمی‌بیند نشان می‌دهد که هستیم. برای خداشناس هیچ لحظه‌ای بی‌گواه نیست.
 fa.today: امروز کاری را چنان با دقت انجام بده که انگار کسی تماشایت می‌کند.
 fa.alt: پیرمردی در اتاقی خالی راست بر حصیری نشسته و دست بر زانوی دردمندش گذاشته است
-scene: In a bare whitewashed room with one arched window an old man with a white beard sits upright and respectfully on a reed mat, one hand resting on his aching knee. A friend at the door speaks to him with concern, and light falls on the empty space before him.
 A great and pious man had a pain in his knee. “Stretch out your leg for a while,” people said to him. “You are alone, after all.”
 “I am not alone,” he answered. “God is here, and I would be ashamed to forget good manners in His presence.”
 مرد بزرگ و پارسایی زانودرد داشت. به او گفتند: «کمی پایت را دراز کن. تو که تنهایی.»
@@ -90,7 +87,6 @@ fa.blurb: بنده‌ای حبشی توبه می‌کند و پذیرفته می
 fa.advice: درِ بخشایش به روی همه باز است. اما دل حساس را شرم از دوست بیشتر می‌لرزاند تا ترس از کیفر.
 fa.today: اگر از کاری پشیمانی، همین امروز بگو.
 fa.alt: مردی با جامهٔ سفید کنار در مسجدی زیر پرتوی زرین دست بر چهره گرفته و گریه می‌کند
-scene: At the door of a simple mosque with palm trunks for pillars a dignified dark-skinned man in a white robe weeps with his hands before his face. A ray of golden light falls on him from the sky, and a few men look at him with compassion. The Prophet is not shown.
 An Abyssinian servant came to the Prophet. “I have done something that should not be done,” he said. “Is there repentance for me?” “There is,” said the Prophet. “It is God who accepts the repentance of His servants.” The man repented and went away.
 After a while he came back. “Messenger of God,” he asked, “did God see me while I was doing that shameful thing?”
 “How should He not have seen?” was the answer. “No eye turns in deceit and no thought passes through a breast, but God knows it and sees it.”
@@ -116,7 +112,6 @@ fa.blurb: شبی بایزید از خدا می‌پرسد تا کی باید د�
 fa.advice: آنچه میان ما و عزیزترین خواستهٔ ما ایستاده، بیشتر وقت‌ها خودبینی خود ماست.
 fa.today: امروز به حرف کسی گوش بده، بی آن که یک بار هم از خودت بگویی.
 fa.alt: عارفی پیر شب‌هنگام در حجره‌ای کوچک دست به دعا برداشته و خرقه‌اش زیر ستاره‌ها بر آستانهٔ در افتاده است
-scene: At night, under a deep blue sky full of gold stars, an old mystic in a thin white shirt kneels in a small domed cell with raised hands. His patched cloak lies on the doorstep behind him, and golden light flows in through the open door.
 One night Bayazid of Bistam was alone in his cell. His longing was burning in him like a fire.
 “My Lord,” he cried, “how can I reach You? How long must I burn in this separation? When will You let me drink of Your presence?”
 A voice came to him: “Bayazid, you are still you, and you have brought yourself along. If you wish to reach Us, put yourself down at the door, and come in.”
@@ -140,7 +135,6 @@ fa.blurb: نوح بیش از همه عمر کرده بود و از او می‌�
 fa.advice: بلندترین عمر هم کوتاه است. چنان زندگی نکن که انگار همیشه می‌مانی.
 fa.today: امروز از آدم سالخورده‌ای بپرس عمرش به چشم خودش چقدر بوده است.
 fa.alt: پیرمردی با عصا در خانه‌ای کوچک با دو در باز ایستاده، پشت یکی باغی است و پشت دیگری غروب آفتاب
-scene: A very old man with a long white beard, a staff and a golden flame around his head, his face veiled, stands in the middle of a small pavilion with two open doors. Through one door a spring garden is seen in morning light, through the other a golden evening sky; far off the ark rests on a mountain.
 Noah lived for one thousand two hundred years. People asked him: “You who have lived longer than any prophet, how did you find the world?”
 “I found it like a house with two doors,” he said. “I came in by one door and went out by the other.”
 نوح هزار و دویست سال عمر کرد. از او پرسیدند: «ای که از همهٔ پیغمبران بیشتر زیسته‌ای، دنیا را چگونه دیدی؟»
@@ -162,7 +156,6 @@ fa.blurb: درویشی به درِ کاخ پادشاه بلخ می‌آید و �
 fa.advice: آنچه مال خود می‌دانیم پیش از ما از دیگران بود و پس از ما از دیگران خواهد بود. ما مهمانیم.
 fa.today: امروز به یکی از چیزهایی که داری نگاه کن و بیندیش پس از تو به که می‌رسد.
 fa.alt: درویشی ژنده‌پوش با عصا و انبان میان دو صف غلام، آرام روبه‌روی شاهزاده‌ای بر درِ کاخ ایستاده است
-scene: Before the high tiled gate of a palace young king Ibrahim sits on a gilded seat, with a row of servants on either side. A dervish in a patched cloak, with a bag on his shoulder and a staff in his hand, stands calmly in front of him and points at the building.
 Ibrahim ibn Adham, king of Balkh, was sitting at the door of his palace. His servants stood in a row. Suddenly a dervish came along with a patched cloak, a bag and a staff, and was about to walk in.
 “Where are you going, old man?” asked the servants. “Into this inn,” he said. “This is the palace of the king of Balkh!” “It is an inn,” said the dervish. Ibrahim had him brought before him. “Dervish,” he said, “this is my house, and not an inn.”
 “Ibrahim, whose house was it at first?” “My grandfather’s.” “And when he passed away?” “My father’s.” “And when he passed away, whose did it become?” “Mine.” “And when you die, whose will it be?” “My son’s.”
@@ -188,7 +181,6 @@ fa.blurb: پدر و پسری بام خانه‌شان را درست می‌کن�
 fa.advice: خانه همیشه جایی برای تعمیر دارد. نگذار همهٔ وقتی را بگیرد که برای کارهای مهم‌تر داری.
 fa.today: امروز یک تعمیر کوچک را به فردا بگذار و وقتش را به آدمی بده.
 fa.alt: پدر و پسری با گل و ماله بر بام خانه‌ای به کوچه نگاه می‌کنند
-scene: On the flat roof of a small mud-brick house a father and his grown son, with a basket of clay and wooden trowels, stop working and look down respectfully into the lane, from where a golden light shines up. Palm trees and other roofs stand behind them. The Prophet is not shown.
 Abdullah, the son of Umar, used to tell this: “One day my father and I were building something on the roof of our house. The Prophet passed by.”
 “He said to me: ‘Abdullah, tell your father that the Day of Judgement is nearer than you think, while you are building your house.’”
 عبدالله، پسر عمر، تعریف می‌کرد: «روزی با پدرم بر بام خانه‌مان چیزی می‌ساختیم. پیغمبر از کنار ما گذشت.»
@@ -210,7 +202,6 @@ fa.blurb: مهمانی سه بار به خلیفه سلام می‌کند و پ�
 fa.advice: نمازت را درست بخوان، به هیچ ستمگری یاری نرسان و به وعدهٔ خدا دل‌استوار باش. این سه وصیت خلیفه به دوستش بود.
 fa.today: امروز به یک کار که می‌دانی ناعادلانه است نه بگو.
 fa.alt: خلیفه‌ای با جامه‌ای ساده بر خاک نشسته و خرقه‌ای را وصله می‌زند و مهمانی روبه‌رویش ایستاده است
-scene: In an empty room without carpet or cushion the pale, thin caliph Umar ibn Abd al-Aziz in a plain robe sits on the bare earth, sewing a patched cloak with needle and thread. A visitor in a blue robe stands at the door with his hand on his heart, astonished.
 Maymun ibn Mihran told this: “When Umar ibn Abd al-Aziz was caliph, I went to greet him. I found him sitting on the bare ground, with no cushion, no mat and no carpet. He had a patched cloak in his hands and was mending it.”
 “Three times I greeted him, and he was so busy that he did not notice. The fourth time he answered: ‘Maymun, my hour is near, and the ship of my life has come to deep water. I have no good works to show in that great gathering. All I have is my good hope in God’s mercy.’”
 “‘Hear three counsels from me and keep them always before your heart. Do not neglect your prayers. Do not go along with any oppressor in any matter, for helping oppressors brings nothing but punishment. And hold firmly to God’s promise.’”
@@ -234,7 +225,6 @@ fa.blurb: سیصد سر از کنگره‌های کاخ آویخته است: س�
 fa.advice: نزدیکی به خدا به شهر و سرزمین نیست. هر که با دل پاک بجوید، همین حالا هم نزدیک است.
 fa.today: امروز دربارهٔ هیچ‌کس از روی زادگاهش داوری نکن.
 fa.alt: کعبه به سوی زنی پارسا آمده است و عارفی پیر با شگفتی نگاه می‌کند
-scene: In a palace room of a foreign land a dignified grown princess in a rose robe and white veil sits on a carpet and points upwards. Above her head a small shining black Kaaba floats in a ring of golden light, and an old mystic in a patched cloak stares at it in wonder. No heads are shown.
 Ibrahim Khawass often said to his pupils: “I wish I were the dust under that woman’s feet!” They begged him to tell them who she was. “One day,” he said, “I walked out into the desert, lost in joy, and came to a land of unbelievers. There I saw a palace with three hundred heads hanging from its battlements. ‘The king has a daughter who has gone mad,’ people told me. ‘Those are the heads of the wise men who failed to cure her.’”
 “I went in to the king and offered to heal her. ‘Look at the battlements,’ he said. ‘I have looked,’ I answered, ‘and then I came in.’ So they took me to her. When I entered, she called to her maid: ‘Bring my veil!’ ‘My lady,’ said the maid, ‘so many doctors came, and you never covered yourself.’ ‘Those were not men,’ she answered. ‘This one is.’”
 “‘Peace be upon you,’ I said. ‘And upon you, son of Khawass.’ ‘How do you know me?’ ‘He who showed you the way to us let me know you. My heart is full of pain. Have you a drink that will comfort it?’ The verse came to my lips: ‘Hearts find rest in the remembrance of God.’ She sighed and fainted.”
@@ -262,7 +252,6 @@ fa.blurb: تیری به مرغی می‌خورد و مرغ می‌پرسد: تو
 fa.advice: منظور سعدی این است که خدا چیزی از خود در ما نهاده و همان ما را به او می‌رساند. خودت را بشناس تا راه را پیدا کنی.
 fa.today: امروز پنج دقیقه آرام بنشین و از خودت بپرس دلت به راستی در آرزوی چیست.
 fa.alt: مرغی سفید در آسمان آبی سر برگردانده و به تیر پرداری در کنارش نگاه می‌کند، بالای تپه‌های زرین
-scene: High in a lapis sky with curling gold clouds a large white bird turns its head and looks at an arrow flying close beside its wing; the feathers on the arrow are white like its own. Far below an archer stands small among golden hills. No blood or wound.
 Someone shot an arrow at a bird, and it struck. The bird looked back and asked the arrow: “How could you reach me?”
 “They put something of yours into me,” said the arrow, “and that is what brought me to you. It was you who drew me to yourself.” The arrow was winged with a bird’s feathers.
 So it is with us, says Saadi. God has put a jewel into you, for He breathed His spirit into man. That is the key to His house. When you know yourself, you know Him.
@@ -286,7 +275,6 @@ fa.blurb: گاوی با چشم بسته همهٔ روز راه می‌رود و 
 fa.advice: سعدی خداشناسان را به این گاو مانند می‌کند: هر چه پیش بروند، باز سرگشته همان جای نخست‌اند. این که بدانیم نمی‌دانیم، خود گونه‌ای دانستن است.
 fa.today: امروز هر جا راست بود بگو «نمی‌دانم».
 fa.alt: گاوی چشم‌بسته گرد تیر عصاری می‌گردد و کاروانی از شتران از دور می‌گذرد
-scene: Under a brick dome open to the side a white ox with a red cloth over its eyes walks in a circle, harnessed to the wooden beam of an oil press, and an old miller pours sesame seed. Through the arch a merchant’s caravan of camels is seen moving along a road through golden hills.
 A merchant’s camel walks day and night, and stage after stage of the road lies behind it.
 The ox at the oil mill walks day and night too. Its eyes are covered, and it goes round and round. “I wonder how many miles I have come?” it thinks.
 In the evening they take the cloth from its eyes. It looks about, and it is standing on the same spot as before.
@@ -312,7 +300,6 @@ fa.blurb: جنید را پس از مرگ در خواب می‌بینند و می
 fa.advice: کار نیکی که پنهان می‌کنی از بسیاری کارها که دیده و ستوده می‌شود سنگین‌تر است.
 fa.today: امروز کار خوبی بکن و به هیچ‌کس نگو.
 fa.alt: مردی تنها بر بامی تاریک زیر ستاره‌ها نماز می‌خواند و همهٔ شهر در خواب است
-scene: On a flat roof at night a man in a plain white robe bows in prayer on a small rug, alone under a deep blue sky with gold stars and a thin moon. Around him lie the sleeping roofs and blue domes of Baghdad, and one oil lamp stands by his side.
 After Junayd of Baghdad had died, someone saw him in a dream. “What has God done with you?” they asked.
 “All those acts of worship are gone with the wind,” he answered. “Nothing was of any use to me but two short prayers that I said in the dark of the night.”
 جنید بغدادی را پس از مرگ در خواب دیدند. پرسیدند: «خدا با تو چه کرد؟»
@@ -334,7 +321,6 @@ fa.blurb: عابدی چهل سال با دمش بیماران را شفا می�
 fa.advice: هیچ‌کس چون مدت‌ها نیک بوده در امان نیست. غرور در را باز می‌کند و هر گناهی که پنهان شود، گناه بزرگ‌تری می‌خواهد.
 fa.today: اگر خطایی کرده‌ای، همین امروز بگو، پیش از آن که ناچار شوی با خطای دیگری بپوشانی‌اش.
 fa.alt: عابدی ریش‌دار با جامهٔ آبی و دستار سفید تنها زانو زده و اندیشناک به پایین نگاه می‌کند
-scene: At sunrise the hermit Barsisa, in a white robe, stands proudly on the roof of his stone cell and breathes a blessing over a crowd of sick and blind people who sit below on the grass. Behind a rock the devil, as a dark old man with a staff, watches him with narrowed eyes.
 Among the children of Israel lived a hermit named Barsisa. For forty years he had turned away from the world. Every year thousands of sick people gathered around his cell. When the sun rose, he stepped onto the roof and breathed over them once, and they were healed. The poor man came to believe that he was somebody. And all this time the devil was waiting for one weak moment.
 The king’s daughter fell ill, and no doctor could help her. Her three brothers, kings themselves, all dreamed in one night that they should take her to Barsisa. They left her with him and went out into the fields. Then the devil lit a fire in the hermit’s mind. Barsisa gave way and did her a great wrong.
 The devil came in, in the shape of an old man. “Take heart,” he said, “people make mistakes, and God is generous. Only see that the brothers do not find out. Kill her and hide her in the earth, and say that she went away while you were praying.” And Barsisa did it. The brothers believed him and went to look for their sister.
@@ -362,7 +348,6 @@ fa.blurb: محمود روزها نیرومندترین سلطان است. شب �
 fa.advice: سعدی می‌گوید پادشاهان خوب شب بر درِ خدا گدایی می‌کنند و روز بر سر مردم پادشاهی. هر که قدرتی دارد، باید یادش باشد از کجا آمده است.
 fa.today: امروز به یکی از کامیابی‌هایت فکر کن و به همهٔ کسانی که در آن یاری‌ات کردند.
 fa.alt: پادشاهی با خرقهٔ درویشان در نور شمع سر بر زمین گذاشته و تاج و جامهٔ زرینش کنار اتاق است
-scene: At night in a plain palace chamber lit by one candle Sultan Mahmud in a patched dervish cloak bows with his forehead to the bare floor. His jewelled crown, sword and golden robe lie on a chest in the shadow, and stars show in the window.
 When night came, Sultan Mahmud took off his royal robe and put on the cloak of a dervish. Then he laid his head on the ground before God.
 “Lord of glory,” he said, “the kingdom is Your kingdom, and this servant is Your servant. It was not won by the strength of my arm and the blow of my sword. You gave it. Now give me strength and victory too, for You are the giver.”
 شب که می‌شد، سلطان محمود جامهٔ شاهی را از تن درمی‌آورد و خرقهٔ درویشان می‌پوشید. آن‌گاه در پیشگاه خدا سر بر زمین می‌گذاشت.
@@ -384,7 +369,6 @@ fa.blurb: خلیفه‌ای از بهلول دانا پند می‌خواهد و
 fa.advice: سرانجام تنها کرده‌های خود را با خود می‌بریم. هر روز خودمان آن را برمی‌گزینیم.
 fa.today: امروز پیش از یکی از تصمیم‌هایت از خودت بپرس کدام یک از این دو را با خود خواهی برد.
 fa.alt: بهلول با چوبدستی و جامه‌ای ساده روبه‌روی خلیفه‌ای بر تخت دو دست خالی‌اش را نشان می‌دهد
-scene: In a blue-tiled audience hall Bahlul, barefoot, with a stick, a simple cloak and a friendly face, stands before the caliph’s golden throne and holds out both open, empty hands. The caliph leans forward and listens thoughtfully.
 “Give me some advice,” said a caliph to Bahlul.
 “Nothing can be taken from this world to the next but reward and punishment,” said Bahlul. “Now the choice is yours.”
 خلیفه‌ای به بهلول گفت: «مرا پندی بده.»
@@ -406,7 +390,6 @@ fa.blurb: حاکم کیسهٔ زری را می‌خواهد که از مرده�
 fa.advice: سعدی می‌گوید پادشاهان پدر یتیمان‌اند و باید بهتر از پدر غمخوارشان باشند. هرگز از کسی که نمی‌تواند از خودش دفاع کند چیزی نگیر.
 fa.today: امروز کاری کن که حق کسی به دستش برسد.
 fa.alt: مردی ریش‌دار با جامهٔ آبی پسربچه‌ای را پیش پادشاهی می‌آورد که در کاخش بر فرش نشسته است.
-scene: In a hall with a red carpet an honest guardian in a brown robe leads a small child, who hugs a purse of gold, before the ruler. The ruler has come down from his throne and bends over the child with tears in his eyes, his hand on its head.
 A man died and left a purse of gold and a little child. The ruler of that time sent to the guardian and demanded the gold.
 The guardian put the gold into the child’s arms and brought them both to the ruler. “This gold is not mine,” he said. “It belongs to this child. If you want it, take it from him, so that you can give it back to him on the Day of Judgement.”
 The ruler was shaken by these words. He wept and kissed the child’s head and eyes. “How could I bear the burden of such a wrong on that day?” he said. He sent the gold back to the guardian, and ordered bread, clothes and all that the child needed until he was grown.
@@ -430,7 +413,6 @@ fa.blurb: شبلی پیش پادشاهی می‌آید و می‌بیند با �
 fa.advice: سعدی می‌گوید بازی گه‌گاه برای رفع خستگی خوب است. اما کسی که کار مردم به گردن اوست، نباید تا آنان منتظرند بازی کند.
 fa.today: امروز پیش از بازی و سرگرمی، کاری را که کسی چشم به راهش است تمام کن.
 fa.alt: دو مرد زیر درخت بید دو سوی صفحهٔ شطرنج نشسته‌اند و دیگران بازی را تماشا می‌کنند
-scene: On a palace balcony a king and his vizier sit on a carpet over a chessboard with carved pieces and look up, embarrassed. The dervish Shibli in a patched blue cloak stands before them and points to a group of petitioners waiting at the gate below.
 Shibli came into the presence of a king. He found the king and his vizier busy with a game of chess.
 “Well done!” he said. “You were put in this place for the sake of justice, and you are playing games?”
 شبلی به مجلس پادشاهی رفت. دید شاه با وزیرش سرگرم شطرنج است.
@@ -452,7 +434,6 @@ fa.blurb: انوشیروان را پس از مرگ در خواب می‌بینن
 fa.advice: داد دو دست دارد: با یکی جلو بدکار را می‌گیرد و با دیگری بی‌گناه را نگه می‌دارد. سعدی آن را در پادشاهی از دینی دیگر هم بزرگ می‌دارد.
 fa.today: امروز از کسی که بی‌دلیل سرزنش می‌شود دفاع کن.
 fa.alt: انوشیروان با جامهٔ آبی میان پرده‌های سرخ بر تخت نشسته و درباریان پایین تختش نشسته‌اند
-scene: In a cloud of gold and blue above a sleeping man, King Nushirvan with a Sasanian crown sits peacefully under a blossoming tree by a stream, with deer grazing near him. Below, the sleeper lies on a simple bed beside a lamp.
 Nushirvan the Just was counted among the unbelievers. Yet someone saw him in a dream in a pleasant and happy place. “How did you win this place?” he was asked.
 “I had no pity on the guilty,” he said, “and I did not hurt the innocent.”
 انوشیروان دادگر را از کافران می‌شمردند. با این همه او را در خواب در جایی خوش و خرم دیدند و پرسیدند: «این جایگاه را از چه یافتی؟»
@@ -474,7 +455,6 @@ fa.blurb: ذوالنون به پادشاه می‌گوید عاملش مردم �
 fa.advice: دادی که دیر برسد به درد ستمدیده نمی‌خورد. جلو ستم را همین حالا بگیر و خودت هم از آن سود نبر.
 fa.today: امروز کاری را که مدت‌هاست می‌گویی «یک روز انجامش می‌دهم» انجام بده.
 fa.alt: عارفی پیر با پادشاهی که سربه‌زیر انداخته محکم سخن می‌گوید و پیکی بر اسب سوار می‌شود
-scene: In a palace courtyard with palm trees the old mystic Dhul-Nun in a white cloak speaks firmly to a king on a low throne, who lowers his eyes in shame. In the background a messenger with a rolled letter mounts his horse in haste.
 Dhul-Nun the Egyptian said to a king: “I have heard that the governor you sent to such a province stretches out his hand against the people and oppresses them.”
 “One day I shall give him what he deserves,” said the king.
 “Yes,” said Dhul-Nun, “one day you will, when he has taken everything from the people. Then you will force it out of him with beatings and put it into your own treasury. What good does that do to the poor man and the peasant?”
@@ -500,7 +480,6 @@ fa.blurb: پادشاهی روز فرمان می‌دهد خمخانه‌های �
 fa.advice: تنها کسی حق دارد از دیگران چیزی بخواهد که خودش آن را رعایت کند.
 fa.today: امروز پیش از آن که به کسی خرده بگیری، ببین خودت همان کار را نمی‌کنی.
 fa.alt: سربازان در زیرزمینی خم‌های بزرگ را می‌شکنند و شاه بر ایوان بالا به سبدی انگور اشاره می‌کند
-scene: The picture has two levels: below, soldiers with clubs break tall clay wine jars in an arched cellar; above, on an evening balcony, the king points to a basket of purple grapes and speaks to his companions, while a dervish in the corner raises a warning finger.
 A king ordered the cellars of the wine sellers to be broken up.
 In the evening he said to his companions: “We have set aside the grapes of such and such a garden for pressing.”
 A man of insight heard it. “You who said ‘Do no evil’,” he said, “do none yourself.”
@@ -524,7 +503,6 @@ fa.blurb: عاملی با اسکندر رک و راست بحث می‌کند و 
 fa.advice: وجدان آسوده زبان را آزاد می‌کند. و فرمانروای خوب کسی است که هیچ‌کس نیازی به ترس از او نداشته باشد.
 fa.today: امروز حرف راستی را که در دل نگه داشته‌ای بگو.
 fa.alt: مردی در باغ پیش تخت زرین اسکندر ایستاده و با او سخن می‌گوید و درباریان و نگهبانان تماشا می‌کنند
-scene: Before a golden throne under a parasol an official in a plain green robe, with an open account book in his hand, stands upright and speaks calmly. Alexander, crowned and in armour, leans forward with a curious look, and the courtiers around hold their breath.
 An honest official was arguing his case before Alexander, and he spoke freely. “Are you not afraid of me?” asked Alexander.
 “Why should I be?” said the man. “Whoever acts honestly need not even be afraid of God. Fear comes from the servant’s dishonesty or from the master’s injustice, and this servant is safe from both.”
 عاملی درستکار پیش اسکندر دلیل می‌آورد و بی‌پروا حرف می‌زد. اسکندر گفت: «از من نمی‌ترسی؟»
@@ -546,7 +524,6 @@ fa.blurb: پادشاهی نگران روز قیامت است و از زاهدی 
 fa.advice: نگرانی از آینده به درد کسی نمی‌خورد. حالا کار درست را بکن تا بعد نترسی.
 fa.today: امروز یکی از نگرانی‌هایت برای فردا را به یک کار تبدیل کن و انجامش بده.
 fa.alt: شاهزاده‌ای با سپرش زیر درختی بزرگ در کنار آب میان دو زاهد ریش‌دار نشسته که یکی سازی در دست دارد است.
-scene: Among violet and turquoise rocks an old hermit sits at the mouth of his cave. A king in a splendid robe has dismounted and stands before him with a worried face, his hand on his heart, while a groom holds the white horse.
 “I am very troubled by the terror of the Day of Judgement,” said a king to a hermit.
 “Fear God today,” said the hermit, “and do not be afraid tomorrow.”
 پادشاهی به زاهدی گفت: «از هول قیامت سخت نگرانم.»
@@ -568,7 +545,6 @@ fa.blurb: خلیفه‌ای کارگزاری را برای یک دینار بر�
 fa.advice: اندازهٔ خطا مهم نیست. مهم این است که آدم از کردنش باک داشته باشد یا نه. بدی‌های بزرگ از کوچک آغاز می‌شود.
 fa.today: امروز در یک چیز کوچک که کسی متوجهش نمی‌شود درستکار باش.
 fa.alt: فرمانروایی سرخ‌پوش در کوشک نشسته و مردم در حیاط با دست‌های برآورده خواهش می‌کنند
-scene: In a hall with a green carpet a caliph in black and gold holds up one shining gold coin between two fingers before a group of pleading nobles. At the side the dismissed official stands with bowed head, his inkstand and account book on the floor.
 A caliph found out that one of his officials had been dishonest over a single dinar. He dismissed him.
 A few days later some great men spoke up for him. “Do not shut this servant out of the court for such a small sum,” they said.
 “The sum is not the point,” said the caliph. “The point is this: if he takes money and feels no fear, he will shed the people’s blood and feel no sorrow.”
@@ -592,7 +568,6 @@ fa.blurb: سلطان می‌خواهد جواهر بازرگانی را بخرد
 fa.advice: اعتماد از قدرت و بهای گران باارزش‌تر است. مرد بزرگ حرف راست را خوب می‌شنود و به خودش نگاه می‌کند.
 fa.today: امروز اگر کسی حقیقت ناخوشایندی به تو گفت، اول از او تشکر کن.
 fa.alt: بازرگانی طبلهٔ بستهٔ جواهر را پیش سلطانی گرفته و سلطان اندیشناک دست به چانه برده است
-scene: In a palace hall a travelling merchant in a striped robe and dusty boots holds a closed round box inlaid with mother-of-pearl against his chest and speaks politely to a sultan. The sultan on his throne has put a hand to his chin and thinks; a camel with bales waits outside the arch.
 A merchant had a box full of jewels. The sultan of that time sent for him and asked to buy them.
 “Sultan,” said the merchant, “I have been away from house and home for a year. When I left, my wife told me: ‘Do no business except with one who fears God and is honest and trustworthy.’”
 The sultan spoke to him kindly and looked after him. “Go now,” he said, “until I see the fear of God and honesty and trustworthiness in myself. Then I shall buy.”
@@ -616,7 +591,6 @@ fa.blurb: نیازمند چگونه می‌تواند شاهی را که پشت 
 fa.advice: کسی که کار مردم به دست اوست باید در دسترس باشد، چون نگهبانان همیشه آنچه را می‌شنوند به گوش او نمی‌رسانند.
 fa.today: امروز کاری کن که کسی به‌آسانی بتواند پیدایت کند و وقتی آمد جوابش را بده.
 fa.alt: پیرزنی زنجیری با زنگ‌های زرین را بر درختی در میدان می‌کشد و شاهی در کاخ بر بستر نیم‌خیز شده است
-scene: At night an old woman in a patched veil pulls a long chain hung with golden bells that is fastened to a plane tree in the town square. The chain runs over the palace wall to a balcony, where King Nushirvan with his crown beside him sits up on his bed and listens.
 Kings should sit where they can hear a cry for justice, says Saadi, for the doorkeepers and officers do not always tell them what the people need.
 Nushirvan the Just had a chain with bells tied to it. One end lay under his pillow, and the other was fastened to a tree in the square.
 Whoever had an urgent need shook the chain, and the king heard.
@@ -640,7 +614,6 @@ fa.blurb: پیری بسیار سالخورده از قبیلهٔ سعدی بیم
 fa.advice: زندگی برای پیرترین و بیمارترین آدم هم شیرین است. با آنان شکیبا باش و قدر روزهای سبک خودت را بدان.
 fa.today: امروز کمی کنار آدمی پیر یا بیمار بنشین و به ساعت نگاه نکن.
 fa.alt: مردی بسیار پیر از بستر بیماری نیم‌خیز شده و کفش و عصایش را می‌خواهد و سعدی جوان خود را پس کشیده است
-scene: In a village house a very old, thin man with a long white beard half rises from his sickbed, points indignantly at his shoes and stick by the door, and scolds. Young Saadi, who had bent down to whisper to him, draws back embarrassed, and relatives watch from the doorway.
 In Saadi’s tribe there was an old man who had seen more of the world than the phoenix. He lived a hundred and fifty years, or a hundred and sixty. Then his strength broke. He stopped eating and lay down, and his illness dragged on. Day and night there was nothing but “ah!” and “oh!” He suffered, and everyone in the house suffered with him.
 When his life seemed to be at its last hour, Saadi whispered to him gently: “Shall we pray for you to get well, or for an easy end?”
 “Be quiet, do not talk like that!” said the old man. “Am I a fool, that I should wish to die? Have you grown tired of the sight of me, that you are in such a hurry for my death? If you are ashamed of me, I will go. Shiraz is not so small. I have been here long enough. I am off: bring me my shoes and my stick!”
@@ -666,7 +639,6 @@ fa.blurb: شاهی از اسب می‌افتد و گردنش خشک می‌شو�
 fa.advice: کسی را که یاری‌ات کرده، همین که بی‌نیاز شدی فراموش نکن. و اگر دیگران ناسپاس بودند، تو باز نیکو بمان.
 fa.today: امروز از کسی تشکر کن که مدت‌هاست دیگر به کمکش نیازی نداری.
 fa.alt: شاهی تاج بر سر در کوشک خود نشسته و کنارش حکیمی با دستار سفید بزرگ و ردای نارنجی است
-scene: In a palace hall with a tiled wall a king on his throne turns his head haughtily away. The doctor, an old man in a blue robe with a small bag of herbs, leaves with a hurt look and hands a sprig of a plant to his servant, while courtiers whisper.
 A sultan’s horse stumbled, and the poor king fell to the ground unconscious. After that he could not turn his head on his shoulders, like an elephant. Many wise men examined him and admitted that they could not help. Then one doctor twisted his face back and made his joints soft again.
 The next day the doctor hurried to the court and hoped for a kind welcome. But the ungrateful king turned his face away from him. The doctor went out and said angrily: “I turned his head until he was well, and now the wretch turns his head from me.”
 He gave his servant a herb and told him: “Tonight, make smoke with this in his chamber.” Then he packed his things and left, for it is not wise to stay without respect. In the morning the king rose and could turn his face neither left nor right. They looked for the clever man, but lightning is not seen twice. “I did wrong,” the king kept saying, “because I did no good.”
@@ -694,7 +666,6 @@ fa.blurb: صاحب‌دیوان پنج پرسش و پانصد دینار برا�
 fa.advice: نادرستی بی آن که کسی فریاد بزند هم آشکار می‌شود. دانا آن را چنان نرم و نکته‌سنج می‌گوید که همه می‌فهمند.
 fa.today: امروز اگر باید اشتباه کسی را بگویی، راهی پیدا کن که شرمنده‌اش نکند.
 fa.alt: سعدی در خانقاهش در شیراز می‌نویسد، پرندگان گردش دانه می‌چینند و پیکی با کیسهٔ زر نگاهش را می‌دزدد
-scene: In the garden of a small dervish house in Shiraz, Saadi with a medium grey beard, a white turban and a brown cloak sits on a carpet and writes a letter. Doves and sparrows peck grain around him, and a messenger in travelling clothes holds a purse and looks aside uneasily.
 Shams al-Din, the great vizier, sent Saadi a letter with five questions. Which is better, a demon or a man? What should I do with an enemy who will not become my friend? Who is better, one who has made the pilgrimage or one who has not? Who is better, a descendant of Ali or an ordinary man? And will you accept this turban and these five hundred dinars, for your birds?
 In Isfahan the messenger thought: “I have often seen the master send Saadi loads of gold, and he would not take it. He only took a little for the birds’ grain. So let me count as one of the birds!” He took out a hundred and fifty dinars and left them in a merchant’s shop. When Saadi read the letter, he saw what the man had done. He said nothing, and asked him to come for the answer the next day.
 The vizier opened the answer. Demons flee from those who read the Quran, Saadi had written, but beware of the man who would steal it. To an enemy give first advice, then prison, then a chance to repent, then an oath; and if he is still wicked, he is asking for his end. A pilgrim who hurts people is no pilgrim. That title belongs to his camel, which eats thorns and carries the load. And of a descendant of Ali who drinks and plays dice: “I fear that on the last day the Prophet will be so busy pleading for him that he has no time for us.”
@@ -722,7 +693,6 @@ fa.blurb: آباقا، فرمانروای مغول، می‌بیند وزیرا�
 fa.advice: پادشاه چوپان است و خراج مزد چوپانی اوست. حرف راست را به نیرومندترین کس هم می‌شود گفت، اگر خوب گفته شود.
 fa.today: امروز از خودت بپرس برای کسانی که به تو وابسته‌اند چوپان خوبی هستی یا نه.
 fa.alt: خان مغول تاج بر سر بر تخت نشسته، دست بر سینه گذاشته و به دانشمندی ریش‌سفید گوش می‌دهد که روبه‌رویش روی فرش زانو زده است
-scene: In a splendid tent Abaqa Khan in Mongol dress and a feathered hat sits on a golden throne and wipes tears from his eyes. Saadi, with a medium grey beard, white turban and brown pilgrim’s cloak, stands upright before him and speaks; the two vizier brothers watch anxiously.
 On his way home from the pilgrimage Saadi came to Tabriz. He wished to see his old friends, the vizier Shams al-Din and his brother Ala al-Din. They greeted him with such respect that Sultan Abaqa, who was with them, was astonished. “This Shams al-Din has been with me for years,” he said, “and he knows that I am king of the face of the earth. Yet he has never shown me the honour that he showed this man!”
 “Who was that?” he asked, when the brothers were back on their horses. “Lord, he was my father,” said Shams al-Din. “But you told me that your father was dead!” “He is our father and our teacher. The name of Saadi of Shiraz, whose words are famous in the world, must have reached the king.” “Bring him to me,” said Abaqa.
 For days Saadi refused. In the end he went for his friends’ sake. When he was about to leave, the king said: “Give me some advice.” “Nothing can be taken from this world to the next but reward and punishment,” said Saadi. “Now the choice is yours.” “Say it in verse!” said the king.
@@ -750,7 +720,6 @@ fa.blurb: سرهنگان بقالان شیراز را وادار می‌کنند
 fa.advice: خطا را به صاحبان قدرت بگو، شاید خبر ندارند. و هر که از ستمی باخبر شد، باید آن را برای همه درست کند، نه تنها برای کسی که شکایت کرده است.
 fa.today: امروز به کسی که می‌تواند خطایی را درست کند چیزی بنویس.
 fa.alt: برادر سعدی کنار سبدهای خرما در دکانش ایستاده و حاکم نامه‌ای کوچک را با لبخند می‌خواند
-scene: In the bazaar of Shiraz a worried grocer stands in his small shop between tall baskets of dates, an officer’s seal on them. On the other side, in a palace arch, the ruler in a green robe reads a small letter and smiles, and a herald with a drum already sets out.
 When Shams al-Din Tazikuy governed Shiraz, the officers took dates from the peasants for very little. Then they forced the grocers to buy them at a high price. The ruler knew nothing of this. Some loads were also sent to Saadi’s brother, who had a shop by the gate of the palace. He went to Saadi and told him everything.
 Saadi was troubled. He took a piece of paper and wrote: “I know for certain that you have no news of my brother’s state. They force dates upon him. His children have nothing to live on, they would eat the dates, and there is no money to pay. And then you send a collector who beats him so that he cannot get out of his house.”
 The ruler read it and laughed. At once he had it cried through the town that everyone who had been forced to take dates should come to him. He questioned them all, punished the officers, and made them give the money back to those who had paid.

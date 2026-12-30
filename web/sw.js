@@ -93,10 +93,14 @@ const LATER = [
   "preacher-teeth", "twisted-neck", "bound-thief", "rawhide-coat", "slap-and-shirt", "no-donkey", "jurist-and-drunkard",
   "somnath-rope", "hazelnut-mouth", "feet-in-clay", "fayd-camel-driver", "shroud-speech", "jamshid-silkworm", "enemy-gravestone",
   "veil-and-dust", "ring-for-date", "king-friend-lost", "cheat-curses-devil", "festival-crowd", "mordad-harvest", "sweat-of-shame",
-  "abyssinia-chains", "damghan-beating", "kaaba-circled-her", "barsisa-hermit", "orphans-gold", "shibli-chess", "nushirvan-dream",
-  "honest-before-alexander", "fear-today", "one-dinar", "stiff-neck-king", "abaqa-khan",
+  "abyssinia-chains", "damghan-beating", "sanaa-grave", "not-my-own-painter", "idol-and-fly", "muezzin-and-old-drunkard", "candle-at-dawn",
+  "nightingale-ant", "never-alone-knee", "abyssinian-tears", "bayazid-leave-yourself", "noah-two-doors", "palace-is-an-inn", "roof-repair",
+  "umar-three-counsels", "kaaba-circled-her", "bird-and-arrow", "oil-mill-ox", "junayd-two-prayers", "barsisa-hermit", "mahmud-night-cloak",
+  "bahlul-choose", "orphans-gold", "shibli-chess", "nushirvan-dream", "dhulnun-governor", "broken-wine-jars", "honest-before-alexander",
+  "fear-today", "one-dinar", "jewel-box-merchant", "chain-of-bells", "man-of-150", "stiff-neck-king", "five-questions",
+  "abaqa-khan", "dates-by-force",
 ];
-FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
+FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));
 
 // On a very slow connection, the saved copy is used after this long instead of waiting on.

@@ -6,7 +6,6 @@
 // data/stories/xx.json  the stories in simple words in one language: { id: { title, blurb, advice, today, alt, text, verse } }
 // data/pictures.json    the old pages that the pictures are from: { id: { title, artist, date, place, licence, url } };
 //                         "hero" is the first page; { painted: true } is a picture painted with AI.
-//                         A story that is not in it has no painting yet: a page with its verse stands there (see leaf in views.js)
 // data/dictionary.json  the meaning of the words of the two books, in Persian (see dictionary.js)
 // data/moein.json       the complete Moein dictionary, for the search page
 //
@@ -44,7 +43,7 @@ export async function loadIndex(lang) {
   index ??= connect(data);
   index.pictures = pictures;
   for (const item of [...index.chapters, ...index.sections]) item.title = item[lang];
-  for (const s of index.stories) Object.assign(s, texts[s.id], { painted: s.id in pictures, meaning: texts[s.id].verse, verse: s.lines ??= s.verse });
+  for (const s of index.stories) Object.assign(s, texts[s.id], { meaning: texts[s.id].verse, verse: s.lines ??= s.verse });
   return index;
 }
 

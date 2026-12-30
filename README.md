@@ -34,7 +34,7 @@ This app tells nearly all of these stories in simple words, with their advice, a
 
 ## The stories
 
-The stories come from the Gulistan, the Bustan and Saadi’s other works. The best-known ones have a picture: many are pages from old Persian manuscripts, the others are new, in the same manner. The rest show a verse in a painted border until their picture is ready. Among the stories:
+The stories come from the Gulistan, the Bustan and Saadi’s other works. Every story has a picture: many are pages from old Persian manuscripts, the others are new, in the same manner. Among the stories:
 
 - **The servant in the boat**, who feared the sea until he had been in the water.
 - **The children of Adam**, on feeling the pain of others.
@@ -100,7 +100,7 @@ After the first visit the app also opens without internet, with all stories, the
 - **Missing parts:** 120 of the 510 parts of the two books have no English here, nearly all of them in the Bustan. Two tales of the Gulistan are in the English translation only. The app says so where it happens.
 - **Simple stories and advice:** written for this app from Saadi's text, with the help of AI. The English verses in them are new translations. Corrections are welcome.
 - **Dictionary:** the Persian dictionary of Mohammad Moein, from a [data set](https://huggingface.co/datasets/Maani/MoeinPersi-Fa) that its publisher marks as CC0. Small words, old forms and names that it lacks were added for this app.
-- **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/), cropped and cleaned. The other pictures, the borders and the icon were painted with AI (OpenAI Codex) in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
+- **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/), cropped and cleaned. The other pictures, the borders and the icon were painted with AI in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
 - **Fonts:** Alegreya, Alegreya Sans, Noto Nastaliq Urdu and Vazirmatn, under the [SIL Open Font License](web/fonts/OFL.txt).
 
 Found a mistake in a text or its translation? Please [open an issue](https://github.com/jmazyar/Saadi/issues). A sister app tells the stories of the [Shahnameh](https://github.com/jmazyar/Shahnameh).
