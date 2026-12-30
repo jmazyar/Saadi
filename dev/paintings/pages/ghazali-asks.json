@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "A Discourse Between Muslim Theologians",
   "artist": "Attributed to Govardhan",

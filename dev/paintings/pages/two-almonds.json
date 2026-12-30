@@ -1,14 +1,15 @@
 {
  "page": "File:The poet with his friends in the orchard at night, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di.jpg",
  "crop": [
-  491,
-  1250,
-  3054,
-  4881
+  173,
+  173,
+  3180,
+  5213
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "The poet with his friends in the orchard at night, from Prince Baysunghur's Gulistan of Sa'di",
   "artist": "Unknown artist, Herat",

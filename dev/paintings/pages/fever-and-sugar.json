@@ -1,14 +1,15 @@
 {
  "page": "File:Sheikh Ruzbihan al-Baqli reclining before a brazier.jpg",
  "crop": [
-  425,
-  1095,
-  1240,
-  2250
+  127,
+  127,
+  2413,
+  3061
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Sheikh Ruzbihan al-Baqli reclining before a brazier, from the Majalis al-Ushshaq",
   "artist": "Unknown artist",

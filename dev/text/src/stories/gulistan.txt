@@ -894,12 +894,12 @@ en.blurb: A boatman can pull only one of two drowning men out of the water. Why 
 en.verse: “As long as you can, do not scratch anyone’s heart, for there are thorns on this road. Help the poor man in his need, for you too will have needs one day.”
 en.advice: Whoever does good does it for himself, and whoever does evil does it against himself. Both come back to us.
 en.today: Help a stranger on the way with something that takes you two minutes.
-en.alt: A boatman in the waves holds on to one man beside a sinking boat, while another man’s hand is still above the whirlpool and passengers watch from a ship
+en.alt: A boatman swims below a large ship and holds on to one man, while another man floats alone in the water; nobles in turbans sit on the deck
 fa.title: دو برادر در گرداب
 fa.blurb: ملاحی از دو غریق تنها یکی را از آب می‌گیرد. چرا همین یکی را؟
 fa.advice: هر که نیکی کند به خود کرده و هر که بدی کند باز به خود کرده است. هر دو به ما برمی‌گردد.
 fa.today: امروز در راه به ناشناسی کمکی کن که دو دقیقه بیشتر وقت نمی‌گیرد.
-fa.alt: ملاحی میان موج‌ها مردی را کنار قایقی در حال غرق شدن گرفته، دست مرد دیگری هنوز بالای گرداب است و سرنشینان کشتی نگاه می‌کنند
+fa.alt: ملاحی پایین یک کشتی بزرگ شنا می‌کند و مردی را گرفته، مرد دیگری تنها در آب مانده و بزرگان دستاربه‌سر روی عرشه نشسته‌اند
 scene: On a dark blue sea with curling silver waves a small boat goes down. A strong boatman swims with one man held under his arm, a second man’s hand reaches out of a whirlpool, and Saadi and several nobles lean over the rail of a painted ship.
 Saadi was sitting in a ship with a company of great men. Behind them a small boat sank, and two brothers fell into a whirlpool. “Save them both,” said one of the great men to the boatman, “and I will give you fifty dinars for each.”
 The boatman jumped into the water. By the time he had rescued one, the other was dead.
@@ -1235,12 +1235,12 @@ en.blurb: A holy man who once walked on the sea nearly drowns in the pool of a m
 en.verse: “You show your face and then you hold back. You make your own market brisk and our fire hot.”
 en.advice: The great moments of the soul do not last. Even for the best people they come and go.
 en.today: Remember one of your best moments, and do not blame yourself because today is an ordinary day.
-en.alt: An old sheikh with a dripping robe climbs out of a mosque pool with the help of two men, among arches and blue tiles
+en.alt: An old sheikh in a red robe stands barefoot on the dark sea without sinking, while two fishermen on the shore pull in their net
 fa.title: شیخی که در حوض افتاد
 fa.blurb: پارسایی که روزی بر روی دریا راه رفته بود نزدیک است در حوض مسجد غرق شود.
 fa.advice: حال‌های خوشِ جان پایدار نیستند. برای بهترین آدم‌ها هم می‌آیند و می‌روند.
 fa.today: یکی از بهترین لحظه‌های زندگی‌ات را به یاد بیاور و خودت را سرزنش نکن که امروز روزی معمولی است.
-fa.alt: شیخی پیر با جامهٔ خیس به کمک دو مرد از حوض مسجد بیرون می‌آید و گرداگردش طاق‌ها و کاشی‌های آبی است
+fa.alt: شیخی پیر با جامهٔ سرخ پابرهنه روی دریای تیره ایستاده و فرو نمی‌رود و دو ماهیگیر در ساحل تورشان را می‌کشند
 scene: In the courtyard of the mosque of Damascus an old sheikh in a soaked robe is pulled from the edge of a pool by two men. His turban floats on the water, and worshippers look on in surprise from the arches.
 There was a holy man from Lebanon whose high rank and wonders were famous among the Arabs. One day he came into the great mosque of Damascus and washed for prayer at the edge of the Kallasa pool. His foot slipped, he fell in, and he got out only with great trouble.
 After the prayer one of his companions said: “Something puzzles me, if I may ask.” “What is it?” “I remember that the sheikh walked on the western sea and his feet did not get wet. What happened today, that you almost died in water no deeper than a man?”
@@ -2517,12 +2517,12 @@ en.blurb: Hatim Tai, the most generous of men, meets a wood gatherer who will no
 en.verse: “Whoever eats bread from his own work owes no thanks to Hatim Tai.”
 en.advice: To give is noble, and so is not needing gifts. Earn your own bread whenever you can.
 en.today: Do something for yourself that you usually leave to somebody else.
-en.alt: A man in green holds out his hand from a hill above a river, in which a man is swimming; below, men cut wood and load it on a donkey
+en.alt: A man bent under a great bundle of thorns meets Hatim Tai and his companions in the desert; behind them a woman stirs a cooking pot beside a black tent
 fa.title: مردی بزرگوارتر از حاتم
 fa.blurb: حاتم طایی، بخشنده‌ترین مردم، خارکنی را می‌بیند که به مهمانی او نمی‌آید.
 fa.advice: بخشیدن بزرگواری است و بی‌نیاز بودن هم. تا می‌توانی نان از کار خود بخور.
 fa.today: کاری را که همیشه به دیگری می‌سپاری امروز خودت انجام بده.
-fa.alt: مردی سبزپوش از بالای تپه‌ای کنار رود، که مردی در آن شناور است، دستش را دراز کرده و پایین، مردان هیزم می‌برند و بار خر می‌کنند
+fa.alt: مردی که زیر پشتهٔ بزرگی از خار خم شده در بیابان به حاتم طایی و همراهانش رسیده و پشت سرشان زنی کنار چادری سیاه دیگ را هم می‌زند
 Hatim Tai was famous everywhere for his generosity. Someone asked him: “Have you ever seen or heard of a person in this world with a nobler spirit than yours?”
 “Yes,” said Hatim. “One day I had forty camels killed for a feast for the Arab chiefs. Then I had something to do at the edge of the desert, and there I saw a man who had gathered a bundle of thorn wood.”
 “I asked him: ‘Why do you not go to Hatim’s feast? Everybody is sitting at his table.’”

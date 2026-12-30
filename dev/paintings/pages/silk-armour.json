@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "The vizier dissuades the king of Bahilistan from executing the dervish who asks for his daughter’s hand in marriage, from a Tuti-nama (Tales of a Parrot): Seventh Night",
   "date": "c. 1560",

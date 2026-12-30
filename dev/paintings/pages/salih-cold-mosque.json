@@ -1,14 +1,15 @@
 {
  "page": "File:\"Interior Reception\", Folio 36r from a Bustan of Sa`di MET DT4824.jpg",
  "crop": [
-  500,
-  1309,
-  1745,
-  3122
+  399,
+  332,
+  2127,
+  3443
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Interior reception, folio 36r from a Bustan of Sa'di",
   "date": "c. 1525–35",

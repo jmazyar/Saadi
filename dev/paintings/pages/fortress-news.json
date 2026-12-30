@@ -1,14 +1,15 @@
 {
  "page": "File:\"Hurmuzd I's Last Testament to Prince Bahram I\", Folio 535r from the Shahnama (Book of Kings) of Shah Tahmasp MET DP107173.jpg",
  "crop": [
-  1242,
-  1949,
-  2022,
-  3133
+  845,
+  811,
+  2426,
+  3195
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Hurmuzd I's last testament to Prince Bahram I, folio 535r from the Shahnama of Shah Tahmasp",
   "artist": "Aqa Mirak",

@@ -1,12 +1,14 @@
 {
  "page": "File:Kalila wa Dimna - The lion devoured the bull.png",
  "crop": [
-  232,
-  90,
-  1626,
-  2174
+  19,
+  0,
+  2097,
+  2176
  ],
  "panel": null,
+ "border": "medallions",
+ "whole": true,
  "credit": {
   "title": "The lion and the bull, from a Kalila wa Dimna made in Herat",
   "artist": "",
@@ -14,6 +16,5 @@
   "place": "Topkapı Palace, Istanbul, R. 1022, folio 46v",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Kalila_wa_Dimna_-_The_lion_devoured_the_bull.png"
- },
- "border": "medallions"
+ }
 }

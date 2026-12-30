@@ -1,14 +1,15 @@
 {
  "page": "File:A party at night, from the Bustan (Orchard) of Sa`di (CBL Per 236).jpg",
  "crop": [
-  247,
-  375,
-  969,
-  1401
+  210,
+  36,
+  1035,
+  1539
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "A party at night, from the Bustan (Orchard) of Sa'di, folio 59b",
   "artist": "Possibly Mirza Ali",

@@ -1,13 +1,20 @@
 {
- "page": "whirlpool-brothers-painted.webp",
- "painted": true,
+ "page": "whirlpool-brothers-page.webp",
  "crop": [
   0,
   0,
-  1024,
-  1536
+  2400,
+  3501
  ],
- "panel": "tr",
- "fresh": 0,
- "border": "green"
+ "panel": null,
+ "fresh": 0.4,
+ "border": "green",
+ "whole": true,
+ "credit": {
+  "title": "The story of the drowning man, from a Gulistan of Sa'di",
+  "date": "c. 1560",
+  "place": "Shiraz; McGill University Library, Montreal, Rare Books and Special Collections, Persian Leaves MSP 22",
+  "licence": "Public domain",
+  "url": "https://archive.org/details/McGillLibrary-rbsc_isl_msp-leaf_022-19691"
+ }
 }

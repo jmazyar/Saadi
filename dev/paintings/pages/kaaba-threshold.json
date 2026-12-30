@@ -1,14 +1,15 @@
 {
  "page": "File:Majnūn at the Kaʿba (folio 114b) Khamsa of Nizami, British Library, Or. 6810.jpg",
  "crop": [
-  149,
-  1083,
-  1182,
-  2823
+  86,
+  74,
+  1704,
+  3346
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "Majnun at the Ka'ba, folio 114b from a Khamsa of Nizami",
   "date": "1494",

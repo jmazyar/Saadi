@@ -1,13 +1,20 @@
 {
- "page": "damascus-tank-painted.webp",
- "painted": true,
+ "page": "File:Sa'di. Golestān, mid-16th century, Bukhara (BNF, Supplément persan 1958), folio 26v.jpg",
  "crop": [
-  0,
-  0,
-  1024,
-  1536
+  85,
+  225,
+  800,
+  1335
  ],
- "panel": "tl",
- "fresh": 0,
- "border": "rose"
+ "panel": null,
+ "fresh": 0.3,
+ "border": "lapis",
+ "whole": true,
+ "credit": {
+  "title": "The holy man who walked on the sea, from a Gulistan of Sa'di",
+  "date": "mid-16th century",
+  "place": "Bukhara; Bibliothèque nationale de France, Paris, Supplément persan 1958, folio 26v",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sa'di._Golestān,_mid-16th_century,_Bukhara_(BNF,_Supplément_persan_1958),_folio_26v.jpg"
+ }
 }

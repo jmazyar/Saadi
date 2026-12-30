@@ -1,14 +1,15 @@
 {
  "page": "File:5Abu'l Hasan. The Hindu king Dabshalim visits Bidpay the Brahmin in his cave to learn the secret of the animal fables of Kalila and Dimna. Anvar-i Suhaili, dated 1604-1610, British Library, London.jpg",
  "crop": [
-  64,
-  62,
-  1478,
-  2264
+  38,
+  14,
+  1528,
+  2315
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "The Hindu king Dabshalim visits Bidpay in his cave, from the Anvar-i Suhayli",
   "artist": "Abu'l Hasan",

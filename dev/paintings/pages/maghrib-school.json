@@ -3,12 +3,13 @@
  "crop": [
   0,
   0,
-  1226,
+  1230,
   1892
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "Miniature from a manuscript, indoor scene",
   "date": "1528",

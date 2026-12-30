@@ -1,13 +1,15 @@
 {
  "page": "File:\"Laila and Majnun in School\", Folio 129 from a Khamsa (Quintet) of Nizami MET DT232547.jpg",
  "crop": [
-  192,
-  388,
-  2052,
-  3166
+  146,
+  239,
+  2107,
+  3516
  ],
  "panel": null,
  "fresh": 0.45,
+ "border": "plain",
+ "whole": true,
  "credit": {
   "title": "Layla and Majnun at school, from a Khamsa of Nizami",
   "artist": "",
@@ -15,6 +17,5 @@
   "place": "Metropolitan Museum of Art, New York, 13.228.7, folio 129",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:%22Laila_and_Majnun_in_School%22,_Folio_129_from_a_Khamsa_(Quintet)_of_Nizami_MET_DT232547.jpg"
- },
- "border": "plain"
+ }
 }

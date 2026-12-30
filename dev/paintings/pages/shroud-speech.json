@@ -1,14 +1,15 @@
 {
  "page": "File:Mourning the death of Laylāʼs husband, Ibn Salām.png",
  "crop": [
-  256,
-  495,
-  1337,
-  2136
+  192,
+  64,
+  1600,
+  2194
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Mourning the death of Layla's husband, Ibn Salam, from a Khamsa of Nizami",
   "artist": "Ascribed to Bihzad",

@@ -1,15 +1,15 @@
 {
  "page": "File:Копия Amir Khalil. A youth is marooned by an angry boatman. Sa'di, Gulistan. f.29v. Chester Beatty Library, Dublin..jpg",
  "crop": [
-  140,
-  520,
-  3670,
-  5800
+  53,
+  213,
+  3811,
+  5877
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "green",
- "wide": true,
+ "whole": true,
  "credit": {
   "title": "A youth is marooned by an angry boatman, from the Gulistan of Sa'di, folio 29v",
   "artist": "Amir Khalil",

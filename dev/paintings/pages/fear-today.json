@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "plain",
+ "whole": true,
  "credit": {
   "title": "Prince and ascetics, from the Late Shah Jahan Album",
   "artist": "Govardhan",

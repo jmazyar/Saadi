@@ -1,14 +1,15 @@
 {
  "page": "File:Bustan (Orchard) of Sa'di MET DT11502.jpg",
  "crop": [
-  250,
-  906,
-  1652,
-  3089
+  133,
+  518,
+  1775,
+  3297
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Bustan (Orchard) of Sa'di",
   "date": "1522–23",

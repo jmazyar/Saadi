@@ -1,14 +1,15 @@
 {
  "page": "File:Govardhan. Sa'adi Meets Frend in a Garden. ca. 1644 Page from Gulistan. Private Collection.jpg",
  "crop": [
-  165,
-  478,
-  1386,
-  2208
+  77,
+  58,
+  1481,
+  2609
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Sa'di meets a friend in a garden, from a Gulistan",
   "artist": "Govardhan; calligrapher Sultan Ali Mashhadi",

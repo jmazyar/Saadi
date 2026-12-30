@@ -1,14 +1,15 @@
 {
  "page": "File:Folio from a Gulistan (Rosegarden) by Sa'di; verso- Sa'di's companion frightened by tribes from the ... - Google Art Project.jpg",
  "crop": [
-  533,
-  1664,
-  1706,
-  3509
+  412,
+  1072,
+  1869,
+  3772
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "Sa'di's companion frightened by robbers, folio from a Gulistan (Rose Garden) of Sa'di",
   "date": "text dated 1468, painting repainted c. 1645",

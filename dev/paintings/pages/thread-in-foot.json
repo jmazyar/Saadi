@@ -1,14 +1,15 @@
 {
  "page": "File:\"A Religious Devotee Summoned to Pray for the King's Recovery\", Folio from a Bustan (Orchard) of Sa'di MET sf13-228-23-f30r.jpg",
  "crop": [
-  197,
-  480,
-  1066,
-  1777
+  155,
+  98,
+  1132,
+  1962
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "medallions",
+ "whole": true,
  "credit": {
   "title": "“A Religious Devotee Summoned to Pray for the King's Recovery”, folio from a Bustan of Sa'di",
   "artist": "Unknown artist",

@@ -1,12 +1,14 @@
 {
  "page": "File:1. SIGNED MAHMUD MUZAHHIB, VISIT TO A DERVISH, list from Gulistan Saadi, BUKHARA, DATED AH 968 (1560-61) AD Christie's — копия.jpg",
  "crop": [
-  110,
-  452,
-  1446,
-  2448
+  23,
+  37,
+  1525,
+  2588
  ],
  "panel": null,
+ "border": "plain",
+ "whole": true,
  "credit": {
   "title": "The king visits a dervish, from a Gulistan of Saadi",
   "artist": "Mahmud Muzahhib",
@@ -14,6 +16,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:1._SIGNED_MAHMUD_MUZAHHIB,_VISIT_TO_A_DERVISH,_list_from_Gulistan_Saadi,_BUKHARA,_DATED_AH_968_(1560-61)_AD_Christie's_—_копия.jpg"
- },
- "border": "plain"
+ }
 }

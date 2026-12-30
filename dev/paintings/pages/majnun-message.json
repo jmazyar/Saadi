@@ -1,14 +1,15 @@
 {
  "page": "File:Majnūn visited by Salīm in the desert.png",
  "crop": [
-  398,
-  688,
-  1365,
-  2156
+  192,
+  443,
+  1582,
+  2208
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Majnun visited by Salim in the desert, from a Khamsa of Nizami",
   "artist": "Ascribed to Bihzad",

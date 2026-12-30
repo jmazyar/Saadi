@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Miniature from a manuscript, outdoor scene",
   "date": "1528",

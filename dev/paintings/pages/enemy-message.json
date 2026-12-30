@@ -1,14 +1,15 @@
 {
  "page": "File:Ахмад Газали, беседующий с учеником.jpg",
  "crop": [
-  215,
   0,
-  1063,
-  1232
+  0,
+  1181,
+  1346
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Ahmad Ghazali talking to a disciple, from the Majalis al-Ushshaq",
   "artist": "Unknown artist; scribe Farid al-Katib",

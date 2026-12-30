@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "Courtyard Scene",
   "date": "early 17th century",

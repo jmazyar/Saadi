@@ -1,14 +1,15 @@
 {
  "page": "File:\"Buzurjmihr Appears at Nushirvan's Fifth Assembly\", Folio 622r from the Shahnama (Book of Kings) of Shah Tahmasp MET DP107182.jpg",
  "crop": [
-  1026,
-  1369,
-  2118,
-  3115
+  557,
+  886,
+  2307,
+  3186
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "medallions",
+ "whole": true,
  "credit": {
   "title": "Buzurjmihr appears at Nushirvan's fifth assembly, folio 622r from the Shahnama of Shah Tahmasp",
   "artist": "Muzaffar Ali",

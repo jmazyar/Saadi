@@ -1,21 +1,20 @@
 {
- "page": "File:\"The Anecdote of the Man Who Fell into the Water\", Folio 44r from a Mantiq al-tair (Language of the Birds) MET DP132956.jpg",
+ "page": "File:Sa'di. Golestān, mid-16th century, Bukhara (BNF, Supplément persan 1958), folio 33v.jpg",
  "crop": [
-  491,
-  650,
-  1774,
-  2433
+  85,
+  225,
+  790,
+  1325
  ],
  "panel": null,
- "fresh": 0.4,
+ "fresh": 0.3,
  "border": "grey",
  "whole": true,
  "credit": {
-  "title": "The man who fell into the water, from the Mantiq al-Tair of Attar",
-  "artist": "",
-  "date": "1487",
-  "place": "Metropolitan Museum of Art, New York, folio 44r",
-  "licence": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%22The_Anecdote_of_the_Man_Who_Fell_into_the_Water%22,_Folio_44r_from_a_Mantiq_al-tair_(Language_of_the_Birds)_MET_DP132956.jpg"
+  "title": "Hatim Tai and the thorn cutter, from a Gulistan of Sa'di",
+  "date": "mid-16th century",
+  "place": "Bukhara; Bibliothèque nationale de France, Paris, Supplément persan 1958, folio 33v",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sa'di._Golestān,_mid-16th_century,_Bukhara_(BNF,_Supplément_persan_1958),_folio_33v.jpg"
  }
 }

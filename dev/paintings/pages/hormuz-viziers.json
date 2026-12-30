@@ -1,14 +1,15 @@
 {
  "page": "File:The elders pleading before Hurmuzd on behalf of the young Khusraw.png",
  "crop": [
-  253,
-  600,
-  1291,
-  2176
+  155,
+  101,
+  1609,
+  2213
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "The elders pleading before Hurmuzd on behalf of the young Khusraw, from a Khamsa of Nizami",
   "artist": "Ascribed to Bihzad",

@@ -8,7 +8,7 @@ A recipe (pages/ID.json):
   "crop"     [x0, y0, x1, y1] in pixels of that file: the part that fills the frame (the height follows from the width and the border)
   "fresh"    how much the colours are cleaned, 0 to 1 (0.5)
   "border"   the painted border round the picture: the name of a file in pages/borders/ ("medallions", "green", "grey", "lapis", "rose" or "plain")
-  "whole"    true for an old page with writing at its edges: the whole crop is shown, and plain paper fills what is left of the window
+  "whole"    true for an old page of which nothing may be cut: the whole crop is shown, and plain paper fills what is left of the window
   "wide"     true for an old page that loses nothing in the wide border of the new pictures; the other old pages have a narrower one
   "credit"   of an old page: title, artist, date, place, licence, url
   "painted"  true for a new picture
@@ -148,12 +148,18 @@ def narrow(name):
     return np.vstack([half, half[::-1]]), (left, top, 1000 * S - left, 1400 * S - top)
 
 
+def paper(name):
+    """The colour of the paper round a whole page: that of its border, or a light one with the dark borders."""
+    border = cv2.imread(str(HERE / f"pages/borders/{'rose' if name in ('green', 'lapis') else name}.webp"))
+    return np.median(border[:, 4:40].reshape(-1, 3), 0)
+
+
 def make(sid):
     r = json.loads((HERE / f"pages/{sid}.json").read_text())
     x0, y0, x1, y1 = r["crop"]
     out, (left, top, right, bottom) = (frame if r.get("painted") or r.get("wide") else narrow)(r["border"])
     if r.get("whole"):
-        out[top:bottom, left:right] = cv2.imread(str(HERE / "pages/borders/plain.webp"))[4:24, 40:60].mean((0, 1))  # paper
+        out[top:bottom, left:right] = paper(r["border"])
         cv2.rectangle(out, (left, top), (right, bottom), (32, 40, 60), 2)
         z = min((right - left) / (x1 - x0), (bottom - top) / (y1 - y0))
         w, h = round((x1 - x0) * z), round((y1 - y0) * z)

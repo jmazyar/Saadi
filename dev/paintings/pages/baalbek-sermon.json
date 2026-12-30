@@ -1,14 +1,15 @@
 {
  "page": "File:Incident in a Mosque.jpg",
  "crop": [
-  177,
-  440,
-  1335,
-  2243
+  86,
+  141,
+  1346,
+  2289
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Incident in a mosque, from a Divan of Hafiz (object 1999.300.2)",
   "artist": "Shaykh Zada",

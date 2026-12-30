@@ -1,14 +1,15 @@
 {
  "page": "File:Mir Musavvir - Ədalətli Nuşirəvan və vəzir.JPG",
  "crop": [
-  933,
-  962,
-  2418,
-  3463
+  57,
+  115,
+  2556,
+  3953
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "Nushirvan the Just and his vizier, from a Khamsa of Nizami",
   "artist": "Mir Musavvir",

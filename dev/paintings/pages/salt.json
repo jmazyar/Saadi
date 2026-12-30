@@ -1,14 +1,14 @@
 {
  "page": "File:\"The Feast of Sada\", Folio 22v from the Shahnama (Book of Kings) of Shah Tahmasp MET DP107689.jpg",
  "crop": [
-  337,
-  316,
-  1867,
-  2601
+  243,
+  200,
+  2214,
+  3329
  ],
  "panel": null,
  "border": "green",
- "wide": true,
+ "whole": true,
  "credit": {
   "title": "The feast of Sada, from the Shahnama of Shah Tahmasp",
   "artist": "Attributed to Sultan Muhammad",

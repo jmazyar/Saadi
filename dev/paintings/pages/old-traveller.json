@@ -1,13 +1,15 @@
 {
  "page": "File:Rustam recovers Rakhsh from Afrasiyab's herd, illustrated folio (f.295r.) from The Shahnameh of Shah Tahmasp (detail 12).jpg",
  "crop": [
-  290,
+  0,
   113,
-  1550,
+  1741,
   2000
  ],
  "panel": null,
  "fresh": 0.25,
+ "border": "green",
+ "whole": true,
  "credit": {
   "title": "Rustam recovers Rakhsh from Afrasiyab's herd (detail), folio 295r of the Shahnama of Shah Tahmasp",
   "artist": "attributed to Mirza Ali",
@@ -15,6 +17,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Rustam_recovers_Rakhsh_from_Afrasiyab's_herd,_illustrated_folio_(f.295r.)_from_The_Shahnameh_of_Shah_Tahmasp_(detail_12).jpg"
- },
- "border": "green"
+ }
 }

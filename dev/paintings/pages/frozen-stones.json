@@ -1,14 +1,15 @@
 {
  "page": "File:The robber-chief changes his opinion of the poet, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di. 1427.jpg",
  "crop": [
-  486,
-  927,
-  2646,
-  4386
+  48,
+  48,
+  3830,
+  4570
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "plain",
+ "whole": true,
  "credit": {
   "title": "The robber chief changes his opinion of the poet, from Prince Baysunghur's Gulistan of Sa'di",
   "date": "1427",

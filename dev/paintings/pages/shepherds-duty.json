@@ -1,14 +1,15 @@
 {
  "page": "File:Mirza Ali 002.jpg",
  "crop": [
-  398,
-  1263,
-  2164,
-  4041
+  264,
+  467,
+  3431,
+  5095
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "The king who became the disciple of a hermit sage, from the Haft Awrang of Jami",
   "artist": "Mirza Ali",

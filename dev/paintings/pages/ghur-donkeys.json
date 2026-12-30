@@ -1,14 +1,15 @@
 {
  "page": "File:Ghurid Tyrant in a Village, from a copy of the Bustan of Sa‘di. Mandu, c. 1500, for Nasir al-Din Khalji (1500–1510 Sultan of Malwa). Delhi, National Museum of India, 48.6 H.-4, folio 48a.jpg",
  "crop": [
-  655,
-  760,
-  1574,
-  2156
+  0,
+  0,
+  1704,
+  2426
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "The Ghurid tyrant in a village, from a Bustan of Sa'di made in Mandu, folio 48a",
   "date": "c. 1500",

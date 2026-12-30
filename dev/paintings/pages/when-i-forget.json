@@ -1,14 +1,15 @@
 {
  "page": "File:The devotee who helped the king to settle the petitioners' complaint.jpg",
  "crop": [
-  697,
-  1049,
-  2249,
-  3530
+  42,
+  34,
+  2386,
+  4543
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "medallions",
+ "whole": true,
  "credit": {
   "title": "The devotee who helped the king to settle the petitioners' complaint, from the Anvar-i Suhayli, folio 130v",
   "artist": "Anant",

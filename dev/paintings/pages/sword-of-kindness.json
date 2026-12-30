@@ -1,14 +1,15 @@
 {
  "page": "File:3 Aqa Riza. The Feast of the King of Yemen. Signed Aqa Riza. Anwar-i Suhaili, dated 1604-1610. British Library, London..jpg",
  "crop": [
-  120,
-  521,
-  1377,
-  2534
+  14,
+  14,
+  1518,
+  2665
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "plain",
+ "whole": true,
  "credit": {
   "title": "The feast of the king of Yemen, from the Anvar-i Suhayli",
   "artist": "Aqa Riza",

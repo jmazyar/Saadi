@@ -1,14 +1,15 @@
 {
  "page": "File:Basawan. Alexander Visits the Sage Plato in his Mountain Cave, Folio from a Khamsa (Quintet) of Amir Khusrau Dihlavi. 1597-98 Metropolitan Museum N-Y.jpg",
  "crop": [
-  595,
-  1648,
-  1702,
-  3256
+  115,
+  141,
+  2303,
+  3445
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Alexander Visits the Sage Plato in his Mountain Cave, from a Khamsa of Amir Khusrau Dihlavi",
   "artist": "Basawan",

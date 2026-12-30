@@ -716,12 +716,12 @@ en.blurb: The Mongol ruler Abaqa sees his mighty viziers bow to a stranger. He w
 en.verse: “The king who watches over his people, may his taxes be lawful for him, for they are a shepherd’s wage. But if he is no shepherd of the people, may they be snake’s poison to him, for whatever he eats is taken from them unjustly.”
 en.advice: A ruler is a shepherd, and the taxes are his wage. A true word may be said even to the mightiest, if it is said well.
 en.today: Ask yourself today whether you are a good shepherd for those who depend on you.
-en.alt: Saadi speaks to a Mongol khan on his throne, who wipes tears from his eyes
+en.alt: A crowned Mongol khan on his throne, a hand on his chest, listens to a white-bearded scholar who kneels on a carpet before him
 fa.title: سعدی پیش خان مغول
 fa.blurb: آباقا، فرمانروای مغول، می‌بیند وزیران بزرگش به مردی غریب احترام می‌گذارند و می‌خواهد بداند کیست.
 fa.advice: پادشاه چوپان است و خراج مزد چوپانی اوست. حرف راست را به نیرومندترین کس هم می‌شود گفت، اگر خوب گفته شود.
 fa.today: امروز از خودت بپرس برای کسانی که به تو وابسته‌اند چوپان خوبی هستی یا نه.
-fa.alt: سعدی با خان مغول که بر تخت نشسته سخن می‌گوید و خان اشک از چشم پاک می‌کند
+fa.alt: خان مغول تاج بر سر بر تخت نشسته، دست بر سینه گذاشته و به دانشمندی ریش‌سفید گوش می‌دهد که روبه‌رویش روی فرش زانو زده است
 scene: In a splendid tent Abaqa Khan in Mongol dress and a feathered hat sits on a golden throne and wipes tears from his eyes. Saadi, with a medium grey beard, white turban and brown pilgrim’s cloak, stands upright before him and speaks; the two vizier brothers watch anxiously.
 On his way home from the pilgrimage Saadi came to Tabriz. He wished to see his old friends, the vizier Shams al-Din and his brother Ala al-Din. They greeted him with such respect that Sultan Abaqa, who was with them, was astonished. “This Shams al-Din has been with me for years,” he said, “and he knows that I am king of the face of the earth. Yet he has never shown me the honour that he showed this man!”
 “Who was that?” he asked, when the brothers were back on their horses. “Lord, he was my father,” said Shams al-Din. “But you told me that your father was dead!” “He is our father and our teacher. The name of Saadi of Shiraz, whose words are famous in the world, must have reached the king.” “Bring him to me,” said Abaqa.

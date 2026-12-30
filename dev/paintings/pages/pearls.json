@@ -1,13 +1,15 @@
 {
  "page": "File:Episode uit de liefdesgeschiedenis van Laila en Majnun, de vermagerde Majnun zit in een landschap met een man en zijn kameel, AK-MAK-1250.jpg",
  "crop": [
-  275,
-  318,
-  2488,
-  3624
+  125,
+  142,
+  2662,
+  4844
  ],
  "panel": null,
  "fresh": 0.7,
+ "border": "green",
+ "whole": true,
  "credit": {
   "title": "Majnun in the wilderness with a man and his camel",
   "artist": "",
@@ -15,6 +17,5 @@
   "place": "Rijksmuseum, Amsterdam, AK-MAK-1250",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Episode_uit_de_liefdesgeschiedenis_van_Laila_en_Majnun,_de_vermagerde_Majnun_zit_in_een_landschap_met_een_man_en_zijn_kameel,_AK-MAK-1250.jpg"
- },
- "border": "green"
+ }
 }

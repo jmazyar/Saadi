@@ -1,14 +1,15 @@
 {
  "page": "File:Fol 64. Bandits attack the caravan of Aynie and Ria; Haft Awrang, Jami, Freer & Sackler Gallery.png",
  "crop": [
-  599,
-  935,
-  3042,
-  4847
+  244,
+  81,
+  3414,
+  5202
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "plain",
+ "whole": true,
  "credit": {
   "title": "Bandits attack the caravan of Aynie and Ria, folio 64 from the Haft Awrang of Jami",
   "artist": "Shaykh Muhammad",
