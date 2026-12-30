@@ -1,0 +1,21 @@
+{
+ "page": "barsisa-hermit-page.webp",
+ "crop": [
+  0,
+  0,
+  2400,
+  3200
+ ],
+ "panel": null,
+ "fresh": 0.3,
+ "border": "plain",
+ "whole": true,
+ "credit": {
+  "title": "A kneeling holy man, from the album of Prince Salim",
+  "artist": "Mir Sayyid Ali",
+  "date": "c. 1556–60, its border c. 1602",
+  "place": "The Cleveland Museum of Art, Cleveland",
+  "licence": "CC0",
+  "url": "https://clevelandart.org/art/2013.295"
+ }
+}

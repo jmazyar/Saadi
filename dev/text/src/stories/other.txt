@@ -328,12 +328,12 @@ en.blurb: For forty years a hermit heals the sick with his breath, and he begins
 en.verse: “Alas for an outside covered with silver and an inside emptied of truth!”
 en.advice: Nobody is safe because he was good for a long time. Pride opens the door, and each wrong that is hidden calls for a greater one.
 en.today: If you have done something wrong, admit it today before you have to hide it with another wrong.
-en.alt: A hermit stands on the roof of his cell before a crowd of sick people, and a dark figure watches from behind a rock
+en.alt: A bearded holy man in a blue robe and a white turban kneels alone and looks down thoughtfully
 fa.title: برصیصای عابد
 fa.blurb: عابدی چهل سال با دمش بیماران را شفا می‌دهد و کم‌کم می‌پندارد خودش کسی است.
 fa.advice: هیچ‌کس چون مدت‌ها نیک بوده در امان نیست. غرور در را باز می‌کند و هر گناهی که پنهان شود، گناه بزرگ‌تری می‌خواهد.
 fa.today: اگر خطایی کرده‌ای، همین امروز بگو، پیش از آن که ناچار شوی با خطای دیگری بپوشانی‌اش.
-fa.alt: عابدی بر بام صومعه‌اش روبه‌روی انبوه بیماران ایستاده و پیکری تیره از پشت صخره‌ای تماشا می‌کند
+fa.alt: عابدی ریش‌دار با جامهٔ آبی و دستار سفید تنها زانو زده و اندیشناک به پایین نگاه می‌کند
 scene: At sunrise the hermit Barsisa, in a white robe, stands proudly on the roof of his stone cell and breathes a blessing over a crowd of sick and blind people who sit below on the grass. Behind a rock the devil, as a dark old man with a staff, watches him with narrowed eyes.
 Among the children of Israel lived a hermit named Barsisa. For forty years he had turned away from the world. Every year thousands of sick people gathered around his cell. When the sun rose, he stepped onto the roof and breathed over them once, and they were healed. The poor man came to believe that he was somebody. And all this time the devil was waiting for one weak moment.
 The king’s daughter fell ill, and no doctor could help her. Her three brothers, kings themselves, all dreamed in one night that they should take her to Barsisa. They left her with him and went out into the fields. Then the devil lit a fire in the hermit’s mind. Barsisa gave way and did her a great wrong.
@@ -446,12 +446,12 @@ en.blurb: After his death King Nushirvan is seen in a dream, in a green and happ
 en.verse: “I had no pity on the guilty, and I did not hurt the innocent.”
 en.advice: Justice has two hands: it stops those who do wrong and protects those who have done none. Saadi honours it even in a king of another faith.
 en.today: Speak up today for someone who is blamed without reason.
-en.alt: King Nushirvan sits peacefully in a flowering garden, and a sleeping man sees him in a dream
+en.alt: King Nushirvan in a blue robe sits on his throne between red curtains, his courtiers at his feet
 fa.title: خواب انوشیروان
 fa.blurb: انوشیروان را پس از مرگ در خواب می‌بینند، در جایی خوش و خرم.
 fa.advice: داد دو دست دارد: با یکی جلو بدکار را می‌گیرد و با دیگری بی‌گناه را نگه می‌دارد. سعدی آن را در پادشاهی از دینی دیگر هم بزرگ می‌دارد.
 fa.today: امروز از کسی که بی‌دلیل سرزنش می‌شود دفاع کن.
-fa.alt: انوشیروان با آرامش در باغی پرگل نشسته و مردی خفته او را در خواب می‌بیند
+fa.alt: انوشیروان با جامهٔ آبی میان پرده‌های سرخ بر تخت نشسته و درباریان پایین تختش نشسته‌اند
 scene: In a cloud of gold and blue above a sleeping man, King Nushirvan with a Sasanian crown sits peacefully under a blossoming tree by a stream, with deer grazing near him. Below, the sleeper lies on a simple bed beside a lamp.
 Nushirvan the Just was counted among the unbelievers. Yet someone saw him in a dream in a pleasant and happy place. “How did you win this place?” he was asked.
 “I had no pity on the guilty,” he said, “and I did not hurt the innocent.”
@@ -518,12 +518,12 @@ en.blurb: An official argues openly with Alexander, and Alexander asks whether h
 en.verse: “Whoever acts honestly has no fear of God; for fear comes from the servant’s dishonesty or the master’s injustice.”
 en.advice: A clear conscience makes us free to speak. And good masters are those before whom nobody needs to be afraid.
 en.today: Say one honest thing today that you have been holding back.
-en.alt: An official with a book of accounts stands upright before Alexander on his throne and speaks calmly
+en.alt: A man stands before Alexander’s golden throne in a garden and speaks to him, while courtiers and guards look on
 fa.title: مردی که از اسکندر نترسید
 fa.blurb: عاملی با اسکندر رک و راست بحث می‌کند و اسکندر می‌پرسد از من نمی‌ترسی؟
 fa.advice: وجدان آسوده زبان را آزاد می‌کند. و فرمانروای خوب کسی است که هیچ‌کس نیازی به ترس از او نداشته باشد.
 fa.today: امروز حرف راستی را که در دل نگه داشته‌ای بگو.
-fa.alt: مردی با دفتر حساب راست‌قامت پیش تخت اسکندر ایستاده و آرام سخن می‌گوید
+fa.alt: مردی در باغ پیش تخت زرین اسکندر ایستاده و با او سخن می‌گوید و درباریان و نگهبانان تماشا می‌کنند
 scene: Before a golden throne under a parasol an official in a plain green robe, with an open account book in his hand, stands upright and speaks calmly. Alexander, crowned and in armour, leans forward with a curious look, and the courtiers around hold their breath.
 An honest official was arguing his case before Alexander, and he spoke freely. “Are you not afraid of me?” asked Alexander.
 “Why should I be?” said the man. “Whoever acts honestly need not even be afraid of God. Fear comes from the servant’s dishonesty or from the master’s injustice, and this servant is safe from both.”
@@ -562,12 +562,12 @@ en.blurb: A caliph dismisses an official over a single dinar. Everybody thinks t
 en.verse: “If he takes money and feels no fear, he will shed the people’s blood and feel no sorrow.”
 en.advice: What matters is not the size of the wrong but whether a person minds doing it. Great wrongs begin with small ones.
 en.today: Be exact today about one small thing that nobody would notice.
-en.alt: A caliph holds up a single gold coin before a group of nobles, and an official stands aside with a bowed head
+en.alt: A ruler in red sits in his pavilion while people in the courtyard below plead with raised hands
 fa.title: خیانت به یک دینار
 fa.blurb: خلیفه‌ای کارگزاری را برای یک دینار برکنار می‌کند و همه آن را سختگیری می‌دانند.
 fa.advice: اندازهٔ خطا مهم نیست. مهم این است که آدم از کردنش باک داشته باشد یا نه. بدی‌های بزرگ از کوچک آغاز می‌شود.
 fa.today: امروز در یک چیز کوچک که کسی متوجهش نمی‌شود درستکار باش.
-fa.alt: خلیفه‌ای سکه‌ای زرین را پیش گروهی از بزرگان بالا گرفته و کارگزاری سربه‌زیر در کناری ایستاده است
+fa.alt: فرمانروایی سرخ‌پوش در کوشک نشسته و مردم در حیاط با دست‌های برآورده خواهش می‌کنند
 scene: In a hall with a green carpet a caliph in black and gold holds up one shining gold coin between two fingers before a group of pleading nobles. At the side the dismissed official stands with bowed head, his inkstand and account book on the floor.
 A caliph found out that one of his officials had been dishonest over a single dinar. He dismissed him.
 A few days later some great men spoke up for him. “Do not shut this servant out of the court for such a small sum,” they said.
@@ -660,12 +660,12 @@ en.blurb: A king falls from his horse and cannot move his neck. A doctor puts it
 en.verse: “When you are well again, do not offend the doctor, for you may be ill another time. Do not set your heart on daylight all at once; keep the lamp for the dark. Do good and throw it into the Tigris, for God will give it back to you in the desert.”
 en.advice: Do not forget those who helped you as soon as you no longer need them. And if others are ungrateful, stay good all the same.
 en.today: Thank someone today whose help you have long stopped needing.
-en.alt: A king on his throne turns his head away from a doctor, who leaves the hall with a hurt look
+en.alt: A crowned king in his pavilion and beside him a physician with a large white turban and an orange cloak
 fa.title: شاهی که روی گرداند
 fa.blurb: شاهی از اسب می‌افتد و گردنش خشک می‌شود. حکیمی درمانش می‌کند و سپاسی نمی‌شنود.
 fa.advice: کسی را که یاری‌ات کرده، همین که بی‌نیاز شدی فراموش نکن. و اگر دیگران ناسپاس بودند، تو باز نیکو بمان.
 fa.today: امروز از کسی تشکر کن که مدت‌هاست دیگر به کمکش نیازی نداری.
-fa.alt: شاهی بر تخت روی از حکیمی برگردانده و حکیم رنجیده از تالار بیرون می‌رود
+fa.alt: شاهی تاج بر سر در کوشک خود نشسته و کنارش حکیمی با دستار سفید بزرگ و ردای نارنجی است
 scene: In a palace hall with a tiled wall a king on his throne turns his head haughtily away. The doctor, an old man in a blue robe with a small bag of herbs, leaves with a hurt look and hands a sprig of a plant to his servant, while courtiers whisper.
 A sultan’s horse stumbled, and the poor king fell to the ground unconscious. After that he could not turn his head on his shoulders, like an elephant. Many wise men examined him and admitted that they could not help. Then one doctor twisted his face back and made his joints soft again.
 The next day the doctor hurried to the court and hoped for a kind welcome. But the ungrateful king turned his face away from him. The doctor went out and said angrily: “I turned his head until he was well, and now the wretch turns his head from me.”

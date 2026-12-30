@@ -1,0 +1,20 @@
+{
+ "page": "one-dinar-page.webp",
+ "crop": [
+  0,
+  0,
+  1053,
+  1582
+ ],
+ "panel": null,
+ "fresh": 0.3,
+ "border": "rose",
+ "whole": true,
+ "credit": {
+  "title": "Friends plead for each other before a king, from a Khamsa of Amir Khusrau Dihlavi",
+  "date": "1597–98",
+  "place": "Lahore; The Walters Art Museum, Baltimore, W.624, folio 24b",
+  "licence": "CC0",
+  "url": "https://art.thewalters.org/object/W.624/"
+ }
+}

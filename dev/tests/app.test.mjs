@@ -25,6 +25,7 @@ afterEach(async () => { if (page) { await page.context().close(); page = null; a
 
 const read = (name) => JSON.parse(readFileSync(new URL(`../../web/data/${name}.json`, import.meta.url), "utf8"));
 const { stories } = read("index"), credits = read("pictures");
+const PER_PAGE = 24, pagesOf = (n) => Math.ceil(n / PER_PAGE); // as in views.js
 
 test("starts in Persian, right to left; English can be chosen and is remembered", async () => {
   await open("", { locale: "en-US" });
@@ -98,9 +99,9 @@ test("in English a story opens with both texts", async () => {
 
 test("the stories and the advice can be cut down to a book or a theme", async () => {
   await open("#/stories");
-  assert.equal(await page.locator(".card").count(), stories.length);
+  assert.equal(await page.locator(".card").count(), PER_PAGE);
   await page.click('.filter a[href="#/stories/bustan"]');
-  await page.waitForFunction((n) => document.querySelectorAll(".card").length === n, stories.filter((s) => s.place[0] === "b").length);
+  await page.waitForSelector(`.pager a[href="#/stories/bustan/${pagesOf(stories.filter((s) => s.place[0] === "b").length)}"]`);
   await page.goto(`${url}#/advice`);
   await page.waitForSelector(".counsel");
   assert.equal(await page.locator(".theme").count(), 8);
@@ -108,7 +109,24 @@ test("the stories and the advice can be cut down to a book or a theme", async ()
   await page.waitForFunction((n) => document.querySelectorAll(".theme").length === 1 && document.querySelectorAll(".counsel").length === n, stories.filter((s) => s.theme === "kindness").length);
   await page.goto(`${url}#/gulistan`);
   await page.click('.chapter-stories a[href="#/stories/g1"]');
-  await page.waitForFunction((n) => document.querySelectorAll(".card").length === n, stories.filter((s) => s.place.startsWith("g1-")).length);
+  await page.waitForSelector(`.pager a[href="#/stories/g1/${pagesOf(stories.filter((s) => s.place.startsWith("g1-")).length)}"]`);
+});
+
+test("the stories and the pictures stand on pages, and every one of them is there", async () => {
+  await open("#/stories");
+  for (const [list, item, all] of [["stories", ".card", stories.length], ["pictures", ".gallery a", Object.keys(credits).length - 1]]) { // the picture of the first page has only its credit
+    await page.goto(`${url}#/${list}`);
+    const seen = new Set();
+    for (let at = 1; at <= pagesOf(all); at++) {
+      if (at > 1) await page.click('.pager [data-turn="next"]');
+      await page.waitForFunction((n) => document.querySelector(".pager [aria-current]")?.getAttribute("href").endsWith(n), at > 1 ? `/${at}` : list);
+      for (const href of await page.locator(item).evaluateAll((links) => links.map((a) => a.hash))) seen.add(href);
+    }
+    assert.equal(seen.size, all);
+    assert.equal(await page.locator('.pager [data-turn="next"]').count(), 0);
+    await page.goto(`${url}#/${list}/${pagesOf(all) + 1}`);
+    await page.waitForFunction(() => !document.querySelector(".pager")); // there is no such page
+  }
 });
 
 test("both books list their chapters, and lead from part to part", async () => {
@@ -226,7 +244,7 @@ test("arrow keys turn the page, the other way round in Persian", async () => {
 });
 
 test("Back returns to the same place", async () => {
-  await open("#/stories");
+  await open(`#/stories/${Math.floor(stories.findIndex((s) => s.id === "luqman") / PER_PAGE) + 1}`);
   await page.locator('.card[href="#/story/luqman"]').scrollIntoViewIfNeeded();
   await page.waitForTimeout(400);
   const y = await page.evaluate(() => scrollY);
@@ -307,7 +325,7 @@ test("a picture names the old page it is from, or says that it was painted with 
   await page.locator("#foot .credit summary").last().click();
   await page.click('#foot a[href="#/pictures"]');
   await page.waitForSelector(".gallery");
-  assert.equal(await page.locator(".gallery a").count(), Object.keys(credits).length - 1, "every story with a picture; the picture of the first page has only its credit");
+  assert.equal(await page.locator(".gallery a").count(), PER_PAGE);
   await page.click('.filter a[href="#/pictures/old"]');
   await page.waitForFunction(() => document.querySelectorAll(".gallery a").length === 1);
   await page.click(".gallery a");
@@ -330,7 +348,7 @@ test("in the gallery the arrow keys turn to the next picture, and the way leads 
 for (const lang of ["fa", "en"]) {
   test(`nothing is wider than a phone's screen, and every picture loads (${lang})`, async () => {
     await open("", { lang, viewport: { width: 360, height: 760 } });
-    for (const hash of ["#/", "#/stories", "#/advice", "#/pictures", "#/pictures/boat", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
+    for (const hash of ["#/", "#/stories", "#/stories/8", "#/advice", "#/pictures", "#/pictures/8", "#/pictures/boat", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
       await page.evaluate(() => { document.getElementById("main").innerHTML = ""; });
       await page.goto(url + hash);
       if (hash === "#/") await page.reload();

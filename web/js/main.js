@@ -1,6 +1,6 @@
 // main.js — starts the app: reads the address, shows the page for it, and answers clicks.
 //
-// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install  #/install/en (its window in English)
+// Addresses:  #/  #/stories  #/stories/2 (its page 2)  #/stories/kindness  #/stories/kindness/2  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install  #/install/en (its window in English)
 //             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
@@ -36,14 +36,18 @@ function route() {
   const [page = "", id = "", more = ""] = location.hash.replace(/^#\/?/, "").split("/");
   let text = id;
   try { text = decodeURIComponent(id); } catch { /* a broken address: used as it is */ }
-  return { page, id: text, more };
+  // The long lists have pages: #/stories/2, #/pictures/old/2
+  const list = page === "stories" || page === "pictures", number = /^[1-9]\d*$/;
+  if (list && number.test(id) && !more) return { page, id: "", more: "", at: Number(id) };
+  if (list && number.test(more)) return { page, id: text, more: "", at: Number(more) };
+  return { page, id: text, more, at: 1 };
 }
 
 /** Shows the page of the current address. With keepPlace, the page stays scrolled where it is (language or view changed). */
 async function show({ keepPlace = false } = {}) {
   const mine = ++turn;
   closeMeaning();
-  const { page, id, more } = route();
+  const { page, id, more, at: listPage } = route();
   const back = keepPlace ? { y: scrollY } : history.state?.place; // reached again with Back or Forward, or loaded again
   const { lang } = state;
   let view = state.view || (lang === "fa" ? "fa" : "both"); // until the reader chooses: Persian alone, or both next to each other
@@ -59,9 +63,9 @@ async function show({ keepPlace = false } = {}) {
     const index = await loadIndex(lang);
     if (mine !== turn) return;
     if (page === "" || page === "install") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = () => offerInstall(id); } }
-    else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
+    else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id, at: listPage }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
-    else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id }); title = t.gallery; }
+    else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id, at: listPage }); title = t.gallery; }
     else if (page === "pictures") {
       const story = views.pictured(index).find((s) => s.id === id);
       if (story) { html = views.picture({ index, story, lang, kind: views.KINDS.includes(more) ? more : "" }); title = story.title; }

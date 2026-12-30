@@ -75,12 +75,30 @@ export function home({ index, lang, today }) {
 
 const filter = (page, now, items) => `<p class="filter">${items.map(([id, text]) => `<a href="#/${page}${id ? `/${id}` : ""}"${id === now ? ' aria-current="true"' : ""}>${text}</a>`).join("")}</p>`;
 
-export function stories({ index, lang, only }) {
+const PER_PAGE = 24; // stories or pictures on one page: full rows of 2, 3, 4 or 6
+/** How many pages a list has. */
+const pagesOf = (list) => Math.max(1, Math.ceil(list.length / PER_PAGE));
+/** The address of one page of a list; the first one has no number. */
+const pageAddress = (base, at) => `#/${base}${at > 1 ? `/${at}` : ""}`;
+/** The links to the other pages of a long list: the first, the last and those next to this one. Swiping follows them too (see swipe.js). */
+function pager(list, at, base, lang) {
+  const t = WORDS[lang], last = pagesOf(list);
+  if (last === 1) return "";
+  const shown = [...new Set([1, at - 1, at, at + 1, last])].filter((n) => n >= 1 && n <= last).sort((a, b) => a - b);
+  const step = (n, name, way) => (n >= 1 && n <= last ? `<a class="step" data-turn="${way}" href="${pageAddress(base, n)}">${name}</a>` : "");
+  return `<nav class="pager" aria-label="${t.pages}">${step(at - 1, t.prev, "prev")}<span>${shown.map((n, i) => `${i && n - shown[i - 1] > 1 ? "<i>…</i>" : ""}<a href="${pageAddress(base, n)}" aria-label="${t.page} ${num(n, lang)}"${n === at ? ' aria-current="page"' : ""}>${num(n, lang)}</a>`).join("")}</span>${step(at + 1, t.next, "next")}</nav>`;
+}
+const onPage = (list, at) => list.slice((at - 1) * PER_PAGE, at * PER_PAGE);
+
+/** One page of the stories, or nothing if there is no such page. */
+export function stories({ index, lang, only, at }) {
   const t = WORDS[lang];
   const list = index.stories.filter((s) => !only || s.theme === only || s.section.chapter.id === only || s.place[0] === only[0] && BOOKS.includes(only));
-  const chapters = index.chapters.filter((c) => list.some((s) => s.section.chapter === c));
+  if (at < 1 || at > pagesOf(list)) return null;
+  const here = onPage(list, at);
+  const chapters = index.chapters.filter((c) => here.some((s) => s.section.chapter === c));
   return `<section class="paper full"><h1>${t.stories}</h1>${filter("stories", only, [["", t.all], ...BOOKS.map((page) => [page, t[page]]), ...index.themes.map((id) => [id, t.themes[id]])])}
-${chapters.map((c) => `<h2 class="of-chapter"><small>${t.books[c.id[0]][0]}</small> ${chapterName(c, lang)}</h2><div class="cards small">${list.filter((s) => s.section.chapter === c).map((s) => storyCard(s, index, lang)).join("")}</div>`).join("")}</section>`;
+${chapters.map((c) => `<h2 class="of-chapter"><small>${t.books[c.id[0]][0]}</small> ${chapterName(c, lang)}</h2><div class="cards small">${here.filter((s) => s.section.chapter === c).map((s) => storyCard(s, index, lang)).join("")}</div>`).join("")}${pager(list, at, only ? `stories/${only}` : "stories", lang)}</section>`;
 }
 
 const SOME = 6; // how many advices of each theme, and stories of each chapter, stand where all themes or chapters are together:
@@ -164,13 +182,14 @@ export const pictured = (index, kind) => {
 const frames = (list, kind) => `<div class="gallery">${list.map((s) => `<a href="#/pictures/${s.id}${kind ? `/${kind}` : ""}"><img src="img/${s.id}-small.avif" alt="" width="440" height="616" loading="lazy"><span>${esc(s.title)}</span></a>`).join("")}</div>`;
 export const KINDS = ["old", "new"];
 
-/** The gallery: every picture, to look at. */
-export function pictures({ index, lang, kind }) {
+/** One page of the gallery, or nothing if there is no such page. */
+export function pictures({ index, lang, kind, at }) {
   const t = WORDS[lang];
   const list = pictured(index, kind);
+  if (at < 1 || at > pagesOf(list)) return null;
   return `<section class="gallery-page"><h1>${t.gallery}</h1><p class="intro">${t.galleryText}</p>
 ${filter("pictures", kind, [["", t.all], ["old", t.oldPictures], ["new", t.newPictures]])}
-${frames(list, kind)}
+${frames(onPage(list, at), kind)}${pager(list, at, kind ? `pictures/${kind}` : "pictures", lang)}
 <p class="source">${t.picturesText}</p><p class="source">${t.firstPage}: ${pictureSource(index.pictures.hero, lang)}</p></section>`;
 }
 
@@ -178,7 +197,7 @@ ${frames(list, kind)}
 export function picture({ index, story: s, lang, kind }) {
   const t = WORDS[lang];
   const list = pictured(index, kind), at = list.indexOf(s), end = kind ? `/${kind}` : "";
-  return `<section class="viewer"><p class="where"><a href="#/pictures${end}">${t.gallery}</a> <span>${num(at + 1, lang)} ${t.of} ${num(list.length, lang)}</span></p>
+  return `<section class="viewer"><p class="where"><a href="${pageAddress(`pictures${end}`, Math.floor(at / PER_PAGE) + 1)}">${t.gallery}</a> <span>${num(at + 1, lang)} ${t.of} ${num(list.length, lang)}</span></p>
 <figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption><h1>${esc(s.title)}</h1><p>${pictureSource(index.pictures[s.id], lang)}</p><p class="buttons"><a class="button gold" href="#/story/${s.id}">${t.readStory}</a></p></figcaption></figure>
 ${turn({ before: list[at - 1], after: list[at + 1], prev: t.prev, next: t.next, href: (x) => `#/pictures/${x.id}${end}` })}</section>`;
 }

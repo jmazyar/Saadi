@@ -1,0 +1,20 @@
+{
+ "page": "stiff-neck-king-page.webp",
+ "crop": [
+  0,
+  0,
+  2325,
+  3440
+ ],
+ "panel": null,
+ "fresh": 0.3,
+ "border": "medallions",
+ "whole": true,
+ "credit": {
+  "title": "The physician Burzuya is summoned by King Nushirvan on his return from India, from a Kalila and Dimna",
+  "date": "second quarter of the 16th century",
+  "place": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/453063"
+ }
+}

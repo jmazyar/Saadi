@@ -1,0 +1,20 @@
+{
+ "page": "nushirvan-dream-page.webp",
+ "crop": [
+  0,
+  0,
+  1827,
+  2526
+ ],
+ "panel": null,
+ "fresh": 0.3,
+ "border": "lapis",
+ "whole": true,
+ "credit": {
+  "title": "Portrait of Nushirvan the Just, from the Great Mongol Shahnama",
+  "date": "1330–35",
+  "place": "Tabriz; The Cleveland Museum of Art, Cleveland",
+  "licence": "CC0",
+  "url": "https://clevelandart.org/art/1959.330.b"
+ }
+}

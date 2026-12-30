@@ -19,7 +19,7 @@ export default {
   lesson: "The advice", today: "For today", verse: "In Saadi’s words", versePlace: "See this in the book",
   simple: "Simple text", original: "Saadi’s text", how: "Read as", simpleNote: "This is a retelling in simple words, written for this app from Saadi’s text.", readOriginal: "Read Saadi’s own text",
   both: "Both", english: "English", persian: "فارسی", show: "Show the text in",
-  prevStory: "Previous story", nextStory: "Next story", prev: "Previous", next: "Next", inBook: "Read this in the whole book", partOf: "This is the story",
+  prevStory: "Previous story", nextStory: "Next story", prev: "Previous", next: "Next", page: "Page", pages: "Pages", inBook: "Read this in the whole book", partOf: "This is the story",
   noEnglish: "The old English translation leaves this part out.", notTranslated: "This work has no old English translation here. The simple text tells the tale in English.", noPersian: "Only in the English translation. The Persian text used here does not have this story.", notes: "Notes of the translator",
   swipe: "Swipe left or right to turn the page.",
   translation: { g: "English: Edward Rehatsek, 1888.", b: "English: A. Hart Edwards, 1911. He translated a selection and made some parts shorter.", o: "The accounts of Saadi’s life were written down by others. In the one of Saadi and Abaqa a few lines are missing in the source." },
