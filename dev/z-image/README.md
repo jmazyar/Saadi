@@ -6,6 +6,7 @@ Paints pictures for the stories on this PC, without an account or a limit. It ne
 ./download.sh              # once: the model, 9.4 GB
 docker compose build       # once: about 20 minutes
 ./paint.sh leopard-rider   # scenes/leopard-rider.txt → out/leopard-rider.png, 2 to 3 minutes
+./queue.sh                 # paints the IDs in out/queue.txt one after the other
 ```
 
 `manner.txt` is the manner of all pictures, `scenes/ID.txt` what is seen in one. What gives good pictures:

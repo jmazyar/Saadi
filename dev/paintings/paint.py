@@ -23,18 +23,10 @@ ICONS = {"icon": (512, 192), "maskable": (512,), "mark": (96,)}  # the sizes the
 
 
 def icon(name):
-    """Saadi with a rose. "maskable" has more room around him, for phones that cut the icon into a circle; "mark" is round, for the top of the page."""
+    """Saadi in thought. "maskable" is the same picture, for phones that cut the icon into a circle; "mark" is round, for the top of the page."""
     from PIL import Image, ImageDraw
     head = Image.open(HERE / "pages" / "icon-painted.webp").convert("RGB")
     n = head.width
-    if name == "maskable":
-        small = round(n * .9)
-        page = Image.new("RGB", (n, n), head.crop((0, 0, n // 3, n // 20)).resize((1, 1), Image.BOX).getpixel((0, 0)))
-        soft = Image.new("L", (small, small), 255)  # the painted ground fades into the plain one
-        for i in range(n // 20):
-            ImageDraw.Draw(soft).rectangle((i, i, small, small), fill=round(255 * i / (n // 20)))
-        page.paste(head.resize((small, small), Image.LANCZOS), (n - small, n - small), soft)
-        return page
     if name == "mark":
         page = Image.new("RGB", (n, n), "#101f52")
         part = head.crop([round(v * n) for v in (.07, .03, .93, .89)]).resize((n, n), Image.LANCZOS)
