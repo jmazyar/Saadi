@@ -9,6 +9,7 @@
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "whole": true,
  "credit": {
   "title": "Youth Confesses his Falling in Love to his Father",
   "artist": "Muhammad `Ali Naqqash Mashhadi",

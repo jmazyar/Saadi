@@ -1,13 +1,15 @@
 {
  "page": "File:The dervish picks up his beloved's hair from the hammam floor. Silsilat al-dhahab (Chain of gold) in the Haft awrang (Seven thrones) by Jami (d. 1492). Freer Gallery Haft Awrang of Jami.jpg",
  "crop": [
-  1292,
-  1642,
-  3496,
-  4934
+  20,
+  40,
+  3650,
+  5090
  ],
  "panel": null,
  "fresh": 0.5,
+ "border": "plain",
+ "whole": true,
  "credit": {
   "title": "A dervish in the bath house, from the Haft Awrang of Jami",
   "artist": "",
@@ -15,6 +17,5 @@
   "place": "Freer Gallery of Art, Washington, F1946.12",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_dervish_picks_up_his_beloved's_hair_from_the_hammam_floor._Silsilat_al-dhahab_(Chain_of_gold)_in_the_Haft_awrang_(Seven_thrones)_by_Jami_(d._1492)._Freer_Gallery_Haft_Awrang_of_Jami.jpg"
- },
- "border": "plain"
+ }
 }

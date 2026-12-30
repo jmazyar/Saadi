@@ -1,13 +1,15 @@
 {
  "page": "File:The Beggar at the Mosque, from the Cairo Bustan. Herat, December 1488–November 1489. Bihzad. Dar al-kutub, Adab farisi 22, folio 26a.jpg",
  "crop": [
-  121,
-  185,
-  1084,
-  1624
+  13,
+  0,
+  1170,
+  1760
  ],
  "panel": null,
  "fresh": 0.5,
+ "border": "grey",
+ "whole": true,
  "credit": {
   "title": "The Beggar at the Mosque, from the Cairo Bustan of Sa'di",
   "artist": "Bihzad",
@@ -15,6 +17,5 @@
   "place": "Dar al-kutub, Cairo, Adab farisi 22, folio 26a",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_Beggar_at_the_Mosque,_from_the_Cairo_Bustan._Herat,_December_1488%E2%80%93November_1489._Bihzad._Dar_al-kutub,_Adab_farisi_22,_folio_26a.jpg"
- },
- "border": "grey"
+ }
 }

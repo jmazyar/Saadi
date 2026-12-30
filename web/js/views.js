@@ -9,9 +9,9 @@ const band = '<div class="band" aria-hidden="true"></div>';
 
 export function header({ lang, page }) {
   const t = WORDS[lang];
-  const link = (name) => `<a href="#/${name}"${page === name ? ' aria-current="page"' : ""}>${t[name]}</a>`;
+  const link = (name) => `<a href="#/${name}"${page === name ? ' aria-current="page"' : ""}>${name === "pictures" ? t.gallery : t[name]}</a>`;
   return `<a class="brand" href="#/"><img src="icons/mark-96.png" alt="" width="44" height="44"><strong>${t.name}</strong></a>
-<nav aria-label="${t.name}">${["stories", "advice", ...BOOKS, "search"].map(link).join("")}</nav>
+<nav aria-label="${t.name}">${["stories", "advice", "pictures", ...BOOKS, "search"].map(link).join("")}</nav>
 <select id="language" aria-label="${t.language}">${Object.entries(LANGUAGES).map(([id, name]) => `<option value="${id}" lang="${id}"${id === lang ? " selected" : ""}>${name}</option>`).join("")}</select>`;
 }
 

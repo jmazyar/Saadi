@@ -7,6 +7,9 @@
   2174
  ],
  "panel": null,
+ "fresh": 0.7,
+ "border": "plain",
+ "wide": true,
  "credit": {
   "title": "The Syrian king and the dervishes, from a Bustan of Saadi",
   "artist": "Muhammadi",
@@ -14,7 +17,5 @@
   "place": "E. M. Soudavar Trust Collection, Houston",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Muhammadi,_“The_Syrian_king_and_the_apprehensive_dervishes.”_From_the_Būstān_of_Saʿdi,_dated_987_(1579)._Houston,_E._M._Soudavar_Trust_Collection.jpg"
- },
- "fresh": 0.7,
- "border": "plain"
+ }
 }

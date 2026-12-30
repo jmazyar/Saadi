@@ -1,12 +1,14 @@
 {
  "page": "File:Taqi al din.jpg",
  "crop": [
-  270,
-  292,
-  1343,
-  1895
+  0,
+  0,
+  1348,
+  1965
  ],
  "panel": null,
+ "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "Astronomers in the observatory of Taqi al-Din, from the Shahinshahnama",
   "artist": "Ala ad-Din Mansur-Shirazi",
@@ -14,6 +16,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Taqi_al_din.jpg"
- },
- "border": "lapis"
+ }
 }

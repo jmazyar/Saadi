@@ -1,14 +1,15 @@
 {
  "page": "File:Introduction of Chess to the Iranians (CBL Per 295, f.443a).jpg",
  "crop": [
-  313,
-  1240,
-  3515,
-  6031
+  76,
+  143,
+  3700,
+  6140
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "Introduction of Chess to the Iranians, from a Shahnama",
   "artist": "Unknown artist; calligrapher Muhammad Masum ibn Sultan Muhammad al-Haravi",

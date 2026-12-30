@@ -3,6 +3,13 @@
  "panel": null,
  "fresh": 0.4,
  "border": "medallions",
+ "crop": [
+  184,
+  294,
+  1430,
+  2155
+ ],
+ "wide": true,
  "credit": {
   "title": "Layla and Majnun at school, from a Khamsa of Nizami",
   "artist": "Ascribed to Qasim Ali, also to Mirak and Behzad",
@@ -10,11 +17,5 @@
   "place": "British Library, Or. 6810",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Layl%C4%81_and_Majn%C5%ABn_at_school.png"
- },
- "crop": [
-  184,
-  294,
-  1430,
-  2155
- ]
+ }
 }

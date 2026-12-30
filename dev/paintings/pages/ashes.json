@@ -1,13 +1,15 @@
 {
  "page": "File:Bayazid Bastami and the youth Khizravayh Ibn Shaykh Ahmad, Safavid Shiraz, circa 1570.jpg",
  "crop": [
-  172,
-  360,
-  1141,
-  1807
+  136,
+  318,
+  1182,
+  1827
  ],
  "panel": null,
  "fresh": 0.5,
+ "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Bayazid Bastami and the youth Khizravayh ibn Shaykh Ahmad, Safavid Shiraz",
   "artist": "",
@@ -15,6 +17,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Bayazid_Bastami_and_the_youth_Khizravayh_Ibn_Shaykh_Ahmad,_Safavid_Shiraz,_circa_1570.jpg"
- },
- "border": "rose"
+ }
 }

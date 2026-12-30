@@ -8,6 +8,8 @@
  ],
  "panel": null,
  "fresh": 0.7,
+ "border": "grey",
+ "wide": true,
  "credit": {
   "title": "Jealousy among rivals, from a Bustan of Saadi",
   "artist": "Muhammadi",
@@ -15,6 +17,5 @@
   "place": "E. M. Soudavar Trust Collection, Houston",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Muhammadi,_“Jealousy_among_rivals.”_From_the_Būstān_of_Saʿdi,_dated_987_(1579)._Houston,_E._M._Soudavar_Trust_Collection.jpg"
- },
- "border": "grey"
+ }
 }

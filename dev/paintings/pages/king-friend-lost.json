@@ -3,6 +3,13 @@
  "panel": null,
  "fresh": 0.4,
  "border": "lapis",
+ "crop": [
+  891,
+  918,
+  2391,
+  3236
+ ],
+ "whole": true,
  "credit": {
   "title": "The Khaqan captive before Bahram Gur, folio 578r from the Shahnama of Shah Tahmasp",
   "artist": "Attributed to Qasim ibn Ali",
@@ -10,11 +17,5 @@
   "place": "Metropolitan Museum of Art, New York, 1970.301.64",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:%22The_Khaqan_Captive_Before_Bahram_Gur%22,_Folio_578r_from_the_Shahnama_(Book_of_Kings)_of_Shah_Tahmasp_MET_DP107177.jpg"
- },
- "crop": [
-  948,
-  966,
-  2330,
-  2992
- ]
+ }
 }

@@ -3,6 +3,13 @@
  "panel": null,
  "fresh": 0.4,
  "border": "grey",
+ "crop": [
+  885,
+  20,
+  3760,
+  5110
+ ],
+ "whole": true,
  "credit": {
   "title": "Sufis performing sama before Shaykh Nizam al-Din Awliya, from a Khamsa of Amir Khusrau",
   "artist": "",
@@ -10,11 +17,5 @@
   "place": "Chester Beatty Library, Dublin, Per 163.6",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Sufis_Performing_Sama_before_Shaykh_Nizam_al-Din_Awliya_(CBL_Per_163.6).jpg"
- },
- "crop": [
-  933,
-  723,
-  3675,
-  4708
- ]
+ }
 }

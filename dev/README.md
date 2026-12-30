@@ -60,5 +60,5 @@ python3 ../text/pictures.py  # web/data/pictures.json, the credits, and the list
 - `pages/ID-page.webp` is an old page from the site of a museum.
 - `pages/ID-painted.webp` is a new picture, painted with AI (OpenAI Codex). Its recipe says `"painted": true`, and it gets the verse of the story, which `panel.py` writes.
 - `python3 codex-all.py` has Codex paint the stories that have no picture yet, from the line `scene:` of each story, until its allowance is used up; run it again to go on. `./codex.sh NAME "what to paint" [picture.png …]` paints one picture. Both use your own account; `codex-manner.txt` describes the manner of the series.
-- `pages/borders/` has the six borders, also painted with AI. Until a story has its picture, the app shows its verse in one of them (`python3 paint.py leaves`).
+- `pages/borders/` has the six borders, also painted with AI. Round the old pages `pages.py` draws them narrower. Old pages with writing at their edges are shown whole inside them (`"whole": true`), so that no line is cut. Until a story has its picture, the app shows its verse in one of them (`python3 paint.py leaves`).
 - `hero.py` makes the wide picture of the first page. `pages/icon-painted.webp` is the icon, Saadi in thought; `python3 paint.py icon maskable mark` makes its sizes.

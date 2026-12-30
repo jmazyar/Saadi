@@ -1,12 +1,14 @@
 {
  "page": "File:The wrestling match, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di. 1427.jpg",
  "crop": [
-  898,
-  2524,
-  2901,
-  5515
+  26,
+  52,
+  3836,
+  5682
  ],
  "panel": null,
+ "border": "grey",
+ "whole": true,
  "credit": {
   "title": "The wrestling match, from Prince Baysunghur's Gulistan of Sa'di",
   "artist": "",
@@ -14,6 +16,5 @@
   "place": "Chester Beatty Library, Dublin, Per 119",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_wrestling_match,_from_Prince_Baysunghur's_Rose_Garden_(Gulistan)_by_Sa`di._1427.jpg"
- },
- "border": "grey"
+ }
 }

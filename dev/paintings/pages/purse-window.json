@@ -1,14 +1,15 @@
 {
  "page": "File:The king takes pity on the beggar, from Prince Baysunghur's Rose Garden (Gulistan) by Sa`di. 1427.jpg",
  "crop": [
-  1082,
-  1775,
-  3638,
-  5385
+  25,
+  25,
+  3738,
+  5492
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "The king takes pity on the beggar, from Prince Baysunghur's Gulistan of Sa'di",
   "date": "1427",

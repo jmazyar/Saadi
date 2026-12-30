@@ -3,12 +3,13 @@
  "crop": [
   0,
   0,
-  1900,
+  1898,
   2850
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Folio from a Manuscript of Nizami’s Khamsa, from the Iskandarnama",
   "date": "circa 1500-1525",

@@ -1,14 +1,15 @@
 {
  "page": "File:The Old Man Encounters a Youth (CBL Per 163.38).jpg",
  "crop": [
-  1065,
-  1630,
-  2835,
-  4278
+  922,
+  978,
+  3618,
+  5063
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "The Old Man Encounters a Youth, from a Khamsa of Amir Khusrau Dihlavi",
   "artist": "Attributed to Bihzad",

@@ -187,9 +187,14 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
   article { border-inline: 0; box-shadow: none; }
   .chapter { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 900px) { /* the search is a magnifying glass, so that the menu stays in one row */
+  #top { column-gap: 16px; } #top nav { column-gap: 14px; }
+  #top nav a[href="#/search"] { display: flex; align-items: center; font-size: 0; }
+  #top nav a[href="#/search"]::before { content: ""; width: 20px; height: 20px; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") center / contain no-repeat; }
+}
 @media (max-width: 600px) {
   body { font-size: 17px; }
-  #top nav { order: 3; width: 100%; justify-content: space-between; gap: 4px 6px; font-size: clamp(13.5px, 4.1vw, 17px); }
+  #top nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; font-size: clamp(13px, 4vw, 17px); }
   .cards, .cards.small { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
   .gallery, .band ~ .gallery-page .gallery { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .gallery-page { padding-block: 36px; }
   .card strong, .small .card strong { font-size: 20px; } .card strong:lang(fa) { font-size: 16px; } .card span { font-size: 16px; line-height: 1.4; }

@@ -8,6 +8,8 @@ A recipe (pages/ID.json):
   "crop"     [x0, y0, x1, y1] in pixels of that file: the part that fills the frame (the height follows from the width and the border)
   "fresh"    how much the colours are cleaned, 0 to 1 (0.5)
   "border"   the painted border round the picture: the name of a file in pages/borders/ ("medallions", "green", "grey", "lapis", "rose" or "plain")
+  "whole"    true for an old page with writing at its edges: the whole crop is shown, and plain paper fills what is left of the window
+  "wide"     true for an old page that loses nothing in the wide border of the new pictures; the other old pages have a narrower one
   "credit"   of an old page: title, artist, date, place, licence, url
   "painted"  true for a new picture
   "panel"    the verse, only on a new picture: "tl", "tr", "bl", "br", [x, y] as parts of the frame, or null for none
@@ -41,6 +43,7 @@ WINDOWS = {  # the empty middle of each border, in pixels of its file
     "rose": (65, 89, 959, 1446),
     "plain": (83, 83, 938, 1452),
 }
+NARROW = .56  # round an old page the borders are drawn this much smaller than they were painted
 X0, Y, W, S = 97, 112, 806, 2  # where the picture stands while it is made, its width, and how many pixels a point has
 
 
@@ -127,21 +130,40 @@ def verse(sid, place, H):
 
 
 def frame(name):
-    """The border, and its window on the finished page."""
+    """The border as it was painted, and its window on the finished page."""
     border = cv2.imread(str(HERE / f"pages/borders/{name}.webp"))
     kx, ky = 1000 * S / border.shape[1], 1400 * S / border.shape[0]
     return cv2.resize(border, (1000 * S, 1400 * S), interpolation=cv2.INTER_CUBIC), [round(v * k) for v, k in zip(WINDOWS[name], (kx, ky, kx, ky))]
 
 
+def narrow(name):
+    """The border for an old page: the pattern is made smaller and mirrored in the middle of each side, so that more of the page is seen."""
+    border = cv2.imread(str(HERE / f"pages/borders/{name}.webp"))
+    h, w = border.shape[:2]
+    kx, ky = 1000 * S / w * NARROW, 1400 * S / h * NARROW
+    quarter = cv2.resize(border, None, fx=kx, fy=ky, interpolation=cv2.INTER_AREA if kx < 1 else cv2.INTER_CUBIC)[:700 * S, :500 * S]
+    half = np.hstack([quarter, quarter[:, ::-1]])
+    x0, y0, x1, y1 = WINDOWS[name]
+    left, top = round((x0 + w - x1) / 2 * kx), round((y0 + h - y1) / 2 * ky)
+    return np.vstack([half, half[::-1]]), (left, top, 1000 * S - left, 1400 * S - top)
+
+
 def make(sid):
     r = json.loads((HERE / f"pages/{sid}.json").read_text())
-    out, (left, top, right, bottom) = frame(r["border"])
+    x0, y0, x1, y1 = r["crop"]
+    out, (left, top, right, bottom) = (frame if r.get("painted") or r.get("wide") else narrow)(r["border"])
+    if r.get("whole"):
+        out[top:bottom, left:right] = cv2.imread(str(HERE / "pages/borders/plain.webp"))[4:24, 40:60].mean((0, 1))  # paper
+        cv2.rectangle(out, (left, top), (right, bottom), (32, 40, 60), 2)
+        z = min((right - left) / (x1 - x0), (bottom - top) / (y1 - y0))
+        w, h = round((x1 - x0) * z), round((y1 - y0) * z)
+        left, top = (left + right - w) // 2, (top + bottom - h) // 2
+        right, bottom = left + w, top + h
     H = round(W * (bottom - top) / (right - left))  # as high as the window asks
     src = fresh(read(r["page"]), r.get("fresh", .5))
-    x0, y0, x1, _ = r["crop"]
     k = W * S / (x1 - x0)
     need = round(H * S / k)
-    if y0 + need > src.shape[0] or x1 > src.shape[1] or min(x0, y0) < 0:
+    if y0 + need > src.shape[0] + 4 or x1 > src.shape[1] or min(x0, y0) < 0:
         raise SystemExit(f"{sid}: the crop needs {need} pixels of height from {y0}, the file is {src.shape[1]} x {src.shape[0]}")
     art = cv2.resize(src[y0:y0 + need, x0:x1], (W * S, H * S), interpolation=cv2.INTER_CUBIC if k > 1 else cv2.INTER_AREA)
     if r.get("painted") and r.get("panel"):  # nothing of ours is written on an old page
@@ -150,7 +172,6 @@ def make(sid):
     out[top:bottom, left:right] = cv2.resize(art, (right - left, bottom - top), interpolation=cv2.INTER_AREA)
     cv2.rectangle(out, (left, top), (right, bottom), (32, 40, 60), 2)
     cv2.imwrite(str(HERE / f"out/{sid}.png"), out)
-    cv2.imwrite(str(HERE / f"out/{sid}-small.jpg"), cv2.resize(out, (800, 1120), interpolation=cv2.INTER_AREA))
     print(sid, f"scale {k:.2f}")
 
 

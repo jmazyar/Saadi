@@ -2,18 +2,19 @@
  "panel": null,
  "fresh": 0.3,
  "border": "plain",
- "credit": {
-  "title": "The vizier pleads for the robber's son, from a Gulistan of Sa'di",
-  "date": "1596",
-  "place": "Los Angeles County Museum of Art",
-  "licence": "Public domain",
-  "url": "https://collections.lacma.org/object/37146"
- },
  "page": "wolf-cub-page.webp",
  "crop": [
   0,
   0,
   1900,
   2863
- ]
+ ],
+ "whole": true,
+ "credit": {
+  "title": "The vizier pleads for the robber's son, from a Gulistan of Sa'di",
+  "date": "1596",
+  "place": "Los Angeles County Museum of Art",
+  "licence": "Public domain",
+  "url": "https://collections.lacma.org/object/37146"
+ }
 }

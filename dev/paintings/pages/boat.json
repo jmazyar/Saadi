@@ -1,13 +1,15 @@
 {
  "page": "File:The rescue at sea. From Prince Baysunghur's Rose Garden (Gulistan) (CBL Per 119, f.15v).jpg",
  "crop": [
-  240,
-  120,
-  1209,
-  1568
+  121,
+  56,
+  1229,
+  1657
  ],
  "panel": null,
  "fresh": 0.55,
+ "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "The rescue at sea, from Prince Baysunghur's Gulistan of Sa'di",
   "artist": "Amir Khalil",
@@ -15,6 +17,5 @@
   "place": "Chester Beatty Library, Dublin, Per 119, f. 15v",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_rescue_at_sea._From_Prince_Baysunghur's_Rose_Garden_(Gulistan)_(CBL_Per_119,_f.15v).jpg"
- },
- "border": "lapis"
+ }
 }

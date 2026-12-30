@@ -1,14 +1,15 @@
 {
  "page": "File:Govardhan, The Kaaba moves for Saint Rabiah al-Adawiyah.jpg",
  "crop": [
-  125,
-  385,
-  1152,
-  1900
+  82,
+  286,
+  1207,
+  1943
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "The Kaaba moves for Saint Rabia al-Adawiya",
   "artist": "Govardhan",

@@ -1,14 +1,15 @@
 {
  "page": "File:Execution before a King, CBL 163, f. 28r.jpg",
  "crop": [
-  485,
-  845,
-  1815,
-  2830
+  7,
+  0,
+  1936,
+  2888
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "medallions",
+ "whole": true,
  "credit": {
   "title": "Execution before a king, from Matla al-Anvar of Amir Khusrau Dihlavi",
   "artist": "Bihzad and others",

@@ -1,13 +1,15 @@
 {
  "page": "File:The Traveler and the Dervish.jpg",
  "crop": [
-  166,
-  392,
-  1433,
-  2285
+  24,
+  48,
+  1785,
+  2537
  ],
  "panel": null,
  "fresh": 0.5,
+ "border": "grey",
+ "whole": true,
  "credit": {
   "title": "The Traveler and the Dervish, from a Gulistan of Sa'di",
   "artist": "possibly Hajji Muhammad",
@@ -15,6 +17,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_Traveler_and_the_Dervish.jpg"
- },
- "border": "grey"
+ }
 }

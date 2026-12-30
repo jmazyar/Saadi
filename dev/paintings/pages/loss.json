@@ -1,13 +1,15 @@
 {
  "page": "File:A father advises his son about love. Silsilat al-dhahab (Chain of gold) in the Haft awrang (Seven thrones) by Jami (d. 1492). Freer Gallery.jpg",
  "crop": [
-  1085,
-  425,
-  2580,
-  2694
+  223,
+  76,
+  2673,
+  3692
  ],
  "panel": null,
  "fresh": 0.5,
+ "border": "rose",
+ "whole": true,
  "credit": {
   "title": "A father advises his son about love, from the Haft Awrang of Jami",
   "artist": "",
@@ -15,6 +17,5 @@
   "place": "Freer Gallery of Art",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:A_father_advises_his_son_about_love._Silsilat_al-dhahab_(Chain_of_gold)_in_the_Haft_awrang_(Seven_thrones)_by_Jami_(d._1492)._Freer_Gallery.jpg"
- },
- "border": "rose"
+ }
 }

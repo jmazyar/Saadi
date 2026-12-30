@@ -7,6 +7,8 @@
   2601
  ],
  "panel": null,
+ "border": "green",
+ "wide": true,
  "credit": {
   "title": "The feast of Sada, from the Shahnama of Shah Tahmasp",
   "artist": "Attributed to Sultan Muhammad",
@@ -14,6 +16,5 @@
   "place": "The Metropolitan Museum of Art, New York",
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:\"The_Feast_of_Sada\",_Folio_22v_from_the_Shahnama_(Book_of_Kings)_of_Shah_Tahmasp_MET_DP107689.jpg"
- },
- "border": "green"
+ }
 }

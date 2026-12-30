@@ -1,14 +1,15 @@
 {
  "page": "File:Iskandar, in the likeness of Ḥusayn Bāyqarā, with the seven sages.png",
  "crop": [
-  233,
-  241,
-  1607,
-  2258
+  60,
+  62,
+  1665,
+  2465
  ],
  "panel": null,
  "fresh": 0.3,
  "border": "lapis",
+ "whole": true,
  "credit": {
   "title": "Iskandar, in the likeness of Husayn Bayqara, with the seven sages, from a Khamsa of Nizami",
   "artist": "Ascribed to Bihzad",

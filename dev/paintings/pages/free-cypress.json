@@ -2,13 +2,14 @@
  "page": "free-cypress-page.webp",
  "crop": [
   0,
-  0,
-  1791,
-  2687
+  110,
+  1789,
+  2681
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "green",
+ "whole": true,
  "credit": {
   "title": "Gorgin Leads Bizhan Astray (recto), Text (verso), Folio from a Shahnama (Book of Kings)",
   "date": "1620-1625",

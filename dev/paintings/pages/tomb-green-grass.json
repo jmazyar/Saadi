@@ -1,14 +1,15 @@
 {
  "page": "File:\"Funeral Procession\", Folio 35r from a Mantiq al-tair (Language of the Birds) MET DP240661.jpg",
  "crop": [
-  874,
-  929,
-  2157,
-  2876
+  420,
+  270,
+  2310,
+  2950
  ],
  "panel": null,
  "fresh": 0.4,
  "border": "rose",
+ "whole": true,
  "credit": {
   "title": "Funeral procession, folio 35r from a Mantiq al-tair (Language of the Birds)",
   "date": "1487",

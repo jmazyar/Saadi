@@ -1,12 +1,14 @@
 {
  "page": "File:King Darius and the Horse-keeper, From Saadi’s Bustan.jpg",
  "crop": [
-  240,
-  352,
-  1788,
-  2650
+  27,
+  7,
+  1966,
+  3004
  ],
  "panel": null,
+ "border": "green",
+ "whole": true,
  "credit": {
   "title": "King Darius and the Horse-keeper, from a Bustan of Saadi",
   "artist": "",
@@ -14,6 +16,5 @@
   "place": "",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:King_Darius_and_the_Horse-keeper,_From_Saadi’s_Bustan.jpg"
- },
- "border": "green"
+ }
 }
