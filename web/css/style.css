@@ -118,7 +118,7 @@ article .wisdom h2 { justify-content: center; margin: 0 0 8px; font-size: 24px; 
 .wisdom:lang(fa) .said { font-family: Vazirmatn, sans-serif; font-size: 16px; }
 .swipe-hint { display: none; margin: 14px 0 0; font-size: 16px; } @media (pointer: coarse) { .swipe-hint { display: block; } }
 .source { font-size: 16px; line-height: 1.5; margin: 20px 0 0; max-width: 60em; }
-.turn { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; }
+.turn { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-top: 24px; } .turn > p { width: 100%; margin: 0; text-align: center; font-size: 16px; color: var(--red); } .turn .numbers { width: 100%; margin-bottom: 6px; }
 aside { position: sticky; top: 20px; max-height: calc(100vh - 40px); overflow: auto; }
 aside h2 { font: 400 18px/1.6 var(--ui); } aside h2:lang(fa) { font: 400 17px/1.8 Vazirmatn, sans-serif; } aside h3 { font-size: 24px; margin: 10px 0; } aside h3:lang(fa) { font-size: 20px; }
 aside ol { list-style: none; margin: 0; padding: 0; } aside li a { display: block; padding: 7px 10px; text-decoration: none; line-height: 1.4; } aside li a:hover { background: #24408f; } aside [aria-current] { background: var(--light-gold); color: #2a1608; font-weight: 700; } aside li [aria-current]:hover { background: var(--light-gold); }
@@ -143,9 +143,11 @@ dialog { border: 3px solid var(--gold); background: var(--paper); color: var(--i
 .themes { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 0 40px; }
 .themes a { display: block; height: 100%; padding: 14px 0; border-top: 1px solid #3d7a74; text-decoration: none; line-height: 1.45; } .themes strong { display: block; font: 700 23px/1.3 var(--title); color: #f6d987; } .themes strong:lang(fa), :lang(fa) .themes strong { font: 700 19px/2 var(--nastaliq); } .themes a:hover strong { text-decoration: underline; }
 .two-books { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 32px 48px; } .two-books h3 { font-size: 28px; } .two-books h3:lang(fa), :lang(fa) .two-books h3 { font-size: 24px; } .two-books p { max-width: 36em; margin: 8px 0 16px; }
-.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 18px; margin: 44px 0 8px; } .pager span { display: flex; align-items: center; gap: 6px; } .pager i { font-style: normal; opacity: .7; }
-.pager a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 2px 8px; border: 1px solid #a07b3a; border-radius: 4px; color: inherit; font-size: 17px; text-decoration: none; } .pager .step { padding-inline: 18px; font-weight: 700; }
-.pager a:hover { background: #ead9bb; } .gallery-page .pager a:hover { background: #24397f; } .pager [aria-current], .pager [aria-current]:hover, .gallery-page .pager [aria-current]:hover { background: var(--light-gold); color: #2a1608; font-weight: 700; } .gallery-page .pager a[aria-current] { color: #2a1608; }
+.pager { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 18px; margin: 44px 0 8px; }
+.numbers { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; } .numbers.many { flex-wrap: nowrap; justify-content: safe center; overflow-x: auto; padding-bottom: 8px; scrollbar-width: thin; scrollbar-color: #a07b3a transparent; } .numbers a { flex: none; }
+:is(.pager, .numbers) a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 2px 8px; border: 1px solid #a07b3a; border-radius: 4px; color: inherit; font-size: 17px; text-decoration: none; } .pager .step { padding-inline: 18px; font-weight: 700; }
+:is(.pager, .numbers) a:hover { background: #ead9bb; } :is(.gallery-page .pager, .viewer .numbers) a:hover { background: #24397f; } :is(.numbers, .viewer .numbers, .gallery-page .numbers) a[aria-current] { background: var(--light-gold); color: #2a1608; font-weight: 700; }
+@media (max-width: 1100px) { .pager .numbers { order: -1; width: 100%; } }
 .filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 30px; }
 .filter a { display: inline-flex; align-items: center; min-height: 44px; padding: 2px 16px; border: 1px solid #a07b3a; border-radius: 4px; text-decoration: none; font-size: 17px; } .filter a:hover { background: #ead9bb; } .filter [aria-current] { background: var(--red); border-color: var(--red); color: #fff7e2; } .filter [aria-current]:hover { background: var(--red); }
 .theme { max-width: 920px; padding-top: 22px; } .theme + .theme { margin-top: 26px; border-top: 3px solid var(--gold); }
@@ -167,6 +169,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
 @media (max-width: 600px) {
   article.counsel { grid-template-columns: 72px minmax(0, 1fr); gap: 14px; }
   .advice-text { font-size: 21px; } .filter { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(-1 * var(--side)); padding-inline: var(--side); } .filter a { flex: none; }
+  .numbers { flex: none; width: calc(100% + 2 * var(--side)); box-sizing: border-box; flex-wrap: nowrap; justify-content: safe center; overflow-x: auto; margin-inline: calc(-1 * var(--side)); padding-inline: var(--side); } .turn .numbers { width: 100%; margin-inline: 0; padding-inline: 0; }
 }
 
 @media (max-width: 1000px) {
@@ -190,7 +193,7 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
 @media (max-width: 600px) {
   body { font-size: 17px; }
   #top nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; font-size: clamp(13px, 4vw, 17px); }
-  .pager span { order: -1; width: 100%; justify-content: center; } .pager .step { flex: 1; max-width: 170px; }
+  .pager .step { flex: 1; max-width: 170px; }
   .cards, .cards.small { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
   .gallery, .band ~ .gallery-page .gallery { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .gallery-page { padding-block: 36px; }
   .card strong, .small .card strong { font-size: 20px; } .card strong:lang(fa) { font-size: 16px; } .card span { font-size: 16px; line-height: 1.4; }

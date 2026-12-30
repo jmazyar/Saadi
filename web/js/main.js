@@ -105,7 +105,7 @@ async function show({ keepPlace = false } = {}) {
   if (typed) $("#q").value = typed;
   const target = page === "read" && more && !keepPlace ? document.getElementById(`p${more}`) : null;
   target?.classList.add("target");
-  $(".filter [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" }); // on a phone the row is wider than the screen
+  for (const now of main.querySelectorAll(":is(.filter, .numbers) [aria-current]")) now.scrollIntoView({ block: "nearest", inline: "center" }); // on a phone these rows are wider than the screen
   if (back) scrollTo(0, back.y);
   else if (target) target.scrollIntoView({ block: "center" });
   else scrollTo(0, 0);

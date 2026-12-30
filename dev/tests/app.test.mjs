@@ -109,6 +109,7 @@ test("the stories and the pictures stand on pages, and every one of them is ther
   for (const [list, item, all] of [["stories", ".card", stories.length], ["pictures", ".gallery a", Object.keys(credits).length - 1]]) { // the picture of the first page has only its credit
     await page.goto(`${url}#/${list}`);
     const seen = new Set();
+    await page.waitForFunction((n) => document.querySelectorAll(".pager span a").length === n, pagesOf(all)); // the number of every page
     for (let at = 1; at <= pagesOf(all); at++) {
       if (at > 1) await page.click('.pager [data-turn="next"]');
       await page.waitForFunction((n) => document.querySelector(".pager [aria-current]")?.getAttribute("href").endsWith(n), at > 1 ? `/${at}` : list);
@@ -119,6 +120,20 @@ test("the stories and the pictures stand on pages, and every one of them is ther
     await page.goto(`${url}#/${list}/${pagesOf(all) + 1}`);
     await page.waitForFunction(() => !document.querySelector(".pager")); // there is no such page
   }
+});
+
+test("under a story, a part of a book and a picture stand the numbers of all others", async () => {
+  await open("#/story/children-of-adam");
+  const { place } = stories.find((s) => s.id === "children-of-adam"), chapter = place.split("-")[0];
+  assert.equal(await page.locator(".turn .numbers a").count(), stories.filter((s) => s.place.startsWith(`${chapter}-`)).length);
+  assert.match(await page.locator(".turn .numbers [aria-current]").getAttribute("href"), /children-of-adam$/);
+  await page.goto(`${url}#/read/g1-7`);
+  await page.waitForSelector('.turn .numbers a[href="#/read/g1-7"][aria-current]');
+  await page.click('.turn .numbers a[href="#/read/g1-12"]');
+  await page.waitForSelector('.turn .numbers a[href="#/read/g1-12"][aria-current]');
+  await page.goto(`${url}#/pictures/raindrop`);
+  await page.waitForSelector(".viewer .numbers");
+  assert.equal(await page.locator(".viewer .numbers a").count(), stories.length);
 });
 
 test("both books list their chapters, and lead from part to part", async () => {

@@ -73,13 +73,16 @@ const PER_PAGE = 24; // stories or pictures on one page: full rows of 2, 3, 4 or
 const pagesOf = (list) => Math.max(1, Math.ceil(list.length / PER_PAGE));
 /** The address of one page of a list; the first one has no number. */
 const pageAddress = (base, at) => `#/${base}${at > 1 ? `/${at}` : ""}`;
-/** The links to the other pages of a long list: the first, the last and those next to this one. Swiping follows them too (see swipe.js). */
+/** A row of numbers, one for each of `links` = [[address, name, another sign than its number], …]. More than MANY stand in one row that moves sideways, as all do on a phone. */
+const MANY = 60;
+const numbers = (links, now, lang) => `<span class="numbers${links.length > MANY ? " many" : ""}">${links.map(([href, name, sign], i) => `<a href="${href}" title="${esc(name)}" aria-label="${esc(name)}"${i === now ? ' aria-current="page"' : ""}>${sign ?? num(i + 1, lang)}</a>`).join("")}</span>`;
+/** The links to all pages of a long list. Swiping follows them too (see swipe.js). */
 function pager(list, at, base, lang) {
   const t = WORDS[lang], last = pagesOf(list);
   if (last === 1) return "";
-  const shown = [...new Set([1, at - 1, at, at + 1, last])].filter((n) => n >= 1 && n <= last).sort((a, b) => a - b);
+  const all = Array.from({ length: last }, (_, i) => [pageAddress(base, i + 1), `${t.page} ${num(i + 1, lang)}`]);
   const step = (n, name, way) => (n >= 1 && n <= last ? `<a class="step" data-turn="${way}" href="${pageAddress(base, n)}">${name}</a>` : "");
-  return `<nav class="pager" aria-label="${t.pages}">${step(at - 1, t.prev, "prev")}<span>${shown.map((n, i) => `${i && n - shown[i - 1] > 1 ? "<i>…</i>" : ""}<a href="${pageAddress(base, n)}" aria-label="${t.page} ${num(n, lang)}"${n === at ? ' aria-current="page"' : ""}>${num(n, lang)}</a>`).join("")}</span>${step(at + 1, t.next, "next")}</nav>`;
+  return `<nav class="pager" aria-label="${t.pages}">${step(at - 1, t.prev, "prev")}${numbers(all, at - 1, lang)}${step(at + 1, t.next, "next")}</nav>`;
 }
 const onPage = (list, at) => list.slice((at - 1) * PER_PAGE, at * PER_PAGE);
 
@@ -147,8 +150,10 @@ const heading = (item, view, lang) => {
   return `<h1>${view === "both" ? (lang === "fa" ? fa + en : en + fa) : view === "en" ? en : fa}</h1>`;
 };
 
-/** The links to the previous and the next page. Swiping follows them too (see swipe.js). */
-const turn = ({ before, after, prev, next, href }) => `<nav class="turn">${before ? `<a class="button red-line" data-turn="prev" href="${href(before)}"><small>${prev}</small>${esc(before.title)}</a>` : "<span></span>"}${after ? `<a class="button red" data-turn="next" href="${href(after)}"><small>${next}</small>${esc(after.title)}</a>` : ""}</nav>`;
+/** The number of a part in its chapter, as in its title. A story that only the English translation has (g2-e29) has none. */
+const partSign = (s, lang) => { const n = Number(s.id.split("-")[1]); return n ? num(n, lang) : "+"; };
+/** The links to all of `list`, with what they are, and to the previous and the next page. Swiping follows them too (see swipe.js). */
+const turn = ({ before, after, prev, next, href, list, now, name = "", lang }) => `<nav class="turn">${list.length > 1 ? `${name && `<p>${name}</p>`}${numbers(list.map((x, i) => [href(x), x.place ? `${num(i + 1, lang)}. ${x.title}` : x.title, x.place ? undefined : partSign(x, lang)]), list.indexOf(now), lang)}` : ""}${before ? `<a class="button red-line" data-turn="prev" href="${href(before)}"><small>${prev}</small>${esc(before.title)}</a>` : "<span></span>"}${after ? `<a class="button red" data-turn="next" href="${href(after)}"><small>${next}</small>${esc(after.title)}</a>` : ""}</nav>`;
 
 /** What a story teaches: Saadi's own words, the advice, and something to do. */
 function lesson(s, lang) {
@@ -192,13 +197,13 @@ export function picture({ index, story: s, lang, kind }) {
   const list = pictured(index, kind), at = list.indexOf(s), end = kind ? `/${kind}` : "";
   return `<section class="viewer"><p class="where"><a href="${pageAddress(`pictures${end}`, Math.floor(at / PER_PAGE) + 1)}">${t.gallery}</a> <span>${num(at + 1, lang)} ${t.of} ${num(list.length, lang)}</span></p>
 <figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption><h1>${esc(s.title)}</h1><p>${pictureSource(index.pictures[s.id], lang)}</p><p class="buttons"><a class="button gold" href="#/story/${s.id}">${t.readStory}</a></p></figcaption></figure>
-${turn({ before: list[at - 1], after: list[at + 1], prev: t.prev, next: t.next, href: (x) => `#/pictures/${x.id}${end}` })}</section>`;
+${turn({ before: list[at - 1], after: list[at + 1], prev: t.prev, next: t.next, href: (x) => `#/pictures/${x.id}${end}`, list, now: s, lang })}</section>`;
 }
 
 /** A story: in simple words, or (with `section`) as Saadi wrote it. */
 export function story({ index, story: s, section, lang, view }) {
   const t = WORDS[lang];
-  const at = index.stories.indexOf(s);
+  const at = index.stories.indexOf(s), c = s.section.chapter;
   const end = section ? "/original" : "";
   const choice = (to, text, on) => `<a href="#/story/${s.id}${to}"${on ? ' aria-current="true"' : ""}>${text}</a>`;
   const simple = () => `<h1><span>${esc(s.title)}</span>${lang === "fa" ? "" : `<span class="t-fa" lang="fa" dir="rtl">${esc(s.fa)}</span>`}</h1>
@@ -209,7 +214,7 @@ export function story({ index, story: s, section, lang, view }) {
 <figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption>${pictureSource(index.pictures[s.id], lang)}</figcaption></figure>
 <article><div class="tools"><nav class="seg" aria-label="${t.how}">${choice("", t.simple, !section)}${choice("/original", t.original, section)}</nav>${section ? viewSwitch(lang, view) : `<a class="tag" href="#/stories/${s.theme}">${t.themes[s.theme]}</a>`}<a href="#/read/${s.place}">${t.inBook}</a></div>
 ${section ? original() : simple()}
-${turn({ before: index.stories[at - 1], after: index.stories[at + 1], prev: t.prevStory, next: t.nextStory, href: (x) => `#/story/${x.id}${end}` })}<p class="swipe-hint">${t.swipe}</p>
+${turn({ before: index.stories[at - 1], after: index.stories[at + 1], prev: t.prevStory, next: t.nextStory, href: (x) => `#/story/${x.id}${end}`, list: index.stories.filter((x) => x.section.chapter === c), now: s, name: `${t.books[c.id[0]][0]}${t.comma} ${chapterName(c, lang)}`, lang })}<p class="swipe-hint">${t.swipe}</p>
 </article></div>`;
 }
 
@@ -226,7 +231,7 @@ export function section({ index, at, section: s, lang, view }) {
 ${mine.map((x) => `<a class="belongs" href="#/story/${x.id}">${small(x, 60, 84)}<span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
 ${wordHint(lang, view)}${text(s, { lang, view })}
 ${view === "fa" ? "" : `<p class="source">${t.translation[id]}</p>`}
-${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1]), prev: t.prev, next: t.next, href: (x) => `#/read/${x.id}` })}<p class="swipe-hint">${t.swipe}</p>
+${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1]), prev: t.prev, next: t.next, href: (x) => `#/read/${x.id}`, list: c.sections, now: info, name: `${t.books[id][0]}${t.comma} ${chapterName(c, lang)}`, lang })}<p class="swipe-hint">${t.swipe}</p>
 </article></div>`;
 }
 
