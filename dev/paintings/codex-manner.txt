@@ -1,0 +1,4 @@
+Use your built-in image_gen tool once, in the highest quality. For a new picture: portrait format 2:3, unless asked otherwise above.
+MANNER: Persian miniature painting, flat 2D, Safavid drawing with the flowing lines and fresh colours of modern Persian miniature; very fine ink outlines, mineral colours and gold, rich small detail: coloured rocks, blossoming trees, cypresses, curling cloud bands, deep lapis-blue sky. High horizon, figures spread over the page, no perspective, no photographic light, no 3D shading, not cartoonish. Calm Persian miniature faces, relaxed closed mouths, correct hands with five fingers, 16th-century Persian dress. Animals are correct and elegant. Do not imitate any named artist. No writing, no letters, no signature, no frame or border.
+Leave one upper corner calm (about 40% of the width and 11% of the height): a verse is placed on it later.
+Then copy the generated image to ./result.png. Use no web and no other image tools.

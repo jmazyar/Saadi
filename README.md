@@ -24,12 +24,12 @@ This app tells nearly all of these stories in simple words, with their advice, a
 
 <p align="center">
   <a href="https://jmazyar.github.io/Saadi/"><img alt="Open in your browser" src="https://img.shields.io/badge/Open%20in%20your%20browser-14504F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://jmazyar.github.io/Saadi/#/install"><img alt="Install the app" src="https://img.shields.io/badge/Install%20the%20app-7A1F2B?style=for-the-badge&logo=pwa&logoColor=white"></a>
+  <a href="https://jmazyar.github.io/Saadi/#/install/en"><img alt="Install the app" src="https://img.shields.io/badge/Install%20the%20app-7A1F2B?style=for-the-badge&logo=pwa&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/home.webp" height="360" alt="The first page in Persian, with an old miniature: a ship, and a dervish on his prayer mat">
-  <img src="assets/screenshots/phone.webp" height="360" alt="The story of the raindrop on a phone">
+  <img src="dev/screenshots/home.webp" height="360" alt="The first page in Persian, with an old miniature: a ship, and a dervish on his prayer mat">
+  <img src="dev/screenshots/phone.webp" height="360" alt="The story of the raindrop on a phone">
 </p>
 
 ## The stories

@@ -45,7 +45,7 @@ const FILES = [
   "data/stories/fa.json",
 ];
 // The paintings of the stories, in two sizes. Those of the later stories are many: the small ones are saved at once,
-// the large ones when their story is opened, or all of them in the installed app (see "keep all" below). (assets/tools/text/pictures.py writes the second list.)
+// the large ones when their story is opened, or all of them in the installed app (see "keep all" below). (dev/text/pictures.py writes the second list.)
 const STORIES = [
   "clay", "white-lie", "boat", "children-of-adam", "salt", "wrestler", "two-brothers", "thief", "prayer", "thorn-cutter", "pearls",
   "barefoot", "merchant", "loss", "muezzin", "old-traveller", "mother", "craft", "wolf-cub", "sleeping-tyrant", "manners", "two-dervishes",

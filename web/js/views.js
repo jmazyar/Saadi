@@ -152,7 +152,7 @@ const oldPage = (c) => `<span lang="en" dir="ltr"><a href="${esc(c.url)}" rel="n
 function pictureSource(c, lang) {
   const t = WORDS[lang];
   if (c.painted) return t.picturePainted;
-  return `${t.pictureFrom} ${oldPage(c)}${c.cuts.length ? `<br>${t.figuresFrom} ${c.cuts.map(oldPage).join(" · ")}` : ""}`;
+  return `${t.pictureFrom} ${oldPage(c)}`;
 }
 
 /** The stories whose picture is in the gallery: "old" pages, "new" ones, or all of them, the old ones first. */

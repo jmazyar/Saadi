@@ -1,6 +1,6 @@
 // main.js — starts the app: reads the address, shows the page for it, and answers clicks.
 //
-// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install
+// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install  #/install/en (its window in English)
 //             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
@@ -22,7 +22,7 @@ const state = {
   lang: [new URLSearchParams(location.search).get("lang"), saved.get("lang")].find((l) => Object.hasOwn(WORDS, l)) ?? "fa", // Persian is the main language of the app
   view: ["both", "en", "fa"].includes(saved.get("view")) ? saved.get("view") : "",
 };
-if (location.search) { // ?lang=en comes from the plain pages of the stories (assets/tools/story-pages.mjs)
+if (location.search) { // ?lang=en comes from the plain pages of the stories (dev/story-pages.mjs)
   saved.set("lang", state.lang);
   history.replaceState(history.state, "", location.pathname + location.hash);
 }
@@ -58,7 +58,7 @@ async function show({ keepPlace = false } = {}) {
   try {
     const index = await loadIndex(lang);
     if (mine !== turn) return;
-    if (page === "" || page === "install") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = offerInstall; } }
+    if (page === "" || page === "install") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = () => offerInstall(id); } }
     else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
     else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id }); title = t.gallery; }
@@ -202,20 +202,22 @@ async function install() {
   }
   installWindow();
 }
-function installWindow() {
+function installWindow(lang = state.lang) {
   const dialog = $("#install-help");
-  dialog.innerHTML = views.installHelp(state.lang, Boolean(installPrompt));
+  dialog.lang = lang;
+  dialog.dir = lang === "fa" ? "rtl" : "ltr";
+  dialog.innerHTML = views.installHelp(lang, Boolean(installPrompt));
   if (!dialog.open) dialog.showModal();
 }
-/** The address #/install, for links from elsewhere: the first page with the window for installing. (No page may install itself without a click.) */
-function offerInstall() {
+/** The address #/install, for links from elsewhere: the first page with the window for installing, in the language of the app or the one named. (No page may install itself without a click.) */
+function offerInstall(lang) {
   history.replaceState(history.state, "", "#/"); // not again when the page is loaded again
-  if (!document.documentElement.classList.contains("installed")) installWindow();
+  if (!document.documentElement.classList.contains("installed")) installWindow(Object.hasOwn(WORDS, lang) ? lang : undefined);
 }
 addEventListener("beforeinstallprompt", (event) => {
   event.preventDefault();
   installPrompt = event;
-  if ($("#install-help").open) installWindow(); // now with the button
+  if ($("#install-help").open) installWindow($("#install-help").lang); // now with the button
 });
 // The installed app, and the page from which it was just installed, do not offer to install it (style.css hides it).
 const installed = () => { document.documentElement.classList.add("installed"); keepAll(); };

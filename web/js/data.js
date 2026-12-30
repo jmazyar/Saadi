@@ -4,7 +4,7 @@
 //                         stories: [{ id, en, fa, place, theme, colour, verse, at }] }
 // data/book/ID.json     one chapter: { id, sections: [{ id, fa, en, persian, english, notes }] }
 // data/stories/xx.json  the stories in simple words in one language: { id: { title, blurb, advice, today, alt, text, verse } }
-// data/pictures.json    the old pages that the pictures are from: { id: { title, artist, date, place, licence, url, cuts: [the same, …] } };
+// data/pictures.json    the old pages that the pictures are from: { id: { title, artist, date, place, licence, url } };
 //                         "hero" is the first page; { painted: true } is a picture painted with AI.
 //                         A story that is not in it has no painting yet: a page with its verse stands there (see leaf in views.js)
 // data/dictionary.json  the meaning of the words of the two books, in Persian (see dictionary.js)

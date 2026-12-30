@@ -25,11 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     container:
-      image: mcr.microsoft.com/playwright:v1.66.1-noble # the same version as assets/package.json
+      image: mcr.microsoft.com/playwright:v1.66.1-noble # the same version as dev/package.json
       options: --ipc=host
     defaults:
       run:
-        working-directory: assets
+        working-directory: dev
     steps:
       - uses: actions/checkout@v7
         with:
@@ -49,7 +49,7 @@ jobs:
       options: --ipc=host
     defaults:
       run:
-        working-directory: assets
+        working-directory: dev
     steps:
       - uses: actions/checkout@v7
         with:
@@ -62,7 +62,7 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: screenshots
-          path: assets/new-screenshots # (in the checkout: a container sees runner.temp elsewhere)
+          path: dev/new-screenshots # (in the checkout: a container sees runner.temp elsewhere)
           retention-days: 14
 
   site:
@@ -82,7 +82,7 @@ jobs:
             jq -R -n '[inputs | {(.[42:]): .[:40]}] | add' > ../files.json && mv ../files.json .)
       # After the sums: these pages are for search engines, and the installed app does not save them.
       - name: Make the pages of the stories and the books, and the sitemap
-        run: node assets/tools/story-pages.mjs web
+        run: node dev/story-pages.mjs web
       - name: Upload the GitHub Pages site
         uses: actions/upload-pages-artifact@v5
         with:
@@ -115,7 +115,7 @@ jobs:
       - uses: actions/download-artifact@v8
         with:
           name: screenshots
-          path: assets/screenshots
+          path: dev/screenshots
       - name: Commit the screenshots
         env:
           ACTOR: ${{ github.actor }}
@@ -124,7 +124,7 @@ jobs:
           # Committed in the name of whoever started the run.
           git config user.name "$ACTOR"
           git config user.email "$ACTOR_ID+$ACTOR@users.noreply.github.com"
-          git add assets/screenshots
+          git add dev/screenshots
           if git diff --cached --quiet; then echo "Screenshots unchanged."; exit 0; fi
           git commit -m "Update screenshots"
           git pull --rebase origin "$GITHUB_REF_NAME"

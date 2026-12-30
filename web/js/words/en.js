@@ -36,7 +36,7 @@ export default {
   loading: "Opening…", failed: "This page could not be opened. Check the connection and try again.", retry: "Try again", missing: "There is nothing at this address.",
   helpTitle: "Install the app",
   help: ["Android (Chrome): open the ⋮ menu, then choose “Install app” or “Add to Home screen”.", "iPhone and iPad (Safari): tap Share, then “Add to Home Screen”.", "Windows, macOS and Linux (Chrome or Edge): click the install icon in the address bar."],
-  pictureFrom: "Picture from an old page:", figuresFrom: "With parts from:", picturePainted: "This picture was painted with AI for this app, in the manner of Persian miniatures.", firstPage: "The first page",
+  pictureFrom: "Picture from an old page:", picturePainted: "This picture was painted with AI for this app, in the manner of Persian miniatures.", firstPage: "The first page",
   gallery: "Gallery", galleryText: "Pages from old manuscripts, and new pictures in the same manner. Choose one to see it large.", oldPictures: "Old miniatures", newPictures: "New pictures", allPictures: "All pictures", originalPage: "The untouched page", of: "of",
   picturesText: "Pictures from old Persian manuscripts in the public domain, cropped and cleaned for this app. Where no old page is named, the picture was painted with AI in the same manner. So were the borders and the icon. A story that has no picture yet shows its verse in one of the borders.",
   by: "Made by Javad Mazyar", persianText: "Persian text", englishText: "English translation", dictionary: "Dictionary", simpleText: "Stories and advice", pictures: "Pictures", sponsor: "Sponsor",
