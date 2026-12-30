@@ -4304,7 +4304,7 @@ fa.blurb: بیشتر کارها با دست راست است، پس چرا انگ
 fa.advice: هنر و بخت همیشه با هم نمی‌آیند. ارزش دیگران و خودت را با زر و زیور نسنج.
 fa.today: امروز از کسی تشکر کن که خوب کار می‌کند و کمتر کسی به چشمش می‌آورد.
 fa.alt: مرد دانایی هر دو دستش را بالا گرفته و در دست چپش انگشتری می‌درخشد
-scene: On a garden terrace a dignified elder in a green robe holds up both open hands before two curious young men. A gold ring with a red stone shines on his left hand, and the right one is bare.
+scene: On a garden terrace a dignified elder in a green robe holds up both hands before two curious young men, the backs of his hands turned to us, fingers spread. On the ring finger of his left hand he wears a gold ring with a red stone; the fingers of his right hand are bare.
 A great man was asked: “The right hand has so many merits. Why, then, do people wear their ring on the left?”
 “Do you not know,” he answered, “that people of merit always go without?”
 از بزرگی پرسیدند: «دست راست این همه برتری دارد. پس چرا انگشتر را در دست چپ می‌کنند؟»

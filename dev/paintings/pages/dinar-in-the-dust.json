@@ -1,0 +1,13 @@
+{
+ "page": "dinar-in-the-dust-painted.webp",
+ "painted": true,
+ "crop": [
+  0,
+  0,
+  1024,
+  1536
+ ],
+ "panel": "tr",
+ "fresh": 0,
+ "border": "grey"
+}

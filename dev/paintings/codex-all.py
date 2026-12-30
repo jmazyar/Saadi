@@ -1,4 +1,4 @@
-"""Has Codex paint the stories that have no picture yet, four at a time, until none is left or its allowance is used up.
+"""Has Codex paint the stories that have no picture yet, six at a time, until none is left or its allowance is used up.
 
     python3 codex-all.py [--most N] [ID ...]      all, at most N, or only these stories
 
@@ -37,11 +37,14 @@ def paint(story, scene, number):
     done = subprocess.run(["./codex.sh", story, f"Scene: {scene} The calm upper corner is the {corner} one."], cwd=HERE, capture_output=True, text=True)
     if done.returncode:
         why = done.stdout.strip() or done.stderr.strip()
-        if "limit" in why:
+        if "usage limit" in why:
             spent.set()
         print(f"{story}: {why}", flush=True)
         return False
     picture = Image.open(HERE / "out/codex" / f"{story}.png").convert("RGB")
+    if not 1.4 < picture.height / picture.width < 1.6:
+        print(f"{story}: not the right shape, {picture.size}", flush=True)
+        return False
     picture.save(PAGES / f"{story}-painted.webp", quality=92, method=6)
     recipe = {"page": f"{story}-painted.webp", "painted": True, "crop": [0, 0, *picture.size], "panel": f"t{corner[0]}", "fresh": 0, "border": BORDERS[number % len(BORDERS)]}
     path = PAGES / f"{story}.json"
@@ -64,6 +67,6 @@ if __name__ == "__main__":
         sys.exit(f"No scene for: {', '.join(sorted(unknown))}")
     left = [(n, s) for n, s in enumerate(every) if (not names or s in names) and not (PAGES / f"{s}.json").exists()]
     print(len(left), "stories without a picture")
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(6) as pool:
         done = sum(pool.map(lambda x: paint(x[1], every[x[1]], x[0]), left[:most]))
     print(done, "painted;", len(left) - done, "left." + (" The allowance is used up: run it again later to go on." if spent.is_set() else ""))

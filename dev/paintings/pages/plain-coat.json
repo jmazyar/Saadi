@@ -1,0 +1,13 @@
+{
+ "page": "plain-coat-painted.webp",
+ "painted": true,
+ "crop": [
+  0,
+  0,
+  1024,
+  1536
+ ],
+ "panel": "tl",
+ "fresh": 0,
+ "border": "lapis"
+}
