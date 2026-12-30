@@ -312,7 +312,7 @@ test("a picture names the old page it is from, or says that it was painted with 
   await page.waitForFunction(() => document.querySelectorAll(".gallery a").length === 1);
   await page.click(".gallery a");
   await page.waitForSelector(".viewer .painting");
-  assert.equal(await page.locator('.viewer figcaption a[rel="noopener"]').count(), 2, "its source, and the button to the original page");
+  assert.equal(await page.locator('.viewer figcaption a[rel="noopener"]').count(), 1, "its source");
 });
 
 test("in the gallery the arrow keys turn to the next picture, and the way leads to its story", async () => {

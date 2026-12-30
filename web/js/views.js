@@ -11,7 +11,7 @@ export function header({ lang, page }) {
   const t = WORDS[lang];
   const link = (name) => `<a href="#/${name}"${page === name ? ' aria-current="page"' : ""}>${name === "pictures" ? t.gallery : t[name]}</a>`;
   return `<a class="brand" href="#/"><img src="icons/mark-96.png" alt="" width="44" height="44"><strong>${t.name}</strong></a>
-<nav aria-label="${t.name}">${["stories", "advice", "pictures", ...BOOKS, "search"].map(link).join("")}</nav>
+<nav aria-label="${t.name}">${["stories", "advice", ...BOOKS, "pictures", "search"].map(link).join("")}</nav>
 <select id="language" aria-label="${t.language}">${Object.entries(LANGUAGES).map(([id, name]) => `<option value="${id}" lang="${id}"${id === lang ? " selected" : ""}>${name}</option>`).join("")}</select>`;
 }
 
@@ -177,9 +177,9 @@ ${frames(list, kind)}
 /** One picture, as large as the screen allows. */
 export function picture({ index, story: s, lang, kind }) {
   const t = WORDS[lang];
-  const list = pictured(index, kind), at = list.indexOf(s), end = kind ? `/${kind}` : "", page = index.pictures[s.id];
+  const list = pictured(index, kind), at = list.indexOf(s), end = kind ? `/${kind}` : "";
   return `<section class="viewer"><p class="where"><a href="#/pictures${end}">${t.gallery}</a> <span>${num(at + 1, lang)} ${t.of} ${num(list.length, lang)}</span></p>
-<figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption><h1>${esc(s.title)}</h1><p>${pictureSource(page, lang)}</p><p class="buttons"><a class="button gold" href="#/story/${s.id}">${t.readStory}</a>${page.painted ? "" : `<a class="button line-button" href="${esc(page.url)}" target="_blank" rel="noopener">${t.originalPage}</a>`}</p></figcaption></figure>
+<figure><img class="painting" src="img/${s.id}.avif" alt="${esc(s.alt)}" width="1000" height="1400"><figcaption><h1>${esc(s.title)}</h1><p>${pictureSource(index.pictures[s.id], lang)}</p><p class="buttons"><a class="button gold" href="#/story/${s.id}">${t.readStory}</a></p></figcaption></figure>
 ${turn({ before: list[at - 1], after: list[at + 1], prev: t.prev, next: t.next, href: (x) => `#/pictures/${x.id}${end}` })}</section>`;
 }
 

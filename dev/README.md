@@ -8,7 +8,6 @@
 | [`dev/tests/`](tests/) | Tests, and the script that takes the screenshots |
 | [`dev/text/`](text/) | The stories, and the code that prepares the texts and the dictionary |
 | [`dev/paintings/`](paintings/) | The code and the recipes that make the pictures |
-| [`dev/z-image/`](z-image/) | A container that paints pictures on this computer ([how to use it](z-image/README.md)) |
 
 The app needs nothing from `dev/`: the results are in `web/`.
 
