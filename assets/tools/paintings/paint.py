@@ -64,7 +64,9 @@ def save(name):
     if name == "hero":  # phones show only the part with the people
         sizes = [("", 2200, 949, 58, whole), ("-small", 1200, 800, 54, (picture.width - picture.height * 3 // 2, 0, *picture.size))]
     for end, width, height, quality, part in sizes:
-        picture.resize((width, height), Image.LANCZOS, box=part).save(WEB / "img" / f"{name}{end}.avif", quality=quality, speed=5, subsampling="4:4:4", advanced={"tune-content": "screen"})  # fine patterns
+        part_file = OUT / f"{name}{end}.avif"  # moved when it is complete, so that a save that is cut off leaves the old picture
+        picture.resize((width, height), Image.LANCZOS, box=part).save(part_file, quality=quality, speed=5, subsampling="4:4:4", advanced={"tune-content": "screen"})  # fine patterns
+        part_file.replace(WEB / "img" / f"{name}{end}.avif")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 // Tests of the books, the stories and the dictionary. Run with:  cd assets && npm test
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, statSync } from "node:fs";
 import { WORDS } from "../../web/js/words.js";
 import { plain } from "../../web/js/search.js";
 import { lookUp, lookUpComplete } from "../../web/js/dictionary.js";
@@ -63,6 +63,7 @@ test("the words quoted under a story stand at the place it leads to", () => {
 test("every story has its painting in two sizes or none, a colour and a theme with a name", () => {
   for (const s of index.stories) {
     for (const end of ["", "-small"]) assert.equal(existsSync(new URL(`img/${s.id}${end}.avif`, web)), s.id in credits, `${s.id}${end}.avif`);
+    if (s.id in credits) for (const end of ["", "-small"]) assert.ok(statSync(new URL(`img/${s.id}${end}.avif`, web)).size > 5000, `${s.id}${end}.avif is empty`);
     assert.match(s.colour, /^#[0-9a-f]{6}$/);
     for (const t of Object.values(WORDS)) assert.ok(t.themes[s.theme] && t.themeText[s.theme], s.theme);
   }
