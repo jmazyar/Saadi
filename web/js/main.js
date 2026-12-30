@@ -1,6 +1,6 @@
 // main.js — starts the app: reads the address, shows the page for it, and answers clicks.
 //
-// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures
+// Addresses:  #/  #/stories  #/stories/kindness  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install
 //             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
@@ -58,7 +58,7 @@ async function show({ keepPlace = false } = {}) {
   try {
     const index = await loadIndex(lang);
     if (mine !== turn) return;
-    if (page === "") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); }
+    if (page === "" || page === "install") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = offerInstall; } }
     else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
     else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id }); title = t.gallery; }
@@ -196,22 +196,53 @@ async function install() {
   if (installPrompt) {
     const prompt = installPrompt;
     installPrompt = null; // the browser lets it be used once
+    $("#install-help").close();
     prompt.prompt();
     return;
   }
-  const dialog = $("#install-help");
-  dialog.innerHTML = views.installHelp(state.lang);
-  dialog.showModal();
+  installWindow();
 }
-addEventListener("beforeinstallprompt", (event) => { event.preventDefault(); installPrompt = event; });
+function installWindow() {
+  const dialog = $("#install-help");
+  dialog.innerHTML = views.installHelp(state.lang, Boolean(installPrompt));
+  if (!dialog.open) dialog.showModal();
+}
+/** The address #/install, for links from elsewhere: the first page with the window for installing. (No page may install itself without a click.) */
+function offerInstall() {
+  history.replaceState(history.state, "", "#/"); // not again when the page is loaded again
+  if (!document.documentElement.classList.contains("installed")) installWindow();
+}
+addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  installPrompt = event;
+  if ($("#install-help").open) installWindow(); // now with the button
+});
 // The installed app, and the page from which it was just installed, do not offer to install it (style.css hides it).
-const installed = () => document.documentElement.classList.add("installed");
+const installed = () => { document.documentElement.classList.add("installed"); keepAll(); };
+/** The installed app keeps every picture for offline use; in a browser the large ones are kept when they are opened. */
+function keepAll() {
+  navigator.storage?.persist?.().catch(() => {}); // asks the browser not to clear them when space is short
+  navigator.serviceWorker?.ready.then(({ active }) => active.postMessage("keep all")).catch(() => {});
+}
 if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) installed(); // navigator.standalone: iPhone and iPad
 addEventListener("appinstalled", installed);
-addEventListener("hashchange", () => { if (/^#(\/|$)/.test(location.hash) || !location.hash) show(); });
+let renewed = false; // a newer version has been saved: it is used from the next page on
+addEventListener("hashchange", () => { if (renewed) return location.reload(); if (/^#(\/|$)/.test(location.hash) || !location.hash) show(); });
 
 turnPagesIn(main);
 history.scrollRestoration = "manual";
 show();
 // Offline use: the files are kept by a service worker (sw.js).
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => { /* works without, but only online */ });
+if ("serviceWorker" in navigator) {
+  const worker = navigator.serviceWorker;
+  let had = Boolean(worker.controller); // the first one is no newer version
+  worker.register("sw.js").then((registration) => {
+    // An installed app can stay open for days: it looks for a newer version whenever it is taken up again.
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") registration.update().catch(() => { /* offline */ }); });
+  }).catch(() => { /* works without, but only online */ });
+  worker.addEventListener("controllerchange", () => {
+    renewed = had;
+    had = true;
+    if (document.documentElement.classList.contains("installed")) keepAll(); // what the newer version has in addition
+  });
+}

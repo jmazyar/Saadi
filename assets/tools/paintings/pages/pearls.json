@@ -6,7 +6,7 @@
   2488,
   3624
  ],
- "panel": "tl",
+ "panel": null,
  "fresh": 0.7,
  "credit": {
   "title": "Majnun in the wilderness with a man and his camel",
@@ -16,63 +16,5 @@
   "licence": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Episode_uit_de_liefdesgeschiedenis_van_Laila_en_Majnun,_de_vermagerde_Majnun_zit_in_een_landschap_met_een_man_en_zijn_kameel,_AK-MAK-1250.jpg"
  },
- "patch": [
-  [
-   2030,
-   318,
-   2260,
-   450,
-   10,
-   140
-  ],
-  [
-   2250,
-   290,
-   2512,
-   500,
-   -215,
-   190
-  ],
-  [
-   2255,
-   565,
-   2400,
-   670,
-   -160,
-   0
-  ],
-  [
-   2320,
-   690,
-   2514,
-   870,
-   -230,
-   -170
-  ],
-  [
-   268,
-   700,
-   372,
-   880,
-   0,
-   170
-  ],
-  [
-   1950,
-   350,
-   2060,
-   440,
-   60,
-   140
-  ],
-  [
-   1826,
-   300,
-   1922,
-   384,
-   230,
-   130
-  ]
- ],
  "border": "green"
 }

@@ -45,7 +45,7 @@ const FILES = [
   "data/stories/fa.json",
 ];
 // The paintings of the stories, in two sizes. Those of the later stories are many: the small ones are saved at once,
-// the large ones when their story is opened. (assets/tools/text/pictures.py writes the second list.)
+// the large ones when their story is opened, or all of them in the installed app (see "keep all" below). (assets/tools/text/pictures.py writes the second list.)
 const STORIES = [
   "clay", "white-lie", "boat", "children-of-adam", "salt", "wrestler", "two-brothers", "thief", "prayer", "thorn-cutter", "pearls",
   "barefoot", "merchant", "loss", "muezzin", "old-traveller", "mother", "craft", "wolf-cub", "sleeping-tyrant", "manners", "two-dervishes",
@@ -61,12 +61,21 @@ const LATER = [
   "thief-in-patches", "repeat-the-prayer", "peacock-feet", "damascus-tank", "jacob-lightning", "baalbek-sermon", "acacia-sleep",
   "leopard-wound", "friends-kilim", "when-i-forget", "tatar-cap", "barefoot-pilgrim", "onion-hermit", "robbers-of-greece",
   "dreadful-singer", "ten-man-supper", "better-than-they-think", "tuned-lute", "scattered-and-gathered", "dawn-chorus", "dancing-camel",
-  "crown-at-the-gate", "winter-sun", "prison-of-wind", "ten-dinars-hundred", "bread-in-prayer", "boxer-abroad", "cave-and-kings-table",
-  "frozen-stones", "verses-that-reconciled", "snow-water", "window-of-majnun", "strict-tutor", "maghrib-school", "canopus-leather",
-  "bread-and-giver", "silkworm-kaaba", "tomb-green-grass", "balkh-escort", "ghazali-asks", "free-cypress", "branch-cutter",
+  "crown-at-the-gate", "winter-sun", "prison-of-wind", "ten-dinars-hundred", "bread-in-prayer", "hermit-in-honey", "purse-returned",
+  "endowment-bread", "kofta-for-the-weary", "lend-and-borrow", "blind-mans-lamp", "pass-by-nobly", "shallow-water", "banner-and-curtain",
+  "strongman-insult", "kinsman-stranger", "blind-son-in-law", "patched-cloak-reply", "grass-among-roses", "bahram-gur-tomb", "aleppo-drapers",
+  "egypt-two-heirs", "needle-and-patches", "idle-physician", "ardashir-hundred-dirhams", "neither-full-nor-faint", "wasit-grocer", "tatar-war-wound",
+  "bigger-stipend", "gift-for-a-face", "alexandria-drought", "man-in-the-sand", "knee-deep-river", "boiled-turnip", "dehqan-cap",
+  "grain-by-grain-hoard", "egypt-bound-miser", "net-stealing-fish", "thousand-feet", "brocade-on-an-ass", "grain-of-silver", "boxer-abroad",
+  "cave-and-kings-table", "mole-and-sun", "nails-under-sandals", "unanswered-heretic", "galen-collar", "sahban-halva", "word-within-word",
+  "hasan-of-meymand", "ten-dirham-house", "frozen-stones", "dreamt-of-your-voice", "harsh-reciter", "maymandi-answer", "mired-ascetic",
+  "sleeve-and-lamp", "rarely-seen", "two-almonds", "verses-that-reconciled", "mother-in-law", "snow-water", "window-of-majnun",
+  "wishing-tree", "strict-tutor", "maghrib-school", "canopus-leather", "bread-and-giver", "silkworm-kaaba", "tomb-green-grass",
+  "balkh-escort", "ghazali-asks", "free-cypress", "khodadoust-cave", "branch-cutter", "hajjaj-laugh-weep", "thread-in-foot",
   "alvand-fortress", "ghur-donkeys", "boxer-jawbone", "sword-of-kindness", "penny-for-life", "harvest-on-fire", "majnun-message",
-  "mat-on-the-waves", "judge-turban", "salih-cold-mosque", "silk-armour", "khwarazm-wrong-qibla", "bread-onions-feast", "nizamiyya-envy",
-  "sistan-grocer", "shroud-speech", "king-friend-lost", "festival-crowd", "orphans-gold", "fear-today",
+  "mat-on-the-waves", "judge-turban", "salih-cold-mosque", "silk-armour", "khwarazm-wrong-qibla", "fever-and-sugar", "bread-onions-feast",
+  "nizamiyya-envy", "sistan-grocer", "enemy-message", "shroud-speech", "king-friend-lost", "festival-crowd", "kaaba-circled-her",
+  "orphans-gold", "shibli-chess", "fear-today",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));
@@ -80,13 +89,15 @@ self.addEventListener("install", (event) => {
   self.skipWaiting();
 });
 
+const LARGE = LATER.map((n) => `img/${n}.avif`);
+
 /** Saves all files of this version. What is there already, from an attempt that failed or unchanged from an older version, is not loaded again. */
 async function saveAll() {
   const cache = await caches.open(CACHE);
   const older = await Promise.all((await caches.keys()).filter(isOlder).map((k) => caches.open(k)));
   // The SHA-1 sum of every file, written by the Publish workflow. Without it everything is loaded.
   const sums = await fetch("files.json", { cache: "reload" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
-  const done = await Promise.allSettled(FILES.map(async (file) => {
+  const done = await Promise.allSettled([...FILES, ...LARGE].map(async (file) => {
     if (await cache.match(file)) return;
     if (sums[file]) {
       for (const old of older) {
@@ -94,11 +105,22 @@ async function saveAll() {
         if (copy && (await sha1(copy.clone())) === sums[file]) return cache.put(file, copy);
       }
     }
-    await cache.add(new Request(file, { cache: "reload" }));
+    if (!LARGE.includes(file)) await cache.add(new Request(file, { cache: "reload" })); // of the large ones only the copies that are here
   }));
   const failed = done.find((x) => x.status === "rejected");
   if (failed) throw failed.reason; // the browser tries again later, and goes on from here
 }
+
+/** "keep all": the installed app asks for the large pictures too, each time it opens, so that nothing is missing offline. Four at a time; what fails comes next time. */
+let keeping;
+self.addEventListener("message", (event) => { if (event.data === "keep all") event.waitUntil(keeping ??= keepAll().finally(() => { keeping = undefined; })); });
+async function keepAll() {
+  const cache = await caches.open(CACHE), left = [...LARGE];
+  await Promise.all([1, 2, 3, 4].map(async () => {
+    for (let file; (file = left.shift());) if (!(await cache.match(file))) await cache.add(new Request(file, { cache: "reload" })).catch(() => {});
+  }));
+}
+
 const sha1 = async (response) => [...new Uint8Array(await crypto.subtle.digest("SHA-1", await response.arrayBuffer()))].map((b) => b.toString(16).padStart(2, "0")).join("");
 
 self.addEventListener("activate", (event) => {

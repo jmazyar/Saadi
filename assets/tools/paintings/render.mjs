@@ -13,6 +13,14 @@ async function work() {
     const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: 2 });
     await page.setContent(`<style>@font-face{font-family:Panel;src:url(data:font/woff2;base64,${font})}</style><body style="margin:0">${svg}`);
     await page.evaluate(() => document.fonts.load("20px Panel", "سعدی"));
+    const smaller = await page.evaluate(() => { // a long verse is written smaller, so that it stays inside its panel
+      const lines = [...document.querySelectorAll("text")];
+      if (!lines.length) return;
+      const k = (document.querySelector("rect").width.baseVal.value - 30) / Math.max(...lines.map((line) => line.getComputedTextLength()));
+      if (k < 1) for (const line of lines) { line.setAttribute("font-size", line.getAttribute("font-size") * k); line.setAttribute("word-spacing", 5 * k); }
+      return k < 1;
+    });
+    if (smaller) console.log(`${name}: a long verse, written smaller`);
     await page.screenshot({ path: new URL(`${name}.png`, out).pathname, omitBackground: name.endsWith("-panel") });  // the verse panel is laid on an old page
     await page.close();
   }

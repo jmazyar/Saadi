@@ -258,6 +258,19 @@ test("a credit and the chosen theme stay on a small screen", async () => {
   assert.ok(await inside(".filter [aria-current]"));
 });
 
+test("the address #/install opens the window for installing, with a button as soon as the browser allows it", async () => {
+  await open("#/install");
+  await page.waitForSelector("#install-help[open] li");
+  assert.equal(new URL(page.url()).hash, "#/");
+  await page.evaluate(() => {
+    const event = new Event("beforeinstallprompt", { cancelable: true });
+    event.prompt = () => { window.asked = true; };
+    dispatchEvent(event);
+  });
+  await page.click("#install-help [data-install]");
+  assert.ok(await page.evaluate(() => window.asked && !document.querySelector("#install-help").open));
+});
+
 test("the installed app does not offer to install itself", async () => {
   await open("#/");
   await page.waitForSelector(".hero [data-install]");
@@ -321,6 +334,16 @@ for (const lang of ["fa", "en"]) {
     }
   });
 }
+
+test("the installed app keeps every picture for offline use", async () => {
+  await open();
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  const saved = () => page.evaluate(async (ids) => { const missing = []; for (const id of ids) if (!(await caches.match(`img/${id}.avif`))) missing.push(id); return missing.length; }, Object.keys(credits));
+  assert.ok((await saved()) > 0, "a visit alone does not load the large pictures");
+  await page.evaluate(() => dispatchEvent(new Event("appinstalled")));
+  for (let i = 0; i < 60 && (await saved()); i++) await page.waitForTimeout(500);
+  assert.equal(await saved(), 0);
+});
 
 test("after one visit everything opens without internet", async () => {
   await open();

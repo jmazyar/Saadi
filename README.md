@@ -24,10 +24,11 @@ This app tells nearly all of these stories in simple words, with their advice, a
 
 <p align="center">
   <a href="https://jmazyar.github.io/Saadi/"><img alt="Open in your browser" src="https://img.shields.io/badge/Open%20in%20your%20browser-14504F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://jmazyar.github.io/Saadi/#/install"><img alt="Install the app" src="https://img.shields.io/badge/Install%20the%20app-7A1F2B?style=for-the-badge&logo=pwa&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/home.webp" height="360" alt="The first page in Persian: Saadi with a book, a candle and a moth, before a garden at night">
+  <img src="assets/screenshots/home.webp" height="360" alt="The first page in Persian, with an old miniature: a ship, and a dervish on his prayer mat">
   <img src="assets/screenshots/phone.webp" height="360" alt="The story of the raindrop on a phone">
 </p>
 
@@ -89,7 +90,7 @@ Open [jmazyar.github.io/Saadi](https://jmazyar.github.io/Saadi/). Nothing else i
 - **iPhone and iPad (Safari):** **Share → Add to Home Screen**.
 - **Windows, macOS, Linux (Chrome or Edge):** the **نصب برنامه** (Install the app) button on the first page, or the install icon in the address bar.
 
-After the first visit the app also opens without internet, with all stories, the books and the dictionary (about 22 MB).
+After the first visit the app also opens without internet, with all stories, the books and the dictionary. Once installed, it keeps all the pictures in full size too. With internet, it fetches new versions by itself, and only what has changed.
 
 ## Sources
 
@@ -99,7 +100,7 @@ After the first visit the app also opens without internet, with all stories, the
 - **Missing parts:** 120 of the 510 parts of the two books have no English here, nearly all of them in the Bustan. Two tales of the Gulistan are in the English translation only. The app says so where it happens.
 - **Simple stories and advice:** written for this app from Saadi's text, with the help of AI. The English verses in them are new translations. Corrections are welcome.
 - **Dictionary:** the Persian dictionary of Mohammad Moein, from a [data set](https://huggingface.co/datasets/Maani/MoeinPersi-Fa) that its publisher marks as CC0. Small words, old forms and names that it lacks were added for this app.
-- **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/); a few damaged pages were repaired with AI. The other pictures, the borders and the icon were painted with AI (OpenAI Codex) in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
+- **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/), cropped and cleaned. The other pictures, the borders and the icon were painted with AI (OpenAI Codex) in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
 - **Fonts:** Alegreya, Alegreya Sans, Noto Nastaliq Urdu and Vazirmatn, under the [SIL Open Font License](web/fonts/OFL.txt).
 
 Found a mistake in a text or its translation? Please [open an issue](https://github.com/jmazyar/Saadi/issues). A sister app tells the stories of the [Shahnameh](https://github.com/jmazyar/Shahnameh).

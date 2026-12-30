@@ -6,7 +6,7 @@
   1209,
   1568
  ],
- "panel": "br",
+ "panel": null,
  "fresh": 0.55,
  "credit": {
   "title": "The rescue at sea, from Prince Baysunghur's Gulistan of Sa'di",
@@ -14,110 +14,7 @@
   "date": "1427",
   "place": "Chester Beatty Library, Dublin, Per 119, f. 15v",
   "licence": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:The_rescue_at_sea._From_Prince_Baysunghur's_Rose_Garden_(Gulistan)_(CBL_Per_119,_f.15v).jpg",
-  "restored": "blackened sea and shore restored with AI, faces original"
- },
- "restored": {
-  "file": "boat-restored.webp",
-  "crop": [
-   177,
-   88,
-   1209,
-   1636
-  ],
-  "light": 95,
-  "keep": [
-   [
-    [
-     287,
-     1033
-    ],
-    [
-     402,
-     1033
-    ],
-    [
-     402,
-     1108
-    ],
-    [
-     287,
-     1108
-    ]
-   ],
-   [
-    [
-     442,
-     1058
-    ],
-    [
-     517,
-     1018
-    ],
-    [
-     617,
-     1023
-    ],
-    [
-     737,
-     1048
-    ],
-    [
-     907,
-     1043
-    ],
-    [
-     907,
-     1128
-    ],
-    [
-     737,
-     1178
-    ],
-    [
-     647,
-     1188
-    ],
-    [
-     442,
-     1188
-    ]
-   ],
-   [
-    [
-     262,
-     1443
-    ],
-    [
-     467,
-     1383
-    ],
-    [
-     537,
-     1383
-    ],
-    [
-     657,
-     1473
-    ],
-    [
-     637,
-     1493
-    ],
-    [
-     507,
-     1453
-    ],
-    [
-     417,
-     1503
-    ],
-    [
-     262,
-     1533
-    ]
-   ]
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:The_rescue_at_sea._From_Prince_Baysunghur's_Rose_Garden_(Gulistan)_(CBL_Per_119,_f.15v).jpg"
  },
  "border": "lapis"
 }

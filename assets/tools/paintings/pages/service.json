@@ -6,7 +6,7 @@
   1446,
   2448
  ],
- "panel": "tr",
+ "panel": null,
  "credit": {
   "title": "The king visits a dervish, from a Gulistan of Saadi",
   "artist": "Mahmud Muzahhib",
@@ -15,107 +15,5 @@
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:1._SIGNED_MAHMUD_MUZAHHIB,_VISIT_TO_A_DERVISH,_list_from_Gulistan_Saadi,_BUKHARA,_DATED_AH_968_(1560-61)_AD_Christie's_—_копия.jpg"
  },
- "flakes": [
-  [
-   [
-    118,
-    1785
-   ],
-   [
-    155,
-    1782
-   ],
-   [
-    155,
-    1825
-   ],
-   [
-    118,
-    1825
-   ]
-  ],
-  [
-   [
-    155,
-    1822
-   ],
-   [
-    185,
-    1822
-   ],
-   [
-    185,
-    1850
-   ],
-   [
-    155,
-    1850
-   ]
-  ]
- ],
- "out": [
-  [
-   [
-    116,
-    1729
-   ],
-   [
-    90,
-    1745
-   ],
-   [
-    76,
-    1761
-   ],
-   [
-    66,
-    1782
-   ],
-   [
-    55,
-    1806
-   ],
-   [
-    50,
-    1826
-   ],
-   [
-    47,
-    1846
-   ],
-   [
-    46,
-    1885
-   ],
-   [
-    51,
-    1885
-   ],
-   [
-    54,
-    1850
-   ],
-   [
-    58,
-    1828
-   ],
-   [
-    66,
-    1814
-   ],
-   [
-    80,
-    1796
-   ],
-   [
-    92,
-    1776
-   ],
-   [
-    116,
-    1757
-   ]
-  ]
- ],
  "border": "plain"
 }

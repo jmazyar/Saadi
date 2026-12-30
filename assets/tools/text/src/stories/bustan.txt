@@ -186,12 +186,12 @@ en.blurb: A cruel governor keeps visiting a hermit in his cave and cannot see wh
 en.verse: “The people’s misery comes from you, and I do not love the people’s misery. You are the enemy of those whose friend I am. I do not think that you are a friend of mine. Do not kiss my hand as a friend would. Go and be a friend to those who love me.”
 en.advice: Nobody can honour the good and torment the people at the same time. Whoever wants a good person’s friendship must first stop doing harm.
 en.today: If you want to please someone you admire, be good today to a person he or she cares about.
-en.alt: An old hermit turns his face away in his cave, while a richly dressed governor bends to kiss his hand
+en.alt: A richly dressed ruler kneels before an old hermit in his mountain cave
 fa.title: پیر غارنشینی که نگاه نکرد
 fa.blurb: مرزبانی ستمگر بارها به دیدار پیری در غار می‌رود و نمی‌فهمد چرا او نگاهش نمی‌کند.
 fa.advice: نمی‌شود هم نیکان را گرامی داشت و هم مردم را آزرد. کسی که دوستی نیکان را می‌خواهد، نخست باید دست از ستم بردارد.
 fa.today: اگر می‌خواهی دل کسی را که می‌ستایی شاد کنی، امروز به یکی از عزیزان او نیکی کن.
-fa.alt: پیری در غارش رو برگردانده و مرزبانی خوش‌جامه خم شده است تا دستش را ببوسد
+fa.alt: فرمانروایی با جامهٔ گران‌بها در غار کوهستانی پیش پیر گوشه‌نشین زانو زده است
 scene: At the mouth of a rocky cave an old hermit in a rough wool cloak turns his face away and draws back his hand. A governor in a gold-embroidered coat bends to kiss it, while his men and horses wait below.
 At the far end of Syria a wise man had left the world and lived in a corner of a cave. His name was Khodadoust, “friend of God”. He was a human being only by his skin. By nature he was an angel. Great people laid their heads at his door, but he bowed his head at nobody’s.
 In that same land there was a cruel governor. He twisted the hand of every weak person he could catch. Some people fled and carried his bad name through the country. Others stayed behind, poor and wounded, and cursed him over their spinning wheels.
@@ -342,12 +342,12 @@ en.blurb: A good man is about to be killed by the cruel Hajjaj. He laughs, and t
 en.verse: “I laugh at the grace of the pure God, because I go to my grave as one who suffered wrong and not as one who did it. His punishment lay on me no longer than a moment. The penalty will lie on him until the resurrection.”
 en.advice: It is better to suffer wrong than to do it. The victim’s pain ends, but the guilt of the one who did it does not.
 en.today: Name aloud one injustice that you usually pass by in silence.
-en.alt: A calm dervish kneels before the throne of Hajjaj, and a young man pleads for him with open hands
+en.alt: A king sits on his throne while an executioner raises his sword over a kneeling man with bound hands
 fa.title: هم خندید و هم گریست
 fa.blurb: حجاج ستمگر می‌خواهد مردی نیک را بکشد. مرد می‌خندد و سپس می‌گرید.
 fa.advice: ستم دیدن بهتر از ستم کردن است. رنج ستمدیده تمام می‌شود، اما گناه ستمگر بر گردنش می‌ماند.
 fa.today: ستمی را که معمولاً بی‌صدا از کنارش می‌گذری امروز به زبان بیاور.
-fa.alt: درویشی آرام پیش تخت حجاج زانو زده و جوانی با دست‌های گشوده برایش شفاعت می‌کند
+fa.alt: پادشاه بر تخت نشسته است و جلاد شمشیرش را بالای سر مردی دست‌بسته و زانوزده بلند کرده است
 scene: In a dark-tiled hall Hajjaj sits frowning on his throne, and an officer has spread a leather mat on the floor. A dervish in white kneels on it with a peaceful smile and tears in his eyes, while Hajjaj’s son pleads for him with open hands.
 They tell of a good man who did not bow to Hajjaj, son of Yusuf. Hajjaj gave his officer a sharp look. It meant: “Spread the leather mat and shed his blood.” When a tyrant has no argument left, he puts on an angry face.
 The man of God laughed, and then he wept. Even the hard heart of Hajjaj was astonished. “Why this laughing and this weeping?” he asked.
@@ -394,12 +394,12 @@ en.blurb: A sick king asks a holy man to pray for him, but the old man answers w
 en.verse: “How can my prayer help you, when needy captives sit in wells and chains? You have not shown the people any mercy. How should you find any rest in your good fortune? How can his prayer take your hand, when the prayers of the oppressed are after you?”
 en.advice: Whoever wants mercy must first give it. And once you are back on your feet, take care not to fall the same way again.
 en.today: Before you ask anyone for a favour today, put right something you owe another person.
-en.alt: An old man in poor clothes speaks sternly to a sick king on his couch, while prisoners come out of a gate without chains
+en.alt: The sick king sits half naked in his courtyard and holds out his hands to an old holy man in green, while his men look on
 fa.title: دعایی که زندانِ گشوده می‌خواست
 fa.blurb: شاهی بیمار از پیری پارسا دعا می‌خواهد، اما پیر با بانگی درشت پاسخ می‌دهد.
 fa.advice: کسی که بخشایش می‌خواهد، نخست باید خودش ببخشاید. و چون از جا برخاستی، مراقب باش دوباره به همان راه نیفتی.
 fa.today: امروز پیش از آن که از کسی خواهشی بکنی، حقی را که دیگری بر گردنت دارد ادا کن.
-fa.alt: پیری با جامه‌ای ساده با شاه بیمارِ خفته بر بستر تندی می‌کند و زندانیان بی‌زنجیر از دری بیرون می‌آیند
+fa.alt: پادشاه بیمار نیم‌برهنه در حیاط نشسته و دست‌هایش را سوی پیر سبزپوش دراز کرده است و همراهانش نگاه می‌کنند
 scene: A pale king lies on a richly covered couch with his foot bandaged, while a bent old man in a poor cloak speaks to him sternly with a raised hand. Through a side gate prisoners come out into the light, their chains left on the ground.
 A king had the illness called “the thread”, a worm that grows under the skin of the leg. He grew as thin as a spindle, so weak that he envied his own servants. When strength is gone, even the king on the chessboard is less than a pawn.
 A courtier kissed the ground. “There is a man in this city whose breath is blessed,” he said. “Nobody has ever brought him a trouble that was not solved at once. Call him, and let him pray.” They fetched the old man, a noble figure in poor clothes. “Pray for me,” said the king. “I am tied by the foot with this thread, like a needle.”
@@ -1803,12 +1803,12 @@ en.blurb: On a feast morning someone empties a bowl of ashes over a holy man’s
 en.verse: “Greatness is not in fame and words. Height is not in claims and conceit. Humility lifts up your head to honour, and pride throws you into the dust.”
 en.advice: Humility lifts you up, and pride throws you into the dust. Do not look for God in someone who sees only himself.
 en.today: When someone does you a small wrong today, do not make a sour face.
-en.alt: A woman empties a bowl of ashes from a window onto the turban of a holy man, who stands calmly in the doorway below
+en.alt: A woman looks out of a window above a doorway, where a holy man in an orange coat stands calmly; beside him men sit around a cloth
 fa.title: تشتی خاکستر
 fa.blurb: صبح عید از خانه‌ای تشتی خاکستر بر سر بایزید می‌ریزند.
 fa.advice: فروتنی تو را سربلند می‌کند و تکبر به خاکت می‌اندازد. خدابینی را از آدم خودبین مخواه.
 fa.today: امروز اگر کسی کمی تو را رنجاند، روی در هم نکش.
-fa.alt: زنی از پنجره کاسه‌ای خاکستر را بر دستار پارسایی می‌ریزد که آرام در درگاهِ پایین ایستاده است
+fa.alt: زنی از پنجره‌ای بالای درگاه نگاه می‌کند و پارسایی با ردای نارنجی آرام در درگاه ایستاده است؛ کنار او مردانی گرد سفره نشسته‌اند
 It was early on a feast morning. Bayazid, the great holy man, came out of the bath house, clean and fresh.
 From one of the houses somebody emptied a bowl of ashes without looking, and all of it fell on his head. His turban and his hair were covered with it.
 Bayazid was not angry. He passed his hands over his face, as people do when they give thanks. “My soul,” he said, “I deserve the fire. Should I make a sour face because of a few ashes?”
@@ -2281,12 +2281,12 @@ en.blurb: A drunk man breaks his lute on a holy man’s head. In the morning he 
 en.verse: “Last night you had an excuse, for you were drunk. Your lute and my head were both broken. My wound has healed and the fear is gone, but yours will not be healed without silver.”
 en.advice: The friends of God stand above others because they bear so many blows from people. Answer harm with good.
 en.today: Do something kind for someone who was unfair to you.
-en.alt: A white-bearded holy man holds out a bowl to a man who sits with his lute at a mosque door
+en.alt: A white-bearded holy man stands at the door of a mosque and holds out a bowl to a young man
 fa.title: بربط شکسته
 fa.blurb: مستی سازش را بر سر پارسایی می‌شکند. صبح مهمانی به دیدنش می‌آید.
 fa.advice: دوستان خدا از آن رو از دیگران برترند که آزار بسیاری از مردم می‌بینند و تاب می‌آورند. بدی را با نیکی پاسخ بده.
 fa.today: برای کسی که با تو بی‌انصافی کرده است کار نیکی بکن.
-fa.alt: پارسایی سپیدریش بر در مسجد کاسه‌ای به سوی مردی گرفته است که با بربط خود نشسته است
+fa.alt: پارسایی سپیدریش بر در مسجد ایستاده و کاسه‌ای به سوی جوانی گرفته است
 One night a drunk man was walking home with his lute under his arm. He met a holy man, and he broke the lute on the holy man’s head.
 When morning came, the good man took a handful of silver and went to the hard-hearted man who had struck him.
 “Last night you were drunk, so I excuse you,” he said. “Your lute and my head were both broken. My wound is already better and the danger has passed. But your lute will not get better without money.”
@@ -2809,12 +2809,12 @@ en.blurb: A man with fever is told whom he can ask for sugar, and he would rathe
 en.verse: “My son, the bitterness of dying is better than bearing the cruelty of a sour face. No wise man eats sugar from the hand of one who has turned to vinegar with pride.”
 en.advice: Do not run after everything you long for. A small empty stomach is easier to bear than a heavy heart.
 en.today: Leave one craving unanswered today, just to see that you can.
-en.alt: A sick man propped on cushions raises his hand in refusal, while a friend points through the door to the house of a frowning rich man
+en.alt: A holy man lies propped on cushions while a companion looks after him
 fa.title: تلخی بهتر از ترش‌رویی
 fa.blurb: به بیماری تب‌دار می‌گویند از چه کسی شکر بخواهد و او ترجیح می‌دهد نخواهد.
 fa.advice: پی هر چه دلت می‌خواهد ندو. تنگی شکم آسان‌تر از تنگی دل است.
 fa.today: امروز یکی از هوس‌هایت را بی‌پاسخ بگذار تا ببینی که می‌توانی.
-fa.alt: بیماری تکیه‌داده بر بالش دستش را به نشانهٔ نه بالا آورده و دوستی از در، خانهٔ توانگری اخمو را نشان می‌دهد
+fa.alt: مرد پارسایی بر بالش تکیه داده و دراز کشیده است و همراهی از او پرستاری می‌کند
 scene: A pale holy man lies propped on cushions under a quilt and lifts his hand to say no. A friend kneeling beside him points out through the open door to a rich house, where a frowning man in a proud turban guards a dish of sugar.
 A holy man had a fever. “Ask So-and-so for some sugar,” someone said to him.
 “My son,” he answered, “I would rather taste the bitterness of death than bear his sour face.”
@@ -3365,12 +3365,12 @@ en.blurb: Somebody tells a Sufi what was said about him, and the Sufi does not w
 en.verse: “Those who carry an enemy’s message are surely worse enemies than the enemy. A quarrel between two people is like a fire, and the wretched talebearer brings the wood.”
 en.advice: Whoever carries hard words from one person to another does the enemy’s work for him. Keep away from talebearers.
 en.today: If someone begins “Do you know what they said about you?”, answer kindly that you would rather not hear it.
-en.alt: A calm Sufi in a garden puts a finger to his lips before an excited visitor, who is pointing over his shoulder
+en.alt: A Sufi and a visitor sit under a blossoming tree and talk
 fa.title: پیام‌آور دشمن
 fa.blurb: کسی می‌خواهد به صوفی بگوید پشت سرش چه گفته‌اند و صوفی نمی‌خواهد بشنود.
 fa.advice: کسی که حرف تلخ را از این به آن می‌رساند، کار دشمن را می‌کند. از سخن‌چین دوری کن.
 fa.today: اگر کسی گفت «می‌دانی پشت سرت چه گفتند؟»، با مهربانی بگو که نمی‌خواهی بدانی.
-fa.alt: صوفی‌ای آرام در باغ انگشت بر لب گذاشته و مهمان پرهیجانش به پشت سر اشاره می‌کند
+fa.alt: صوفی و مهمانی زیر درختی پرشکوفه نشسته‌اند و با هم سخن می‌گویند
 scene: Under a flowering tree a serene Sufi in a white cloak lifts a finger to his lips. An eager visitor in a yellow robe bends towards him and points back over his shoulder, and behind him a small fire burns with a bundle of wood beside it.
 “Do you know what so-and-so said about you behind your back?” someone asked a pure-hearted Sufi.
 “Hush, brother, and go to sleep,” said the Sufi. “It is better not to know what an enemy said. Those who carry an enemy’s message are worse than the enemy. Nobody brings a foe’s words to a friend unless he is on the foe’s side. My enemy did not dare to say to my face the things that make me tremble now. You are the worse enemy, for you say aloud what he said in secret.”

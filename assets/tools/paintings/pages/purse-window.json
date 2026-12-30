@@ -6,7 +6,7 @@
   3084,
   5404
  ],
- "panel": "tr",
+ "panel": null,
  "fresh": 0.4,
  "border": "rose",
  "credit": {
@@ -15,23 +15,5 @@
   "place": "Chester Beatty Library, Dublin",
   "licence": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:The_king_takes_pity_on_the_beggar,_from_Prince_Baysunghur's_Rose_Garden_(Gulistan)_by_Sa`di._1427.jpg"
- },
- "patch": [
-  [
-   2498,
-   4214,
-   3045,
-   5234,
-   535,
-   0
-  ],
-  [
-   3020,
-   4480,
-   3150,
-   4660,
-   0,
-   -270
-  ]
- ]
+ }
 }

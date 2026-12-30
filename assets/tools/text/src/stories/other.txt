@@ -228,12 +228,12 @@ en.blurb: Three hundred heads hang from the palace wall. They belonged to doctor
 en.verse: “Whoever goes to the Kaaba on foot walks around the Kaaba; and whoever goes to the Kaaba with the heart, the Kaaba walks around him.”
 en.advice: Holiness does not depend on the place or the country. Whoever seeks with a sincere heart is already near.
 en.today: Do not judge anyone today by where they come from.
-en.alt: A veiled princess points upwards, and an old mystic looks in wonder at a small shining Kaaba above her head
+en.alt: The Kaaba comes to a holy woman, and an old mystic looks on in wonder
 fa.title: دختر پادشاه که کسی درمانش نمی‌توانست
 fa.blurb: سیصد سر از کنگره‌های کاخ آویخته است: سر حکیمانی که نتوانستند دختر شاه را درمان کنند.
 fa.advice: نزدیکی به خدا به شهر و سرزمین نیست. هر که با دل پاک بجوید، همین حالا هم نزدیک است.
 fa.today: امروز دربارهٔ هیچ‌کس از روی زادگاهش داوری نکن.
-fa.alt: دختری پوشیده‌روی به بالا اشاره می‌کند و عارفی پیر با شگفتی کعبه‌ای کوچک و درخشان را بالای سر او می‌بیند
+fa.alt: کعبه به سوی زنی پارسا آمده است و عارفی پیر با شگفتی نگاه می‌کند
 scene: In a palace room of a foreign land a dignified grown princess in a rose robe and white veil sits on a carpet and points upwards. Above her head a small shining black Kaaba floats in a ring of golden light, and an old mystic in a patched cloak stares at it in wonder. No heads are shown.
 Ibrahim Khawass often said to his pupils: “I wish I were the dust under that woman’s feet!” They begged him to tell them who she was. “One day,” he said, “I walked out into the desert, lost in joy, and came to a land of unbelievers. There I saw a palace with three hundred heads hanging from its battlements. ‘The king has a daughter who has gone mad,’ people told me. ‘Those are the heads of the wise men who failed to cure her.’”
 “I went in to the king and offered to heal her. ‘Look at the battlements,’ he said. ‘I have looked,’ I answered, ‘and then I came in.’ So they took me to her. When I entered, she called to her maid: ‘Bring my veil!’ ‘My lady,’ said the maid, ‘so many doctors came, and you never covered yourself.’ ‘Those were not men,’ she answered. ‘This one is.’”
@@ -424,12 +424,12 @@ en.blurb: Shibli comes to see a king and finds him deep in a game with his vizie
 en.verse: “You were put in this place for the sake of justice, and you are playing games?”
 en.advice: A game now and then drives away weariness, says Saadi. But whoever carries a duty for others must not play while they wait.
 en.today: Finish what someone is waiting for today before you turn to play.
-en.alt: A king and a vizier look up from a chessboard at a dervish who stands before them
+en.alt: Two men sit on either side of a chessboard under a willow, and others watch the game
 fa.title: شبلی و شطرنج شاه
 fa.blurb: شبلی پیش پادشاهی می‌آید و می‌بیند با وزیرش سرگرم شطرنج است.
 fa.advice: سعدی می‌گوید بازی گه‌گاه برای رفع خستگی خوب است. اما کسی که کار مردم به گردن اوست، نباید تا آنان منتظرند بازی کند.
 fa.today: امروز پیش از بازی و سرگرمی، کاری را که کسی چشم به راهش است تمام کن.
-fa.alt: پادشاه و وزیر سر از صفحهٔ شطرنج برداشته‌اند و به درویشی که روبه‌رویشان ایستاده نگاه می‌کنند
+fa.alt: دو مرد زیر درخت بید دو سوی صفحهٔ شطرنج نشسته‌اند و دیگران بازی را تماشا می‌کنند
 scene: On a palace balcony a king and his vizier sit on a carpet over a chessboard with carved pieces and look up, embarrassed. The dervish Shibli in a patched blue cloak stands before them and points to a group of petitioners waiting at the gate below.
 Shibli came into the presence of a king. He found the king and his vizier busy with a game of chess.
 “Well done!” he said. “You were put in this place for the sake of justice, and you are playing games?”

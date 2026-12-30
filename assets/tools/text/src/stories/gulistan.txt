@@ -920,12 +920,12 @@ en.blurb: One brother serves the sultan, the other works with his hands. Which o
 en.verse: “It is better to eat your own bread and sit in peace than to wear a golden belt and stand in service.”
 en.advice: Honest work with your own hands is no shame. Freedom and self-respect are worth more than a golden belt.
 en.today: Ask yourself to whom you bow for a little more, and whether you could live with less.
-en.alt: A courtier in a blue robe with a gold belt talks to builders at work on a scaffold
+en.alt: Builders at work on a scaffold: they lay bricks and climb over the beams
 fa.title: دو برادر
 fa.blurb: یکی خدمت سلطان می‌کند و دیگری با دست خود کار می‌کند. کدام آزاد است؟
 fa.advice: کار درست با دست خود ننگ نیست. آزادگی و عزت از کمربند زرّین باارزش‌ترند.
 fa.today: از خودت بپرس برای اندکی بیشتر پیش چه کسی سر خم می‌کنی، و آیا می‌توانی با کمتر بسازی.
-fa.alt: درباری‌ای با قبای آبی و کمر زرین با بنّایانی که روی داربست کار می‌کنند سخن می‌گوید
+fa.alt: بنّایانی که روی داربست کار می‌کنند، آجر می‌چینند و از تیرها بالا می‌روند
 There were two brothers. One served the sultan and was rich. The other earned his bread with the strength of his arms.
 One day the rich brother said to the poor one: “Why do you not enter the sultan’s service? Then you would be free from this hard work.”
 “And why do you not work?” answered his brother. “Then you would be free from the shame of serving.”
@@ -2517,12 +2517,12 @@ en.blurb: Hatim Tai, the most generous of men, meets a wood gatherer who will no
 en.verse: “Whoever eats bread from his own work owes no thanks to Hatim Tai.”
 en.advice: To give is noble, and so is not needing gifts. Earn your own bread whenever you can.
 en.today: Do something for yourself that you usually leave to somebody else.
-en.alt: A man in green holds out his hand from a hill, and below him men cut wood and load it on a donkey
+en.alt: A man in green holds out his hand from a hill above a river, in which a man is swimming; below, men cut wood and load it on a donkey
 fa.title: مردی بزرگوارتر از حاتم
 fa.blurb: حاتم طایی، بخشنده‌ترین مردم، خارکنی را می‌بیند که به مهمانی او نمی‌آید.
 fa.advice: بخشیدن بزرگواری است و بی‌نیاز بودن هم. تا می‌توانی نان از کار خود بخور.
 fa.today: کاری را که همیشه به دیگری می‌سپاری امروز خودت انجام بده.
-fa.alt: مردی سبزپوش از بالای تپه دستش را دراز کرده است و پایین، مردان هیزم می‌برند و بار خر می‌کنند
+fa.alt: مردی سبزپوش از بالای تپه‌ای کنار رود، که مردی در آن شناور است، دستش را دراز کرده و پایین، مردان هیزم می‌برند و بار خر می‌کنند
 Hatim Tai was famous everywhere for his generosity. Someone asked him: “Have you ever seen or heard of a person in this world with a nobler spirit than yours?”
 “Yes,” said Hatim. “One day I had forty camels killed for a feast for the Arab chiefs. Then I had something to do at the edge of the desert, and there I saw a man who had gathered a bundle of thorn wood.”
 “I asked him: ‘Why do you not go to Hatim’s feast? Everybody is sitting at his table.’”
@@ -3056,12 +3056,12 @@ en.blurb: Who ever admits that he is ignorant? A wise man knows one kind of pers
 en.verse: “Speech has a beginning, wise friend, and an end. Do not push your speech into the middle of another’s. The person of judgement, manners and good sense does not speak until he finds silence.”
 en.advice: Whoever breaks into another person’s speech shows his own ignorance. Wait until the other has finished.
 en.today: In one conversation, let the other person finish and count to two before you answer.
-en.alt: In a circle of men a young man leans forward and talks while an old man has not yet finished speaking
+en.alt: Wise men sit together in a circle and talk
 fa.title: اقرار به نادانی
 fa.blurb: چه کسی به نادانی خودش اقرار می‌کند؟ حکیمی یک نفر را می‌شناسد.
 fa.advice: کسی که میان سخن دیگری می‌پرد نادانی خودش را نشان می‌دهد. صبر کن تا حرفش تمام شود.
 fa.today: امروز در یک گفت‌وگو بگذار طرف مقابل حرفش را تمام کند، بعد تا دو بشمار و پاسخ بده.
-fa.alt: در حلقه‌ای از مردان، جوانی خود را جلو انداخته و حرف می‌زند، در حالی که پیرمرد هنوز سخنش را تمام نکرده است
+fa.alt: مردان دانا گرد هم نشسته‌اند و سخن می‌گویند
 scene: Men in coloured robes sit in a circle on a carpet under a plane tree. An old man is still speaking with one hand open, while a young man leans forward and talks at the same time, and a sage beside them lays a finger on his lips.
 Saadi heard a wise man say: “Nobody has ever confessed his own ignorance, except one.”
 “It is the person who begins to talk while another is still speaking and has not come to the end.”
@@ -3332,12 +3332,12 @@ en.blurb: “Where have you been?” a man asks a friend he has not seen for age
 en.verse: “A beloved who is seen only once in a long while: is that not better, after all, than one who is seen until one has had enough?”
 en.advice: It is better to be longed for than to be tiresome. Longing keeps love fresh, but jealousy can kill it.
 en.today: End one visit or phone call today a little early, while both of you would still like to go on.
-en.alt: Two friends meet at a garden gate, one holding the hem of the other’s robe so that he cannot leave again
+en.alt: Two friends meet in a flowering garden, and one takes hold of the other’s robe
 fa.title: مشتاقی بهتر از ملولی
 fa.blurb: مردی از دوستی که مدت‌ها ندیده می‌پرسد کجا بوده است و پاسخی زیرکانه می‌شنود.
 fa.advice: بهتر است دلتنگ آدم باشند تا از او خسته شوند. دوری عشق را تازه نگه می‌دارد، ولی غیرت می‌تواند آدم را بکشد.
 fa.today: امروز یک دیدار یا گفت‌وگوی تلفنی را کمی زودتر تمام کن، وقتی هر دو هنوز دلتان می‌خواهد ادامه بدهید.
-fa.alt: دو دوست کنار در باغی به هم رسیده‌اند و یکی دامن دیگری را گرفته است تا باز نرود
+fa.alt: دو دوست در باغی پرگل به هم رسیده‌اند و یکی دامن دیگری را گرفته است
 scene: At the gate of a flowering garden two grown men meet, one in a crimson robe holding the hem of the other’s blue travelling coat. In the garden behind them a candle burns on a low table and moths circle around it.
 A man met a friend whom he had not seen for a long time. “Where are you?” he said. “I have been longing for you.”
 “Longing is better than being tired of me,” said the friend.
@@ -3358,12 +3358,12 @@ en.blurb: A friend comes home after a long absence and complains that Saadi neve
 en.verse: “I am jealous that anyone should look at you until he has had enough. Then I say to myself: no, for nobody will ever have enough.”
 en.advice: Someone who loves you may be silent for strange reasons. Ask why before you decide that you were forgotten.
 en.today: Write to a friend from whom you have not heard for a long time, without a word of blame.
-en.alt: Saadi and a friend back from a journey sit close together under a flowering almond tree
+en.alt: Saadi and a friend sit close together on a carpet at night under blossoming trees
 fa.title: دو مغز بادام در یک پوست
 fa.blurb: دوستی پس از دوری دراز بازمی‌گردد و گله می‌کند که چرا سعدی قاصدی نفرستاده است.
 fa.advice: کسی که دوستت دارد شاید به دلیلی عجیب خاموش مانده باشد. پیش از آن که گمان کنی فراموشت کرده‌اند، دلیلش را بپرس.
 fa.today: به دوستی که مدت‌هاست خبری از او نداری پیامی بفرست، بی هیچ گله‌ای.
-fa.alt: سعدی و دوستی که از سفر برگشته زیر درخت بادامی پرشکوفه نزدیک هم نشسته‌اند
+fa.alt: سعدی و دوستی شبانه زیر درختان پرشکوفه روی فرش کنار هم نشسته‌اند
 scene: Under a blossoming almond tree Saadi and a friend of his own age sit knee to knee on a small carpet, the friend still in dusty riding boots with his bag beside him. The friend raises a finger in reproach, and Saadi holds a hand to his heart.
 In earlier days Saadi and a friend were always together, like two almond kernels in one skin. Then suddenly they had to part.
 After some time the friend came back and began to scold him: “In all this time you did not send me one messenger!”
@@ -3615,12 +3615,12 @@ en.blurb: A rich old man tells how he prayed for a son under a holy tree, and th
 en.verse: “Years pass over you, and you do not go once to your father’s grave. What good have you done for your father, that you expect the same from your son?”
 en.advice: Do not expect more from your children than you gave to your own parents. They learn from what they see you do.
 en.today: Do something today in memory of a parent or grandparent, such as visiting a grave or telling a story about them.
-en.alt: An old man points proudly to a great tree in the valley, while behind him his son whispers to two friends
+en.alt: A bent old man and a young man stand under a huge old plane tree
 fa.title: درختی که پسر بخشید
 fa.blurb: پیری توانگر از دعاهایش زیر درختی مقدس می‌گوید و پسرش زیر لب چیزی به دوستانش می‌گوید.
 fa.advice: از فرزندت بیش از آن که خودت به پدر و مادرت داده‌ای چشم نداشته باش. فرزندان از رفتار ما یاد می‌گیرند.
 fa.today: امروز به یاد پدر، مادر یا یکی از پدربزرگ‌ها و مادربزرگ‌ها کاری بکن؛ به مزارش برو یا خاطره‌ای از او بگو.
-fa.alt: پیرمردی با سربلندی درخت بزرگی را در دره نشان می‌دهد و پشت سرش پسرش در گوش دو دوست چیزی می‌گوید
+fa.alt: پیرمردی خمیده و جوانی زیر چناری بسیار بزرگ ایستاده‌اند
 scene: On the terrace of a rich house at evening a white-bearded old man in a fur-edged robe points proudly to a huge old tree in the valley, hung with strips of cloth, while Saadi listens beside him. Behind a pillar the finely dressed son whispers to two friends behind his hand.
 In Diyarbakir Saadi was the guest of an old man who had great wealth and a handsome son.
 One night the old man told him: “In all my life I have had no child but this one. There is a tree in this valley, a holy place, where people go to ask for what they need. Through many long nights I wept before God at the foot of that tree, until he gave me this son.”
