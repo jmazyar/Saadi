@@ -93,8 +93,8 @@ const LATER = [
   "preacher-teeth", "twisted-neck", "bound-thief", "rawhide-coat", "slap-and-shirt", "no-donkey", "jurist-and-drunkard",
   "somnath-rope", "hazelnut-mouth", "feet-in-clay", "fayd-camel-driver", "shroud-speech", "jamshid-silkworm", "enemy-gravestone",
   "veil-and-dust", "ring-for-date", "king-friend-lost", "cheat-curses-devil", "festival-crowd", "mordad-harvest", "sweat-of-shame",
-  "abyssinia-chains", "kaaba-circled-her", "barsisa-hermit", "orphans-gold", "shibli-chess", "nushirvan-dream", "honest-before-alexander",
-  "fear-today", "one-dinar", "stiff-neck-king", "abaqa-khan",
+  "abyssinia-chains", "damghan-beating", "kaaba-circled-her", "barsisa-hermit", "orphans-gold", "shibli-chess", "nushirvan-dream",
+  "honest-before-alexander", "fear-today", "one-dinar", "stiff-neck-king", "abaqa-khan",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));

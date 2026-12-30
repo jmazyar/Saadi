@@ -1832,12 +1832,12 @@ en.blurb: A hermit who lives on leaves is asked to stay in the royal garden for 
 en.verse: “Whoever there is, scholar or master or pupil, or speaker of pure breath, when he comes down to the low world, he is stuck like the foot of a fly in honey.”
 en.advice: Comfort catches even wise people, slowly and sweetly. If you want to honour a hermit, do not make him rich.
 en.today: Name one comfort that you once did without and now cannot give up. Leave it for a day.
-en.alt: A plump hermit in silk leans on a brocade cushion among roses, a servant waves a peacock fan and the king and his vizier sit before him
+en.alt: On an old page a hermit in an orange robe leans on a cushion under a blue dome, a servant waves a fan above him and the king and courtiers stand by a pool
 fa.title: زاهد در باغ شاه
 fa.blurb: از زاهدی که برگ درختان می‌خورد می‌خواهند فقط چند روز در باغ شاه بماند.
 fa.advice: آسایش خردمندان را هم آرام و شیرین به دام می‌اندازد. اگر زاهدی را گرامی می‌داری، توانگرش نکن.
 fa.today: آسایشی را نام ببر که روزی بی آن هم خوش بودی و حالا از آن دل نمی‌کنی. یک روز رهایش کن.
-fa.alt: زاهدی فربه با جامهٔ ابریشمی میان گل‌ها بر بالش زربفت تکیه زده، خدمتکاری بادبزن پر طاووس می‌گرداند و شاه و وزیر روبه‌رویش نشسته‌اند
+fa.alt: در برگی کهن زاهدی با جامهٔ نارنجی زیر گنبدی آبی بر بالش تکیه زده، خدمتکاری بالای سرش بادبزن می‌گرداند و شاه و درباریان کنار حوض ایستاده‌اند
 scene: In a garden pavilion surrounded by red roses and hyacinths a stout, rosy hermit in silk leans on a brocade cushion with a dish of fruit before him. A grown servant waves a peacock-feather fan above him, and the king and his thoughtful vizier sit facing him.
 A hermit lived in the forest and ate the leaves of the trees. A king came to visit him. “If you agree,” he said, “I shall prepare a place for you in the city. There you can worship in more peace, and others can learn from your words and follow your example.” The hermit did not like this and turned his face away.
 “To please the king,” said one of the viziers, “you could come for a few days and see what the place is like. If the company of strangers clouds your precious time, you are still free to leave.”
@@ -4244,12 +4244,12 @@ en.blurb: A man dressed as a dervish abuses the rich, Saadi defends them, and it
 en.verse: “Poor man, do not complain of how the world turns, for you will be unlucky indeed if you die like this. Rich man, your heart and your hand have what they want. Eat and give, and you have won this world and the next.”
 en.advice: There are thankful and thankless people among the rich, and patient and bitter ones among the poor. The best of the rich cares about the poor, and the best of the poor does not look to the rich.
 en.today: Take an opinion you hold about a whole group of people, and find one person who does not fit it.
-en.alt: Saadi and a dervish hold each other by the collar before a judge deep in thought, and people laugh behind them
+en.alt: On an old page Saadi and a dervish hold on to each other in a courtyard, a turban lies on the ground and the people watch with a finger at their lips
 fa.title: جدال سعدی با مدعی
 fa.blurb: مردی در جامهٔ درویشان از توانگران بد می‌گوید، سعدی از آنان دفاع می‌کند و کار به گریبان‌گیری و قاضی می‌کشد.
 fa.advice: میان توانگران هم سپاسگزار هست و هم ناسپاس، و میان درویشان هم شکیبا هست و هم ناشکیبا. بهترین توانگر غم درویش را می‌خورد و بهترین درویش چشم به توانگر ندارد.
 fa.today: نظری را که دربارهٔ یک گروه از مردم داری در نظر بگیر و یک نفر را پیدا کن که با آن جور درنیاید.
-fa.alt: سعدی و درویشی پیش قاضیِ در فکر فرورفته گریبان هم را گرفته‌اند و مردم پشت سرشان می‌خندند
+fa.alt: در برگی کهن سعدی و درویشی در حیاطی با هم گلاویز شده‌اند، دستاری بر زمین افتاده و مردم انگشت به دهان نگاه می‌کنند
 scene: Before a judge in a great white turban, who sits with his chin sunk on his chest in thought, Saadi and a man in a patched dervish cloak hold each other by collar and beard. A laughing crowd presses in at the door.
 In a gathering Saadi saw a man who had the look of a dervish but not the ways of one. He was abusing the rich. “The poor man’s hands are tied,” he said, “and the rich man’s will to do good has a broken leg. The generous have no money, and the wealthy have no generosity.”
 This hurt Saadi, for he had lived on the kindness of great people. “My friend,” he said, “the rich are the income of the poor and the refuge of travellers. They feed widows, old people and neighbours. And who can pray in peace on an empty stomach? One man stands at his evening prayer, while another sits and waits for his evening meal. Hunger leads people to steal, and want fills the prisons.”

@@ -4068,12 +4068,12 @@ en.blurb: The lord of Damghan has a man beaten, and at night a pious man comes b
 en.verse: “If he had carried his burning heart to the governor by night, his sin would not have taken away his honour by day. Nobody ever came to this door to ask for pardon whose sin was not washed away by the flood of his remorse.”
 en.advice: Say in time that you are sorry. If you ask for forgiveness by night, you need not be ashamed by day.
 en.today: Before you go to sleep, think over the day and ask pardon for one thing in it.
-en.alt: At night a man lies awake in pain on a mat, and a pious man with a lamp stops at his open door
+en.alt: On an old page a lord sits on his carpet while a servant beats a man in the courtyard, and an old man in a cloak leans on his stick and raises his hand to stop it
 fa.title: کتک‌خوردهٔ دامغان
 fa.blurb: مهتر دامغان کسی را با چوگان می‌زند و شب پارسایی ناله‌اش را می‌شنود.
 fa.advice: به‌موقع بگو که پشیمانی. اگر شب آمرزش بخواهی، روز شرمنده نمی‌شوی.
 fa.today: امشب پیش از خواب روزت را مرور کن و برای یک چیز آن پوزش بخواه.
-fa.alt: شب است و مردی از درد بر حصیری بیدار افتاده و پارسایی چراغ به دست جلوی در بازش ایستاده است
+fa.alt: در برگی کهن بزرگی بر فرش نشسته و گماشته‌اش مردی را در حیاط می‌زند و پیری خرقه‌پوش عصا به دست، دستش را بلند کرده تا جلویش را بگیرد
 scene: In a poor house at night a man lies awake on a straw mat, holding his aching back. At the open door, under a sky full of stars, a pious man in white stands with a small oil lamp and looks in with a grave face.
 The lord of Damghan beat a man with a polo stick until he boomed like a drum. That night the man could not sleep for pain and restlessness.
 A pious man came past and said: “If he had carried his burning heart to the governor by night, his sin would not have taken away his honour by day.”

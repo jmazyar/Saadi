@@ -1,0 +1,20 @@
+{
+ "page": "damghan-beating-page.webp",
+ "crop": [
+  0,
+  0,
+  2400,
+  1725
+ ],
+ "panel": null,
+ "fresh": 0.3,
+ "border": "rose",
+ "whole": true,
+ "credit": {
+  "title": "A prisoner being chastised before a nobleman, a mullah or Sufi attempting to prevent the ordeal",
+  "date": "c. 1880",
+  "place": "Iran; private collection",
+  "licence": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:A_prisoner_being_chastised_before_a_nobleman,_a_mullah_or_sufi_attempting_to_prevent_the_ordeal,_Qajar_Persia,_circa_1880.jpg"
+ }
+}

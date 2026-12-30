@@ -1,13 +1,20 @@
 {
- "page": "hermit-in-honey-painted.webp",
- "painted": true,
+ "page": "hermit-in-honey-page.webp",
  "crop": [
   0,
   0,
-  1024,
-  1536
+  2400,
+  3847
  ],
- "panel": "tr",
- "fresh": 0,
- "border": "medallions"
+ "panel": null,
+ "fresh": 0.3,
+ "border": "medallions",
+ "whole": true,
+ "credit": {
+  "title": "A supposedly pious man, from the Collected Works of Saadi",
+  "date": "16th century",
+  "place": "The Walters Art Museum, Baltimore, W.618, folio 49b",
+  "licence": "CC0",
+  "url": "https://www.thedigitalwalters.org/Data/WaltersManuscripts/html/W618/description.html"
+ }
 }
