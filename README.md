@@ -100,12 +100,12 @@ After the first visit the app also opens without internet, with all stories, the
 - **English, Gulistan:** the translation by Edward Rehatsek, 1888, with the text from the [Internet Classics Archive](https://classics.mit.edu/Sadi/gulistan.html).
 - **English, Bustan:** the translation by A. Hart Edwards, 1911, from [Project Gutenberg](https://www.gutenberg.org/ebooks/60471). He translated a selection and made some tales shorter.
 - **Missing parts:** 120 of the 510 parts of the two books have no English here, nearly all of them in the Bustan. Two tales of the Gulistan are in the English translation only. The app says so where it happens.
-- **Simple stories and advice:** written for this app from Saadi's text, with the help of AI. The English verses in them are new translations. Corrections are welcome.
+- **Simple stories and advice:** written for this app from Saadi's text, with the help of AI. The English verses in them are new translations.
 - **Dictionary:** the Persian dictionary of Mohammad Moein, from a [data set](https://huggingface.co/datasets/Maani/MoeinPersi-Fa) that its publisher marks as CC0. Small words, old forms and names that it lacks were added for this app.
 - **Pictures:** many stories have a page from an old manuscript in the public domain, by way of [Wikimedia Commons](https://commons.wikimedia.org/), cropped and cleaned. The other pictures, the borders and the icon were painted with AI in the manner of Persian miniatures. The app names the source under each picture and [lists them all](https://jmazyar.github.io/Saadi/#/pictures).
 - **Fonts:** Alegreya, Alegreya Sans, Noto Nastaliq Urdu and Vazirmatn, under the [SIL Open Font License](web/fonts/OFL.txt).
 
-Found a mistake in a text or its translation? Please [open an issue](https://github.com/jmazyar/Saadi/issues). A sister app tells the stories of the [Shahnameh](https://github.com/jmazyar/Shahnameh).
+A sister app tells the stories of the [Shahnameh](https://github.com/jmazyar/Shahnameh).
 
 ## Support
 
