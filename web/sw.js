@@ -88,9 +88,12 @@ const LATER = [
   "felt-coat-ardabil", "vine-leaf-supper", "donkey-skull-scarecrow", "dinar-in-the-dust", "father-stick-judge", "bakhtiyar-next-door", "rouge-of-kish",
   "silk-weaver-phoenix", "camel-foal", "noon-fast-secret", "ladder-to-hell", "ivory-comb-insult", "khwarazm-wrong-qibla", "fever-and-sugar",
   "basra-date-palm", "two-dinars-spent", "sugarcane-on-credit", "robe-from-khotan", "bread-onions-feast", "first-teeth-worry", "house-tall-as-himself",
-  "crown-for-a-recluse", "mosque-wall-of-egypt", "bud-and-torn-shirt", "azud-last-nightingale", "tambourine-and-harp", "nizamiyya-envy", "sistan-grocer",
-  "enemy-message", "shroud-speech", "king-friend-lost", "festival-crowd", "kaaba-circled-her", "orphans-gold", "shibli-chess",
-  "fear-today",
+  "crown-for-a-recluse", "mosque-wall-of-egypt", "bud-and-torn-shirt", "azud-last-nightingale", "tambourine-and-harp", "flying-sandals", "drunk-on-shoulders",
+  "nizamiyya-envy", "hajjaj-account", "first-fast", "frankish-war", "sistan-grocer", "enemy-message", "vizier-loans",
+  "preacher-teeth", "twisted-neck", "bound-thief", "rawhide-coat", "slap-and-shirt", "no-donkey", "jurist-and-drunkard",
+  "somnath-rope", "hazelnut-mouth", "feet-in-clay", "fayd-camel-driver", "shroud-speech", "jamshid-silkworm", "enemy-gravestone",
+  "veil-and-dust", "ring-for-date", "king-friend-lost", "cheat-curses-devil", "festival-crowd", "mordad-harvest", "sweat-of-shame",
+  "abyssinia-chains", "kaaba-circled-her", "orphans-gold", "shibli-chess", "fear-today",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`), ...["medallions", "green", "grey", "lapis", "rose", "plain"].map((n) => `img/leaf-${n}.avif`));
 FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...[1, 2, 3, 4].map((i) => `data/book/o${i}.json`));

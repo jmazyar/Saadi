@@ -3998,7 +3998,7 @@ fa.blurb: مردی همهٔ خرمنش را گرد آورده و آسوده اس
 fa.advice: زندگی خوب آهسته گرد می‌آید و زود می‌سوزد. پیش از رسیدن کیفر، درِ بخشش را بزن.
 fa.today: از یک چیز که سال‌ها برایش زحمت کشیده‌ای، مثل تندرستی یا دوستی یا نام نیک، مراقبت کن.
 fa.alt: مردی ژنده‌پوش کنار توده‌ای سیاه که دود می‌کند در کشتزار خوشه‌های تک‌تک را برمی‌چیند و پدری او را به پسرش نشان می‌دهد
-scene: In a harvested yellow field a ragged man bends to pick up single ears of corn beside a blackened, still smoking heap of grain. At the edge of the field a well-dressed father points him out to his young son.
+scene: In a harvested yellow field a ragged man bends to pick up single ears of wheat beside a blackened, still smoking heap of grain. At the edge of the field a well-dressed father points him out to his young son.
 In the hot month of Mordad a man heaped up his grain. Now he need not worry about the winter.
 One night he got drunk and lit a fire. The luckless fool burned down his whole harvest. The next day he sat down to pick up stray ears of corn, for he did not have one grain left.
 When people saw the poor man so lost, one of them said to the boy he was bringing up: “If you do not want to end like him, do not burn your own harvest in madness.”

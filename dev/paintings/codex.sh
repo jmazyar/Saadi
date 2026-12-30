@@ -24,7 +24,7 @@ done
 around=("spring, pink almond blossom, deep lapis-blue sky" "summer, dark green plane trees, golden sky" "autumn, orange and yellow leaves, pale turquoise sky" "early morning, cypresses and red poppies, rose and gold sky" "bare violet hills, a few green willows, light blue sky" "evening, pomegranate trees, warm orange sky" "summer, white jasmine and tall cypresses, lapis-blue sky" "sand-coloured hills, small shrubs, bright gold sky")
 season="Around it, unless the scene says otherwise: ${around[$(($(printf %s "$name" | cksum | cut -d' ' -f1) % ${#around[@]}))]}."
 shape=${SHAPE:-A tall upright picture, portrait format 2:3, 1024 × 1536 pixels.}
-{ echo "Call your built-in image_gen tool directly, once, in the highest quality. Its prompt is the whole text between the two lines of ====, word for word, with its first sentence about the shape. Read no skill and no file, run no command, copy nothing. When the picture is there, answer only: done."
+{ echo "Call your built-in image_gen tool directly, once, in the highest quality. Its prompt is the whole text between the two lines of ====, word for word, with its first sentence about the shape. Wait for it in the same call (up to 300 seconds) and do not return or show the picture, only text('ok'): it is saved by itself. Read no skill and no file, run no command, copy nothing. Then answer only: done."
   echo "===="; echo "$shape $scene $season"; cat "$here/codex-manner.txt"; echo "===="; } > "$work/prompt.txt"
 cd "$work"
 # A small model is enough: it only hands the text to the painter. That halves what a picture takes of the allowance.
