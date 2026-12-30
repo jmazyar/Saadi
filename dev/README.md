@@ -23,7 +23,7 @@ More checks, for when they are useful: `npm run accessibility` looks for hindran
 
 ## Publish it
 
-Run the **Publish** workflow from the Actions tab. It runs the tests first. If a test fails, the site stays as it is. Before the first run, set **Settings → Pages → Source** to **GitHub Actions**.
+Run the **Publish** workflow from the Actions tab. It runs the tests first. If a test fails, the site stays as it is. At the end it deletes the earlier deployments from the list on GitHub. Before the first run, set **Settings → Pages → Source** to **GitHub Actions**.
 
 The workflow also runs `node dev/story-pages.mjs web`: a plain page for every story in both languages, one for every part of the books (Persian with the old English translation), lists of them and `sitemap.xml`, for search engines. These pages are not kept in the repository.
 

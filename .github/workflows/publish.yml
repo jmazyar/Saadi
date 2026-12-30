@@ -102,6 +102,28 @@ jobs:
         id: pages
         uses: actions/deploy-pages@v5
 
+  # Deletes the earlier deployments from the list on GitHub; the newest one, the site that is online, stays.
+  # A failure here does not affect the site.
+  earlier-deployments:
+    needs: deploy
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    permissions:
+      deployments: write
+    steps:
+      - name: Delete the earlier deployments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LIST="repos/$GITHUB_REPOSITORY/deployments"
+          gh api --paginate "$LIST?environment=github-pages&per_page=100" --jq '.[].id' | sort -rn | tail -n +2 > earlier.txt
+          while read -r ID; do
+            # GitHub deletes only deployments that are inactive.
+            gh api --silent -X POST "$LIST/$ID/statuses" -f state=inactive < /dev/null
+            gh api --silent -X DELETE "$LIST/$ID" < /dev/null
+          done < earlier.txt
+          echo "$(wc -l < earlier.txt) deleted."
+
   # Commits the new README screenshots. A failure here does not affect the site.
   screenshots:
     needs: [take-screenshots, deploy]
