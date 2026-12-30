@@ -4,6 +4,7 @@
 
 src/chapters.txt   the titles of the chapters
 src/bustan.txt     the English title of every poem of the Bustan, and which parts of the translation belong to it
+src/works.txt      the titles of the poems and of the other prose, which stand only in Persian
 src/other.txt      the tales from Saadi's other works, and where they stand
 src/stories/*.txt  the stories in simple words, with their advice, in English and Persian
 """
@@ -33,11 +34,13 @@ def persian(poem):
     """A poem or story as blocks: a paragraph of prose is a string, a couplet is [half, half]."""
     out, half = [], None
     for v in poem["verses"]:
-        text = re.sub(r"\s+", " ", letters(v["text"]).replace("\u00a0", " ").replace("ك", "ک").replace("ي", "ی")).strip()
+        text = re.sub(r"\s+", " ", letters(v["text"]).replace("\u00a0", " ").replace("ك", "ک").replace("ي", "ی").replace("\u06d5", "ه").replace(",", "،").replace("_", "").replace("\u200d", "")).strip()
         if v["versePosition"] == -1:
             if text:
                 out.append(text)
-        elif v["versePosition"] == 0:
+        elif text == "*":  # a line between two parts
+            continue
+        elif v["versePosition"] in (0, 2):  # 2 and 3: the two halves of a couplet that stand under each other
             half = text
         else:
             out.append([half, text])
@@ -158,9 +161,16 @@ def books():
             others[line[3:]] = now = []
         elif line and line[0] != "#":
             now.append([x.strip() for x in line.split("|")])
+    works = {}
+    for line in (SRC / "works.txt").read_text().splitlines():
+        parts = [x.strip() for x in line.lstrip("# ").split("|")]
+        if line.startswith("## "):
+            works[parts[0]] = now = {"name": parts[1:]}
+        elif line and line[0] != "#":
+            now[int(parts[0])] = parts[1:]
     for cid, en, fa in titles:
         n = int(cid[1:])
-        poems = [] if cid[0] == "o" else ganjoor["gulistan" if cid[0] == "g" else "bustan"][n]["poems"]
+        poems = [] if cid[0] in "od" else ganjoor["gulistan" if cid[0] == "g" else "bustan"][n]["poems"]
         sections = []
         def add(sid, fa_title, en_title, fa_blocks, en_blocks):
             s = {"id": sid, "fa": fa_title, "en": en_title, "persian": fa_blocks, "english": en_blocks}
@@ -168,7 +178,14 @@ def books():
             if found:
                 s["notes"] = {str(x): notes[x] for x in found}
             sections.append(s)
-        if cid[0] == "o":
+        if cid in works:
+            alone = works[cid]
+            for i, poem in enumerate(ganjoor["works"][cid], 1):
+                name = [f"{alone['name'][0]} {str(i).translate(DIGITS)}", f"{alone['name'][1]} {i}"]
+                own = [f"{a}: {b[2:]}" if b.startswith("+ ") else b for a, b in zip(name, alone.get(i, name))]
+                add(f"{cid}-{i}", *own, persian(poem), [])
+            assert max((k for k in alone if k != "name"), default=0) <= len(sections), cid
+        elif cid[0] == "o":
             for i, (number, which, fa_title, en_title) in enumerate(others[cid], 1):
                 verses = ganjoor["other"][number]["verses"]
                 chosen = [v for part in which.split() for a, _, b in [part.partition("-")] for v in verses[int(a):int(b or a) + 1]]
@@ -199,7 +216,7 @@ def books():
                         used.add((n, f"S{part}"))
                         add(f"{cid}-e{part}", "حکایت دیگر", "Another story", [], english[(n, f"S{part}")])
         (DATA / "book" / f"{cid}.json").write_text(json.dumps({"id": cid, "sections": sections}, ensure_ascii=False, separators=(",", ":")))
-        index.append({"id": cid, "en": en, "fa": fa, "sections": [[s["id"], s["fa"], s["en"], short(s["persian"]), short(s["english"])] for s in sections]})
+        index.append({"id": cid, "en": en, "fa": fa, "sections": [[s["id"], s["fa"], s["en"], short(s["persian"]), short(s["english"])] for s in sections]} | ({"alone": True} if cid in works else {"taken": True} if cid[0] == "o" else {}))
     missing = [k for k in [*english, *bustan] if k not in used]
     assert not missing, f"parts of the translations without a place: {missing}"
     return index

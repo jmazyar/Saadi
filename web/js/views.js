@@ -4,7 +4,7 @@ import { esc, num } from "./html.js";
 
 const REPO = "https://github.com/jmazyar/Saadi";
 /** The books by the names of their pages; the first letter begins the names of their chapters. */
-export const BOOKS = ["gulistan", "bustan", "other"];
+export const BOOKS = ["gulistan", "bustan", "divan", "other"];
 const band = '<div class="band" aria-hidden="true"></div>';
 
 export function header({ lang, page }) {
@@ -90,10 +90,10 @@ const onPage = (list, at) => list.slice((at - 1) * PER_PAGE, at * PER_PAGE);
 export function stories({ index, lang, only, at }) {
   const t = WORDS[lang];
   const list = index.stories.filter((s) => !only || s.theme === only || s.section.chapter.id === only || s.place[0] === only[0] && BOOKS.includes(only));
-  if (at < 1 || at > pagesOf(list)) return null;
+  if (!list.length || at < 1 || at > pagesOf(list)) return null;
   const here = onPage(list, at);
   const chapters = index.chapters.filter((c) => here.some((s) => s.section.chapter === c));
-  return `<section class="paper full"><h1>${t.stories}</h1>${filter("stories", only, [["", t.all], ...BOOKS.map((page) => [page, t[page]]), ...index.themes.map((id) => [id, t.themes[id]])])}
+  return `<section class="paper full"><h1>${t.stories}</h1>${filter("stories", only, [["", t.all], ...BOOKS.filter((page) => index.stories.some((s) => s.place[0] === page[0])).map((page) => [page, t[page]]), ...index.themes.map((id) => [id, t.themes[id]])])}
 ${chapters.map((c) => `<h2 class="of-chapter"><small>${t.books[c.id[0]][0]}</small> ${chapterName(c, lang)}</h2><div class="cards small">${here.filter((s) => s.section.chapter === c).map((s) => storyCard(s, index, lang)).join("")}</div>`).join("")}${pager(list, at, only ? `stories/${only}` : "stories", lang)}</section>`;
 }
 
@@ -110,7 +110,7 @@ ${index.themes.filter((id) => !only || id === only).map((id) => `<section class=
 }
 
 /** The title of a section in lists: what it tells, or its first words where it has only a number. */
-const listed = (s, lang) => (s.id[0] === "g" || lang === "fa" ? `${esc(s.title)}<small dir="auto">${esc(s.start[lang] || s.start.fa)}</small>` : esc(s.title));
+const listed = (s, lang) => (s.id[0] === "g" || lang === "fa" || s.chapter.alone ? `${esc(s.title)}<small dir="auto">${esc(s.start[lang] || s.start.fa)}</small>` : esc(s.title));
 const chapterName = (c, lang) => (c.id.slice(1) === "0" ? "" : `${num(Number(c.id.slice(1)), lang)}. `) + esc(c.title);
 
 export function book({ index, lang, id }) {
@@ -119,7 +119,7 @@ export function book({ index, lang, id }) {
 ${index.books[id].map((c) => {
     const mine = index.stories.filter((s) => s.section.chapter === c);
     return `<div class="chapter" id="chapter-${c.id}"><div><h2><a href="#/read/${c.sections[0].id}">${chapterName(c, lang)}</a></h2>
-<details><summary>${num(c.sections.length, lang)} ${t.parts(c.sections.length)}</summary><ol class="parts">${c.sections.map((s) => `<li><a href="#/read/${s.id}">${listed(s, lang)}</a>${lang === "en" && !s.start.en ? ` <i>${t.onlyPersian}</i>` : ""}</li>`).join("")}</ol></details></div>
+<details><summary>${num(c.sections.length, lang)} ${t.parts(c.sections.length)}${lang === "en" && c.alone ? ` <i>${t.onlyPersian}</i>` : ""}</summary><ol class="parts">${c.sections.map((s) => `<li><a href="#/read/${s.id}">${listed(s, lang)}</a>${lang === "en" && !s.start.en && !c.alone ? ` <i>${t.onlyPersian}</i>` : ""}</li>`).join("")}</ol></details></div>
 <div class="chapter-stories">${some(mine).map((s) => `<a class="mini" href="#/story/${s.id}">${small(s, 60, 84)}<span><strong>${esc(s.title)}</strong><span>${esc(s.blurb)}</span></span></a>`).join("")}${mine.length > SOME ? `<a class="button red-line" href="#/stories/${c.id}">${t.chapterStories} (${num(mine.length, lang)})</a>` : ""}</div></div>`;
   }).join("")}<p class="source">${t.translation[id]} ${t.oldText}</p></section>`;
 }
@@ -224,13 +224,14 @@ export function section({ index, at, section: s, lang, view }) {
   const c = info.chapter, id = c.id[0], page = BOOKS.find((b) => b[0] === id);
   const same = (x) => (x?.id[0] === id ? x : undefined);
   const mine = index.stories.filter((x) => x.section === info);
-  return `<div class="reader in-book" style="--ground:${{ g: "#6a2233", b: "#14504f", o: "#1c2f5a" }[id]}">
+  if (c.alone) view = "fa"; // there is no translation to choose
+  return `<div class="reader in-book" style="--ground:${{ g: "#6a2233", b: "#14504f", d: "#472450", o: "#1c2f5a" }[id]}">
 <aside><h2><a href="#/${page}">${t.books[id][0]}</a></h2><h3>${chapterName(c, lang)}</h3><ol>${c.sections.map((x) => `<li><a href="#/read/${x.id}"${x === info ? ' aria-current="page"' : ""}>${listed(x, lang)}</a></li>`).join("")}</ol></aside>
-<article><div class="tools">${viewSwitch(lang, view)}<a class="only-small" href="#/${page}">${t.chapters}</a></div>
-<p class="where">${t.books[id][0]}${t.comma} ${chapterName(c, lang)}</p>${heading(s, view, lang)}
+<article><div class="tools">${c.alone ? "" : viewSwitch(lang, view)}<a class="only-small" href="#/${page}">${t.chapters}</a></div>
+<p class="where">${t.books[id][0]}${t.comma} ${chapterName(c, lang)}</p>${heading(s, c.alone && lang === "en" ? "both" : view, lang)}
 ${mine.map((x) => `<a class="belongs" href="#/story/${x.id}">${small(x, 60, 84)}<span>${t.partOf}<strong>${esc(x.title)}</strong></span></a>`).join("")}
 ${wordHint(lang, view)}${text(s, { lang, view })}
-${view === "fa" ? "" : `<p class="source">${t.translation[id]}</p>`}
+${c.alone ? (lang === "en" ? `<p class="source">${t.alone}</p>` : "") : view === "fa" ? "" : `<p class="source">${t.translation[id]}</p>`}
 ${turn({ before: same(index.sections[at - 1]), after: same(index.sections[at + 1]), prev: t.prev, next: t.next, href: (x) => `#/read/${x.id}`, list: c.sections, now: info, name: `${t.books[id][0]}${t.comma} ${chapterName(c, lang)}`, lang })}<p class="swipe-hint">${t.swipe}</p>
 </article></div>`;
 }
@@ -246,7 +247,7 @@ export function search({ lang, query }) {
 export const titleResults = (items, lang) => `<h2>${WORDS[lang].titles}</h2><ul class="found">${items.map((i) => `<li><a href="${i.href}">${esc(i.title)}</a></li>`).join("")}</ul>`;
 
 export function textResults(items, lang) {
-  return `<h2>${WORDS[lang].texts}</h2><ul class="found">${items.map((r) => `<li><a href="#/read/${r.section.id}/${r.block}"><small>${WORDS[lang].books[r.section.id[0]][0]}${WORDS[lang].comma} ${esc(r.title)}</small><span class="hit-${r.lang}" lang="${r.lang}" dir="${r.lang === "fa" ? "rtl" : "ltr"}">${esc(r.text)}</span></a></li>`).join("")}</ul>`;
+  return `<h2>${WORDS[lang].texts}</h2><ul class="found">${items.map((r) => `<li><a href="#/read/${r.section.id}/${r.block}"><small>${esc(r.book ?? WORDS[lang].books[r.section.id[0]][0])}${WORDS[lang].comma} ${esc(r.title)}</small><span class="hit-${r.lang}" lang="${r.lang}" dir="${r.lang === "fa" ? "rtl" : "ltr"}">${esc(r.text)}</span></a></li>`).join("")}</ul>`;
 }
 
 /** The meaning of the word that is searched, with other words that begin like it. */

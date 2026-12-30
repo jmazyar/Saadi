@@ -148,6 +148,18 @@ test("both books list their chapters, and lead from part to part", async () => {
   await page.waitForFunction(() => document.querySelectorAll(".chapter").length === 11);
 });
 
+test("the poems stand only in Persian, are searched, and their words are explained", async () => {
+  await open("#/divan", { lang: "en" });
+  assert.equal(await page.locator(".chapter").count(), 14);
+  await page.goto(`${url}#/read/d1-2`);
+  await page.waitForSelector(".persian .couplet");
+  assert.equal(await page.locator("[data-view], .english").count(), 0, "nothing to choose");
+  assert.match(await page.locator("article > .source").innerText(), /only in Persian/);
+  assert.equal(await page.locator(".turn .numbers a").count(), 637);
+  await page.goto(`${url}#/search/${encodeURIComponent("بنشینم و صبر پیش گیرم")}`);
+  await page.waitForSelector('.found a[href^="#/read/d2-1/"]');
+});
+
 test("the app says where a translation or the Persian is missing", async () => {
   await open("#/read/g3-17", { lang: "en" });
   assert.match(await page.locator(".english .note").innerText(), /leaves this part out/);
@@ -355,7 +367,7 @@ test("in the gallery the arrow keys turn to the next picture, and the way leads 
 for (const lang of ["fa", "en"]) {
   test(`nothing is wider than a phone's screen, and every picture loads (${lang})`, async () => {
     await open("", { lang, viewport: { width: 360, height: 760 } });
-    for (const hash of ["#/", "#/stories", "#/stories/8", "#/advice", "#/pictures", "#/pictures/8", "#/pictures/boat", "#/gulistan", "#/bustan", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
+    for (const hash of ["#/", "#/stories", "#/stories/8", "#/advice", "#/pictures", "#/pictures/8", "#/pictures/boat", "#/gulistan", "#/bustan", "#/divan", "#/other", "#/read/d1-300", "#/read/d6-2", "#/read/o6-2", "#/story/boat", "#/story/raindrop/original", "#/read/g1-7", "#/read/b2-1", "#/read/g8-1", "#/search/hatim", "#/nothing"]) {
       await page.evaluate(() => { document.getElementById("main").innerHTML = ""; });
       await page.goto(url + hash);
       if (hash === "#/") await page.reload();

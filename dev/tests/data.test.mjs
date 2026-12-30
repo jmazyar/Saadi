@@ -14,9 +14,9 @@ const books = new Map(index.chapters.map((c) => [c.id, json(`data/book/${c.id}.j
 const sections = new Map([...books.values()].flatMap((c) => c.sections).map((s) => [s.id, s]));
 
 test("the books are there, and the list matches the chapters", () => {
-  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`), ["o1", "o2", "o3", "o4"]));
+  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`), [...Array(14).keys()].map((n) => `d${n + 1}`), [...Array(7).keys()].map((n) => `o${n + 1}`)));
   for (const c of index.chapters) assert.deepEqual(c.sections.map((s) => s[0]), books.get(c.id).sections.map((s) => s.id));
-  assert.equal(sections.size, 541);
+  assert.equal(sections.size, 1966);
 });
 
 test("every part has a title in both languages and a text", () => {
@@ -27,6 +27,15 @@ test("every part has a title in both languages and a text", () => {
     for (const b of s.persian) assert.ok(typeof b === "string" ? b.trim() : b.length === 2 && b.every((h) => h.trim()), `${id}: ${b}`);
     for (const n of s.english.join(" ").matchAll(/\[(\d+)\]/g)) assert.ok(s.notes?.[n[1]], `${id}: note ${n[1]} is missing`);
   }
+});
+
+test("the poems are whole, and only the works without a translation are marked so", () => {
+  assert.equal(books.get("d1").sections.length, 637);
+  assert.match(sections.get("d1-1").persian[0][0], /دفتر/);
+  for (const c of index.chapters) for (const [id] of c.sections) if (c.alone) assert.ok(sections.get(id).persian.length && !sections.get(id).english.length, id);
+  // the tales of the other works are left out of the search, because their text stands in full in another chapter
+  const full = plain(index.chapters.filter((c) => c.alone).flatMap((c) => books.get(c.id).sections.flatMap((s) => s.persian.flat())).join(" "));
+  for (const c of index.chapters.filter((x) => x.taken)) for (const s of books.get(c.id).sections) for (const line of s.persian.flat()) assert.ok(full.includes(plain(line)), `${s.id}: ${line}`);
 });
 
 test("known tales stand beside their translation", () => {

@@ -1,4 +1,4 @@
-"""Makes two files from the Moein dictionary, in Persian: web/data/dictionary.json, the meaning of the words of the two books,
+"""Makes two files from the Moein dictionary, in Persian: web/data/dictionary.json, the meaning of the words of the books,
 and web/data/moein.json, the complete dictionary for the search page.
 
 python3 dictionary.py [--missing]          (after fetch.py and export.py)
@@ -22,7 +22,7 @@ DATA = HERE / "../../web/data"
 def plain(text):
     """A word in the form it is compared in, as plain() in web/js/search.js."""
     text = re.sub("[\u0300-\u036f\u064b-\u065f\u0670\u0640\u200b-\u200f]", "", unicodedata.normalize("NFD", text))
-    text = text.translate(str.maketrans("آأإٱيىئكؤۀة", "ااااییی" + "کوهه"))
+    text = text.translate(str.maketrans("آأإٱيىئكؤۀة\u06d5", "ااااییی" + "کوههه"))
     return " ".join(re.sub(r"[^\w]+|_", " ", text).split())
 
 
@@ -301,7 +301,11 @@ def main():
     names = {plain(w) for l in (HERE / "src/names.txt").read_text().splitlines() if l and not l.startswith("#") for w in l.split("،")}
 
     words, pairs, parts = collections.Counter(), collections.Counter(), {}
-    for path in sorted((DATA / "book").glob("*.json")):
+    first = None  # the words of the stories and the two books, which src/entries.txt fits: what they mean does not depend on the poems added later
+    alone = {c["id"] for c in json.loads((DATA / "index.json").read_text())["chapters"] if c.get("alone")}
+    for path in sorted((DATA / "book").glob("*.json"), key=lambda p: (p.stem in alone, p.name)):
+        if path.stem in alone and not first:
+            first = Finder(entries, glossary, names, words.copy(), dict(parts))
         for section in json.loads(path.read_text())["sections"]:
             for block in section["persian"]:
                 for text in [block] if isinstance(block, str) else block:
@@ -328,7 +332,7 @@ def main():
                     number[key] += [n for n in keep(plain(see[1])) if n and n not in number[key]]
         return number[key]
     for word, n in words.items():
-        if (found := finder.find(word)):
+        if (found := (first if first and word in first.words else finder).find(word)):
             forms[word] = list(dict.fromkeys(i for f in found for i in keep(f)))
         if not forms.get(word):
             forms.pop(word, None)

@@ -96,7 +96,7 @@ article :is(h1, h2) { display: flex; flex-wrap: wrap; justify-content: space-bet
 .t-en { font: 700 1em/1.2 Alegreya, serif; } .t-fa { font: 700 .74em/2.1 var(--nastaliq); color: var(--red); margin-inline-start: auto; }
 article h1 { font-size: clamp(30px, 3.4vw, 42px); } article section h2 { font-size: 27px; margin-top: 34px; }
 .blurb { margin: 6px 0 12px; font-size: 19px; }
-.where { margin: 0; color: var(--red); }
+.where { margin: 0; color: var(--red); } :lang(fa) article .where { margin-bottom: 10px; }
 .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px 40px; padding: 18px 0; border-bottom: 1px solid #cdb27a; }
 .row { content-visibility: auto; contain-intrinsic-size: auto 1200px; } /* rows far away are not drawn: a long story opens at once */
 .target { background: #f8dfa0; box-shadow: 0 0 0 6px #f8dfa0; }
@@ -190,9 +190,12 @@ article section.wisdom { max-width: 44rem; } .wisdom .advice-text { font-size: 2
   #top nav a[href="#/search"] { display: flex; align-items: center; font-size: 0; }
   #top nav a[href="#/search"]::before { content: ""; width: 20px; height: 20px; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") center / contain no-repeat; }
 }
+@media (max-width: 800px) { /* the menu in a row of its own */
+  #top nav { order: 3; width: 100%; flex-wrap: nowrap; justify-content: space-between; gap: 4px 12px; font-size: clamp(14px, 4vw, 17px); overflow-x: auto; scrollbar-width: none; } #top nav a { flex: none; }
+  #top nav a[href="#/search"] { position: sticky; inset-inline-end: 0; padding-inline-start: 10px; background: inherit; } #top nav { background: inherit; } /* the search stays in sight when the row moves sideways */
+}
 @media (max-width: 600px) {
   body { font-size: 17px; }
-  #top nav { order: 3; width: 100%; justify-content: space-between; gap: 4px; font-size: clamp(13px, 4vw, 17px); }
   .pager .step { flex: 1; max-width: 170px; }
   .cards, .cards.small { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
   .gallery, .band ~ .gallery-page .gallery { grid-template-columns: 1fr 1fr; gap: 22px 14px; } .gallery-page { padding-block: 36px; }

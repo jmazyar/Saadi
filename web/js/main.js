@@ -1,7 +1,7 @@
 // main.js — starts the app: reads the address, shows the page for it, and answers clicks.
 //
 // Addresses:  #/  #/stories  #/stories/2 (its page 2)  #/stories/kindness  #/stories/kindness/2  #/story/boat  #/story/boat/original  #/advice  #/advice/justice  #/pictures  #/install  #/install/en (its window in English)
-//             #/gulistan  #/bustan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
+//             #/gulistan  #/bustan  #/divan  #/other  #/read/g1-7  #/read/g1-7/2 (its block 2)  #/read/g1-7/e1 (its English paragraph 1)  #/search/words
 import { WORDS } from "./words.js";
 import { loadIndex, loadDictionary, loadMoein, loadChapter, loadSection } from "./data.js";
 import { matcher, searchChapter, excerpt } from "./search.js";
@@ -97,6 +97,7 @@ async function show({ keepPlace = false } = {}) {
   if (mine !== turn) return;
   $("#top").innerHTML = views.header({ lang, page: tab });
   $("#foot").innerHTML = views.footer({ lang });
+  $("#top [aria-current]")?.scrollIntoView({ block: "nearest", inline: "center" });
   main.innerHTML = html;
   document.title = title === t.name ? t.siteTitle : `${title} · ${t.name}`;
   if (shown !== undefined && !keepPlace) main.focus({ preventScroll: true });
@@ -125,14 +126,14 @@ async function runSearch(index, query, mine) {
   const test = matcher(query);
   const named = [
     ...index.stories.filter((s) => test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/story/${s.id}`, title: s.title })),
-    ...index.sections.filter((s) => s.id[0] !== "g" && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
+    ...index.sections.filter((s) => !/[۰-۹]$/.test(s.fa) && test(`${s.en} ${s.fa}`)).map((s) => ({ href: `#/read/${s.id}`, title: s.title })),
   ];
   const explained = explain(query, mine); // beside the search: the complete dictionary is large, the books do not wait for it
   try {
-    const all = await Promise.all(index.chapters.map((c) => loadChapter(c.id)));
+    const all = await Promise.all(index.chapters.filter((c) => !c.taken).map((c) => loadChapter(c.id)));
     if (mine !== turn) return;
     const found = all.flatMap((chapter) => searchChapter(chapter, query));
-    const list = found.slice(0, MOST).map((r) => ({ ...r, title: index.sections[index.sectionAt.get(r.section.id)].title, text: Array.isArray(r.text) ? r.text.join("   ") : excerpt(r.text.replaceAll("\n", " "), query) }));
+    const list = found.slice(0, MOST).map((r) => [r, index.sections[index.sectionAt.get(r.section.id)]]).map(([r, { title, chapter }]) => ({ ...r, title, book: chapter.alone ? chapter.title : undefined, text: Array.isArray(r.text) ? r.text.join("   ") : excerpt(r.text.replaceAll("\n", " "), query) }));
     status.textContent = t.found(num(named.length + list.length, state.lang), found.length > MOST);
     $("#results").innerHTML = (named.length ? views.titleResults(named, state.lang) : "") + (list.length ? views.textResults(list, state.lang) : "");
   } catch (error) {

@@ -1,0 +1,136 @@
+# The poems and the prose of the other works (chapters d1–d14 and o5–o7 of chapters.txt).
+#
+# ## chapter | name of one poem in Persian | in English      (then its number follows: "غزل ۱", "Ghazal 1")
+# number | title in Persian | in English                     only for those that have a title of their own; a "+" before it: after the name and number
+## d1 | غزل | Ghazal
+## d2 | ترجیع‌بند | Poem with a refrain
+1 | ترجیع‌بند: بنشینم و صبر پیش گیرم | The poem with a refrain: “I will sit down and be patient”
+## d3 | رباعی | Quatrain
+## d4 | قطعه | Piece
+4 | + پیداست که آخرالزمان است | + It is plain that the end of time has come
+7 | + سعدی از معشوق به ممدوح نمی‌پردازد | + Saadi does not turn from his beloved to a patron
+15 | + تو از سنگ سخت‌تری | + You are harder than stone
+16 | + از او بپرس | + Ask him
+17 | + کاه و کهربا | + Straw and amber
+18 | + سیه‌گلیم | + The black blanket
+## d5 | شمارهٔ | No.
+13 | + خسرو من چون به بارگاه برآید | + When my king comes to his court
+26 | + ترکیب‌بند | + Poem in stanzas
+## d6 | قصیدهٔ | Qasida
+2 | + در ستایش علاءالدین عطاملک جوینی، صاحب دیوان | + In praise of the minister Ala al-Din Ata-Malik Juvayni
+3 | + در ستایش اتابک مظفرالدین سلجوقشاه | + In praise of the atabeg Muzaffar al-Din Saljuq-Shah
+4 | + در وداع شاه جهان سعد بن ابی‌بکر | + Farewell to Sa‘d ibn Abi Bakr, king of the world
+5 | + در وصف بهار | + On the spring
+6 | + موعظه و نصیحت | + Counsel and advice
+7 | + موعظه و نصیحت | + Counsel and advice
+8 | + اندرز و نصیحت | + Good counsel
+9 | + در ستایش اتابک محمد | + In praise of the atabeg Muhammad
+10 | + در نصیحت و ستایش | + Advice and praise
+11 | + در ستایش حضرت رسول (ص) | + In praise of the Prophet
+12 | + توحید | + The oneness of God
+14 | + در مدح ابش بنت سعد | + In praise of Abish, daughter of Sa‘d
+15 | + برگشت به شیراز | + The return to Shiraz
+16 | + در ستایش حضرت رسول (ص) | + In praise of the Prophet
+17 | + در ستایش قاضی رکن‌الدین | + In praise of the judge Rukn al-Din
+18 | + در ستایش علاءالدین عطاملک جوینی، صاحب دیوان | + In praise of the minister Ala al-Din Ata-Malik Juvayni
+19 | + در مدح اتابک مظفرالدین سلجوقشاه | + In praise of the atabeg Muzaffar al-Din Saljuq-Shah
+21 | + در ستایش شمس‌الدین حسین علکانی | + In praise of Shams al-Din Husayn Alakani
+22 | + در ستایش اتابک سعد بن ابوبکر بن سعد بن زنگی بن مودود | + In praise of the atabeg Sa‘d, son of Abu Bakr ibn Sa‘d ibn Zangi ibn Mawdud
+24 | + تنبیه و موعظت | + Warning and counsel
+25 | + در وصف بهار | + On the spring
+26 | + در ستایش شمس‌الدین محمد جوینی، صاحب دیوان | + In praise of the minister Shams al-Din Muhammad Juvayni
+27 | + مطلع دوم | + The second opening
+28 | + در مدح امیر انکیانو | + In praise of the emir Ankyanu
+29 | + تغزل در ستایش شمس‌الدین محمد جوینی، صاحب دیوان | + A love song in praise of the minister Shams al-Din Muhammad Juvayni
+30 | + نصیحت | + Advice
+31 | + در وصف شیراز | + On Shiraz
+32 | + در لیلةالبراة فرموده‌است | + Said on the Night of Forgiveness
+33 | + در مدح امیر سیف‌الدین (محمد) | + In praise of the emir Sayf al-Din (Muhammad)
+34 | + در ستایش علاءالدین جوینی، صاحب دیوان | + In praise of the minister Ala al-Din Juvayni
+35 | + در تنبیه و موعظه | + Warning and counsel
+36 | + پند و موعظه | + Advice and counsel
+37 | + در ستایش امیر انکیانو | + In praise of the emir Ankyanu
+38 | + در تهنیت اتابک مظفرالدین سلجوقشاه ابن سلغر | + Good wishes for the atabeg Muzaffar al-Din Saljuq-Shah ibn Salghur
+39 | + بازگردیدن پادشاه اسلام از سفر عراق | + The king of Islam comes back from Iraq
+41 | + تغزل و ستایش صاحب دیوان | + A love song, and praise of the minister
+42 | + در انتقال دولت از سلغریان به قوم دیگر | + On the passing of power from the Salghurids to others
+43 | + در وداع ماه رمضان | + Farewell to the month of Ramadan
+44 | + در مدح شمس‌الدین حسین علکانی | + In praise of Shams al-Din Husayn Alakani
+45 | + در ستایش علاءالدین عطاملک جوینی، صاحب دیوان | + In praise of the minister Ala al-Din Ata-Malik Juvayni
+46 | + مطلع دوم | + The second opening
+47 | + در ستایش شمس‌الدین حسین علکانی | + In praise of Shams al-Din Husayn Alakani
+48 | + در ستایش صاحب دیوان | + In praise of the minister
+49 | + در ستایش ملکه ترکان خاتون | + In praise of Queen Turkan Khatun
+50 | + در ستایش اتابک مظفرالدین سلجوقشاه | + In praise of the atabeg Muzaffar al-Din Saljuq-Shah
+51 | + پند | + Advice
+52 | + پند و اندرز | + Good counsel
+53 | + در ستایش ترکان خاتون و پسرش اتابک محمد | + In praise of Turkan Khatun and her son, the atabeg Muhammad
+54 | + در ستایش | + In praise
+55 | + در پند و اندرز | + Good counsel
+56 | + در پند و ستایش | + Advice and praise
+57 | + در ستایش | + In praise
+58 | + در ستایش ابوبکر بن سعد | + In praise of Abu Bakr ibn Sa‘d
+59 | + در ستایش امیر انکیانو | + In praise of the emir Ankyanu
+60 | + تنبیه و موعظت | + Warning and counsel
+61 | + تغزل و ستایش صاحب دیوان | + A love song, and praise of the minister
+## d7 | مرثیهٔ | Elegy
+1 | ذکر وفات امیر فخرالدین ابی‌بکر | On the death of the emir Fakhr al-Din Abi Bakr
+2 | در مرثیهٔ عزالدین احمد بن یوسف | Elegy for Izz al-Din Ahmad ibn Yusuf
+3 | در مرثیهٔ اتابک ابوبکر بن سعد زنگی | Elegy for the atabeg Abu Bakr ibn Sa‘d Zangi
+4 | در مرثیهٔ سعد بن ابوبکر | Elegy for Sa‘d ibn Abu Bakr
+5 | در مرثیهٔ ابوبکر سعد بن زنگی | Elegy for Abu Bakr Sa‘d ibn Zangi
+6 | در زوال خلافت بنی‌عباس | On the fall of the Abbasid caliphate
+7 | ترجیع‌بند در مرثیهٔ سعد بن ابوبکر | Elegy with a refrain for Sa‘d ibn Abu Bakr
+## d8 | غزل | Ghazal
+63 | + در تذکرهٔ مرآت الخیال به نام سعدی آمده است | + Named as Saadi’s in an old book on poets, the Mir’at al-Khayal
+## d9 | قطعهٔ | Piece
+1 | + در پند و اخلاق و غیر آن | + On good counsel, conduct and other things
+4 | + ظاهراً در ستایش صاحب دیوان | + It seems in praise of the minister
+6 | + در ستایش | + In praise
+7 | + ظاهراً در ستایش صاحب دیوان | + It seems in praise of the minister
+28 | + در عزت نفس | + On self-respect
+45 | + ظاهراً در ستایش صاحب دیوان | + It seems in praise of the minister
+117 | + ظاهراً در مدح صاحب دیوان | + It seems in praise of the minister
+121 | + در مدح صاحب دیوان | + In praise of the minister
+172 | + در مدح | + In praise
+178 | + در مدح و نصیحت | + Praise and advice
+## d10 | مثنوی | Masnavi
+1 | + در پند و اخلاق | + On good counsel and conduct
+31 | + حکایت | + A tale
+41 | + حکایت | + A tale
+## d11 | رباعی | Quatrain
+## d12 | بیت | Couplet
+## d13 | شعر | Poem
+1 | + در مرثیهٔ خلیفه مستعصم و یاد واقعهٔ بغداد | + Elegy for the caliph al-Musta‘sim and the fall of Baghdad
+2 | + در مدح نورالدین بن صیاد | + In praise of Nur al-Din ibn Sayyad
+3 | + در مدح فخرالدین منجم | + In praise of Fakhr al-Din the astronomer
+4 | + غزل | + A love poem
+6 | + غزل | + A love poem
+7 | + در پیری | + On grey hair
+8 | + غزل | + A love poem
+9 | + غزل | + A love poem
+10 | + غزل | + A love poem
+11 | + غزل | + A love poem
+13 | + غزل | + A love poem
+14 | + پند | + Good counsel
+15 | + غزل | + A love poem
+16 | + غزل | + A love poem
+17 | + غزل | + A love poem
+23 | + در مدح صاحب دیوان | + In praise of the minister
+## d14 | مثلثات | Three-language poem
+1 | مثلثات، به عربی، فارسی و گویش کهن شیراز | The poem in Arabic, Persian and the old speech of Shiraz
+## o5 | مجلس | Sermon
+1 | مجلس اول | The first sermon
+2 | مجلس دوم | The second sermon
+3 | مجلس سوم | The third sermon
+4 | مجلس چهارم | The fourth sermon
+5 | مجلس پنجم | The fifth sermon
+## o6 | رسالهٔ | Treatise
+1 | در تقریر دیباچه | The preface
+2 | نصیحة الملوک، بندهای ۱ تا ۷۵ | Advice to kings, sayings 1 to 75
+3 | نصیحة الملوک، بندهای ۷۶ تا ۱۵۱ | Advice to kings, sayings 76 to 151
+4 | رساله در عقل و عشق | On reason and love
+5 | در تربیت یکی از ملوک | The education of a king
+6 | تقریرات ثلاثه | The three accounts of Saadi
+## o7 | مقدمه | Preface
+1 | مقدمهٔ علی بن احمد بن ابی‌بکر بیستون، گردآورندهٔ دیوان، ۷۱۲ خورشیدی | The preface of Ali ibn Ahmad ibn Abi Bakr Bisotun, who put Saadi’s works in order, 1333–34

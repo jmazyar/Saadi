@@ -3,7 +3,7 @@
 | Folder | What is in it |
 | --- | --- |
 | [`web/`](../web/) | The app, as it is published: plain HTML, CSS and JavaScript modules, without a framework or a build step |
-| [`web/data/`](../web/data/) | The two books, the stories, the dictionary and the sources of the pictures |
+| [`web/data/`](../web/data/) | The books, the stories, the dictionary and the sources of the pictures |
 | [`web/js/words/`](../web/js/words/) | The words of the app, one file for each language |
 | [`dev/tests/`](tests/) | Tests, and the script that takes the screenshots |
 | [`dev/text/`](text/) | The stories, and the code that prepares the texts and the dictionary |
@@ -40,6 +40,7 @@ python3 pictures.py          # web/data/pictures.json: the sources of the pictur
 ```
 
 - `src/stories/` has the simple stories with their advice, in Persian and English. After a change, run `export.py`.
+- `src/works.txt` has the titles of the poems and of the other prose, which are here only in Persian.
 - `src/other.txt` says which passages of the other works are taken, and `src/stories/other.txt` retells them.
 - `src/chapters.txt` and `src/bustan.txt` have the English titles, and say which part of the translation belongs to which poem.
 - `src/glossary.txt`, `src/entries.txt` and `src/names.txt` have the words and names that the Moein dictionary lacks. After a change, run `dictionary.py`.

@@ -1,7 +1,8 @@
 // data.js — the books and the stories.
 //
-// data/index.json       { chapters: [{ id, en, fa, sections: [[id, fa, en, first words in Persian, in English], …] }],
+// data/index.json       { chapters: [{ id, en, fa, sections: [[id, fa, en, first words in Persian, in English], …], alone, taken }],
 //                         stories: [{ id, en, fa, place, theme, colour, verse, at }] }
+//                         alone: a chapter only in Persian; taken: tales whose text stands in another chapter too
 // data/book/ID.json     one chapter: { id, sections: [{ id, fa, en, persian, english, notes }] }
 // data/stories/xx.json  the stories in simple words in one language: { id: { title, blurb, advice, today, alt, text, verse } }
 // data/pictures.json    the old pages that the pictures are from: { id: { title, artist, date, place, licence, url } };
@@ -9,7 +10,7 @@
 // data/dictionary.json  the meaning of the words of the two books, in Persian (see dictionary.js)
 // data/moein.json       the complete Moein dictionary, for the search page
 //
-// Chapters are g0–g8 (Gulistan), b0–b10 (Bustan) and o1–o4 (tales from the other works, not translated); 0 is the preface. A section is "g1-7".
+// Chapters are g0–g8 (Gulistan), b0–b10 (Bustan), d1–d14 (the poems), o1–o4 (tales from the other works) and o5–o7 (the prose in full); 0 is the preface. A section is "g1-7".
 // `persian` is a list of blocks: a string is a paragraph of prose, [half, half] a couplet.
 // `english` is a list of paragraphs; the lines of a verse are divided by "\n".
 
@@ -31,7 +32,7 @@ let index;
 function connect(data) {
   data.sections = data.chapters.flatMap((c) => c.sections = c.sections.map(([id, fa, en, faStart, enStart]) => ({ id, fa, en, start: { fa: faStart, en: enStart }, chapter: c })));
   data.sectionAt = new Map(data.sections.map((s, i) => [s.id, i]));
-  data.books = { g: data.chapters.filter((c) => c.id[0] === "g"), b: data.chapters.filter((c) => c.id[0] === "b"), o: data.chapters.filter((c) => c.id[0] === "o") };
+  data.books = { g: data.chapters.filter((c) => c.id[0] === "g"), b: data.chapters.filter((c) => c.id[0] === "b"), d: data.chapters.filter((c) => c.id[0] === "d"), o: data.chapters.filter((c) => c.id[0] === "o") };
   data.themes = [...new Set(data.stories.map((s) => s.theme))];
   for (const s of data.stories) s.section = data.sections[data.sectionAt.get(s.place)];
   return data;

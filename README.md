@@ -7,7 +7,7 @@
 > بنی‌آدم اعضای یکدیگرند  
 > که در آفرینش ز یک گوهرند
 
-در این برنامه حکایت‌های برگزیده به زبان ساده، پند هر حکایت، متن کامل گلستان و بوستان و **فرهنگ فارسی معین** را می‌یابید.
+در این برنامه حکایت‌های برگزیده به زبان ساده، پند هر حکایت، متن کامل گلستان و بوستان، همهٔ غزل‌ها و شعرهای دیگر سعدی، مجالس و رساله‌های او و **فرهنگ فارسی معین** را می‌یابید.
 
 </div>
 
@@ -16,7 +16,7 @@
 > The children of Adam are limbs of one body,  
 > for they were created from the same essence.
 
-This app tells nearly all of these stories in simple words, with their advice, and adds tales from Saadi’s other works. It also has both books in full in Persian, old English translations, and the **Moein dictionary**. Persian is its main language and English the second.
+This app tells nearly all of these stories in simple words, with their advice, and adds tales from Saadi’s other works. It also has both books in full in Persian with old English translations, all his ghazals and other poems, his sermons and prose treatises in Persian, and the **Moein dictionary**. Persian is its main language and English the second.
 
 [![Built with JavaScript](https://img.shields.io/badge/built%20with-JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
 [![Installable web app](https://img.shields.io/badge/installable-PWA-5A0FC8?logo=pwa&logoColor=white)](https://web.dev/explore/progressive-web-apps)
@@ -74,9 +74,11 @@ The page **نگارخانه** (Gallery) is for those who just want to look: all 
 |  | 9. Repentance and the right way · در توبه و راه صواب |
 |  | 10. Prayer, and the end of the book · در مناجات و ختم کتاب |
 
-**Other works · آثار دیگر:** tales from the five sermons (مجالس پنجگانه), the advice to kings (نصیحة الملوک) and the poems of counsel (مواعظ), and three old accounts of Saadi himself (تقریرات ثلاثه). Only the tales of these works are here, in Persian.
+**The Divan · دیوان:** all of Saadi’s other poems, in Persian: the ghazals (غزلیات), the poem with a refrain (ترجیع‌بند), the qasidas (قصاید), the elegies (مراثی), the poems of counsel (مواعظ), quatrains (رباعیات), short pieces (قطعات), poems in couplets (مثنویات), single couplets (مفردات) and the poems in Arabic.
 
-The text of the two books can be read in Persian, in English, or in both side by side, and searched in both languages. The books are more than seven centuries old. Some passages show the views of that time, for example on women, slaves, war, other faiths, or love between men and youths. The app leaves the texts as they are and says so.
+**Other works · آثار دیگر:** the five sermons (مجالس پنجگانه) and the prose treatises (رسائل نثر), among them the advice to kings (نصیحة الملوک), in full in Persian, and the tales from them one by one. With them stand three old accounts of Saadi himself (تقریرات ثلاثه) and the preface of Bisotun, who put his works in order.
+
+The Gulistan and the Bustan can be read in Persian, in English, or in both side by side. The search looks through all works, in both languages. The books are more than seven centuries old. Some passages show the views of that time, for example on women, slaves, war, other faiths, or love between men and youths. The app leaves the texts as they are and says so.
 
 ## The dictionary
 
@@ -94,7 +96,7 @@ After the first visit the app also opens without internet, with all stories, the
 
 ## Sources
 
-- **Persian:** both books, and the tales from the other works, as they stand on [Ganjoor](https://ganjoor.net/saadi).
+- **Persian:** the two books, the poems and the other works, as they stand on [Ganjoor](https://ganjoor.net/saadi).
 - **English, Gulistan:** the translation by Edward Rehatsek, 1888, with the text from the [Internet Classics Archive](https://classics.mit.edu/Sadi/gulistan.html).
 - **English, Bustan:** the translation by A. Hart Edwards, 1911, from [Project Gutenberg](https://www.gutenberg.org/ebooks/60471). He translated a selection and made some tales shorter.
 - **Missing parts:** 120 of the 510 parts of the two books have no English here, nearly all of them in the Bustan. Two tales of the Gulistan are in the English translation only. The app says so where it happens.

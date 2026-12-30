@@ -1,4 +1,4 @@
-"""Downloads the sources of the two books and the dictionary into download/. Run once, before export.py and dictionary.py.
+"""Downloads the sources of the books and the dictionary into download/. Run once, before export.py and dictionary.py.
 
     python3 fetch.py          (a few minutes)
 
@@ -13,6 +13,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 OUT = Path(__file__).parent / "download"
+# The other works: chapter of the app -> category at Ganjoor, and which of its own poems ("own": those that stand in no part of it).
+WORKS = {"d1": 120, "d2": (119, "own"), "d3": 122, "d4": 144, "d5": 145, "d6": 137, "d7": 138, "d8": 136, "d9": 139, "d10": 140, "d11": 141, "d12": 375, "d13": 143,
+         "d14": (135, "own"), "o5": 2113, "o6": 2112, "o7": (118, "own")}
 API = "https://api.ganjoor.net/api/ganjoor/"
 FILES = {
     "mit.txt": "https://classics.mit.edu/Sadi/gulistan.mb.txt",
@@ -44,10 +47,21 @@ def book(number):
         return [{"title": c["title"], "poems": list(pool.map(poem, [p["id"] for p in c["poems"]]))} for c in parts]
 
 
+def works():
+    """All poems of WORKS, by chapter."""
+    def numbers(where):
+        number = where[0] if isinstance(where, tuple) else where
+        return [p["id"] for p in json.loads(load(f"{API}cat/{number}?poems=true"))["cat"]["poems"]]
+    lists = {cid: numbers(where) for cid, where in WORKS.items()}
+    with ThreadPoolExecutor(6) as pool:
+        found = dict(zip(every := [n for l in lists.values() for n in l], pool.map(poem, every)))
+    return {cid: [found[n] for n in l] for cid, l in lists.items()}
+
+
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True)
     for name, url in FILES.items():
         (OUT / name).write_bytes(load(url))
     other = dict.fromkeys(re.findall(r"^(\d+) \|", (OUT.parent / "src/other.txt").read_text(), re.M))
-    (OUT / "ganjoor.json").write_text(json.dumps({"gulistan": book(1665), "bustan": book(123), "other": {n: poem(n) for n in other}}, ensure_ascii=False))
+    (OUT / "ganjoor.json").write_text(json.dumps({"gulistan": book(1665), "bustan": book(123), "other": {n: poem(n) for n in other}, "works": works()}, ensure_ascii=False))
     print("Saved in", OUT)

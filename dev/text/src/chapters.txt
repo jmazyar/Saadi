@@ -19,7 +19,24 @@ b7 | Education | در عالم تربیت
 b8 | Gratitude | در شکر بر عافیت
 b9 | Repentance and the right way | در توبه و راه صواب
 b10 | Prayer, and the end of the book | در مناجات و ختم کتاب
-o1 | The five sermons | مجالس پنجگانه
-o2 | Advice to kings | نصیحة الملوک
+d1 | Ghazals | غزلیات
+d2 | The poem with a refrain | ترجیع‌بند
+d3 | Quatrains | رباعیات
+d4 | Short pieces | قطعات
+d5 | Additions and fragments | ملحقات و مفردات
+d6 | Qasidas | قصاید
+d7 | Elegies | مراثی
+d8 | Ghazals of counsel | غزلیات مواعظ
+d9 | Short pieces of counsel | قطعات مواعظ
+d10 | Poems in couplets | مثنویات
+d11 | Quatrains of counsel | رباعیات مواعظ
+d12 | Single couplets | مفردات
+d13 | Poems in Arabic | قصاید و قطعات عربی
+d14 | The poem in three languages | مثلثات
+o1 | Tales from the five sermons | حکایت‌های مجالس پنجگانه
+o2 | Tales from the advice to kings | حکایت‌های نصیحة الملوک
 o3 | Two tales in verse, from the Mavaez | دو حکایت منظوم، از مواعظ
 o4 | Three accounts of Saadi, written down by others | تقریرات ثلاثه
+o5 | The five sermons in full | متن کامل مجالس پنجگانه
+o6 | The prose treatises in full | متن کامل رسائل نثر
+o7 | The preface of Bisotun | مقدمهٔ بیستون

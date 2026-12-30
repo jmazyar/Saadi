@@ -9,7 +9,7 @@ export function plain(text) {
     .replace(/[يىئ]/g, "ی")
     .replace(/ك/g, "ک")
     .replace(/[ؤ]/g, "و")
-    .replace(/[ۀة]/g, "ه")
+    .replace(/[ۀة\u06d5]/g, "ه")
     .replace(/[\u200b-\u200f]/g, "")
     .replace(/[’‘'ʼ]/g, "")
     .toLowerCase()

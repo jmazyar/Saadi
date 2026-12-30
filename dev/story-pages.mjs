@@ -4,7 +4,7 @@
 //   node dev/story-pages.mjs FOLDER      (the folder of the app that is published, such as web)
 //
 // Persian: stories/ID.html, English: en/stories/ID.html; the lists are index.html beside them.
-// Books: read/ID.html with the Persian text and the old English translation, and read/gulistan.html, bustan.html and other.html as contents.
+// Books: read/ID.html with the Persian text and the old English translation, and read/gulistan.html, bustan.html, divan.html and other.html as contents.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { esc } from "../web/js/html.js";
@@ -111,9 +111,9 @@ mkdirSync(join(root, folder), { recursive: true });
 /** "باب اول گلستان سعدی"; for the other works the name of the work. */
 const chapterOf = (c) => {
   const n = Number(c.id.slice(1)), book = t.books[c.id[0]][0];
-  return c.id[0] === "o" ? `${c.fa} سعدی` : n ? `باب ${ORDER[n]} ${book} سعدی` : `${book} سعدی`;
+  return "od".includes(c.id[0]) ? `${c.fa} سعدی` : n ? `باب ${ORDER[n]} ${book} سعدی` : `${book} سعدی`;
 };
-const chapterIn = (c) => `Saadi, ${WORDS.en.books[c.id[0]][0]}, ${Number(c.id.slice(1)) && c.id[0] !== "o" ? `chapter ${c.id.slice(1)}: ` : ""}${c.en}`;
+const chapterIn = (c) => `Saadi, ${WORDS.en.books[c.id[0]][0]}, ${Number(c.id.slice(1)) && !"od".includes(c.id[0]) ? `chapter ${c.id.slice(1)}: ` : ""}${c.en}`;
 for (const book of BOOKS) {
   const mine = chapters.filter((c) => c.id[0] === book[0]);
   const all = mine.flatMap((c) => read(`book/${c.id}`).sections.map((s) => [c, s]));
@@ -126,15 +126,15 @@ for (const book of BOOKS) {
     page({ lang: "fa", folder, file: `${s.id}.html`, title: `${s.fa}${Number(c.id.slice(1)) ? t.comma : ""} ${chapterOf(c)}: ${short(plain(start), 45).replace(/[،؛:]$/, "")}`, description: `${short(plain(words), 110)} | ${chapterIn(c)}${s.en === c.en ? "" : `, ${s.en}`}${s.english.length ? ". Persian text with English translation" : ""}`, body: `<article>
 <p class="note"><a href="${book}.html">${bookName}</a>${t.comma} ${esc(c.fa)}</p>
 <h1>${esc(s.fa)}<small lang="en" dir="ltr">${esc(s.en)}</small></h1>
-${text(s, { lang: "fa", view: "both" })}
-<p class="note">${t.translation[book[0]]}</p>
-</article>
+${text(s, { lang: "fa", view: c.alone ? "fa" : "both" })}
+${c.alone ? "" : `<p class="note">${t.translation[book[0]]}</p>
+`}</article>
 ${told.map((x) => `<p>${t.simple}: <a href="../stories/${x.id}.html">${esc(texts.fa[x.id].title)}</a> · <a href="../en/stories/${x.id}.html" lang="en" dir="ltr">${esc(texts.en[x.id].title)}</a></p>`).join("\n")}
 <p><a class="open" href="../?lang=fa#/read/${s.id}">${OWN.fa.open}</a></p>
 <nav class="turn">${link(all[i - 1], t.prev)}${link(all[i + 1], t.next)}</nav>` });
     parts.push(`${s.id}.html`);
   });
-  page({ lang: "fa", folder, file: `${book}.html`, title: book === "other" ? "حکایت‌هایی از مجالس، نصیحة الملوک و مواعظ سعدی" : `متن کامل ${bookName} سعدی با ترجمهٔ انگلیسی | ${WORDS.en.books[book[0]][0]} of Saadi`, description: about, body: `<h1>${bookName}<small lang="en" dir="ltr">${WORDS.en.books[book[0]][0]}</small></h1>
+  page({ lang: "fa", folder, file: `${book}.html`, title: { divan: "دیوان سعدی: متن کامل غزلیات، قصاید، رباعیات و قطعات | Poems of Saadi", other: "مجالس پنجگانه و رسائل نثر سعدی، متن کامل، با حکایت‌ها" }[book] ?? `متن کامل ${bookName} سعدی با ترجمهٔ انگلیسی | ${WORDS.en.books[book[0]][0]} of Saadi`, description: about, body: `<h1>${bookName}<small lang="en" dir="ltr">${WORDS.en.books[book[0]][0]}</small></h1>
 <p>${about}</p>
 ${mine.map((c) => `<h2>${esc(c.fa)}</h2>\n<ul>${c.sections.map(([id, fa, , start]) => `<li><a href="${id}.html">${esc(fa)}</a><small dir="auto">${esc(start)}</small></li>`).join("\n")}</ul>`).join("\n")}` });
   parts.push(`${book}.html`);
