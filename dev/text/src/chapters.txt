@@ -39,4 +39,3 @@ o3 | Two tales in verse, from the Mavaez | دو حکایت منظوم، از م�
 o4 | Three accounts of Saadi, written down by others | تقریرات ثلاثه
 o5 | The five sermons in full | متن کامل مجالس پنجگانه
 o6 | The prose treatises in full | متن کامل رسائل نثر
-o7 | The preface of Bisotun | مقدمهٔ بیستون

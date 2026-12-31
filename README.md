@@ -76,7 +76,7 @@ The page **نگارخانه** (Gallery) is for those who just want to look: all 
 
 **The Divan · دیوان:** all of Saadi’s other poems, in Persian: the ghazals (غزلیات), the poem with a refrain (ترجیع‌بند), the qasidas (قصاید), the elegies (مراثی), the poems of counsel (مواعظ), quatrains (رباعیات), short pieces (قطعات), poems in couplets (مثنویات), single couplets (مفردات) and the poems in Arabic.
 
-**Other works · آثار دیگر:** the five sermons (مجالس پنجگانه) and the prose treatises (رسائل نثر), among them the advice to kings (نصیحة الملوک), in full in Persian, and the tales from them one by one. With them stand three old accounts of Saadi himself (تقریرات ثلاثه) and the preface of Bisotun, who put his works in order.
+**Other works · آثار دیگر:** the five sermons (مجالس پنجگانه) and the prose treatises (رسائل نثر), among them the advice to kings (نصیحة الملوک), in full in Persian, and the tales from them one by one. With them stand three old accounts of Saadi himself (تقریرات ثلاثه).
 
 The Gulistan and the Bustan can be read in Persian, in English, or in both side by side. The search looks through all works, in both languages. The books are more than seven centuries old. Some passages show the views of that time, for example on women, slaves, war, other faiths, or love between men and youths. The app leaves the texts as they are and says so.
 

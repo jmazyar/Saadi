@@ -100,7 +100,7 @@ const LATER = [
   "abaqa-khan", "dates-by-force",
 ];
 FILES.push(...STORIES.flatMap((n) => [`img/${n}.avif`, `img/${n}-small.avif`]), ...LATER.map((n) => `img/${n}-small.avif`));
-FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...Array.from({ length: 14 }, (_, i) => `data/book/d${i + 1}.json`), ...Array.from({ length: 7 }, (_, i) => `data/book/o${i + 1}.json`));
+FILES.push(...Array.from({ length: 9 }, (_, i) => `data/book/g${i}.json`), ...Array.from({ length: 11 }, (_, i) => `data/book/b${i}.json`), ...Array.from({ length: 14 }, (_, i) => `data/book/d${i + 1}.json`), ...Array.from({ length: 6 }, (_, i) => `data/book/o${i + 1}.json`));
 
 // On a very slow connection, the saved copy is used after this long instead of waiting on.
 const NETWORK_WAIT_MS = 3000;

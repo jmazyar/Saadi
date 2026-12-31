@@ -15,7 +15,7 @@ from pathlib import Path
 OUT = Path(__file__).parent / "download"
 # The other works: chapter of the app -> category at Ganjoor, and which of its own poems ("own": those that stand in no part of it).
 WORKS = {"d1": 120, "d2": (119, "own"), "d3": 122, "d4": 144, "d5": 145, "d6": 137, "d7": 138, "d8": 136, "d9": 139, "d10": 140, "d11": 141, "d12": 375, "d13": 143,
-         "d14": (135, "own"), "o5": 2113, "o6": 2112, "o7": (118, "own")}
+         "d14": (135, "own"), "o5": 2113, "o6": 2112}
 API = "https://api.ganjoor.net/api/ganjoor/"
 FILES = {
     "mit.txt": "https://classics.mit.edu/Sadi/gulistan.mb.txt",

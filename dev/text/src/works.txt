@@ -1,4 +1,4 @@
-# The poems and the prose of the other works (chapters d1–d14 and o5–o7 of chapters.txt).
+# The poems and the prose of the other works (chapters d1–d14 and o5–o6 of chapters.txt).
 #
 # ## chapter | name of one poem in Persian | in English      (then its number follows: "غزل ۱", "Ghazal 1")
 # number | title in Persian | in English                     only for those that have a title of their own; a "+" before it: after the name and number
@@ -132,5 +132,3 @@
 4 | رساله در عقل و عشق | On reason and love
 5 | در تربیت یکی از ملوک | The education of a king
 6 | تقریرات ثلاثه | The three accounts of Saadi
-## o7 | مقدمه | Preface
-1 | مقدمهٔ علی بن احمد بن ابی‌بکر بیستون، گردآورندهٔ دیوان، ۷۱۲ خورشیدی | The preface of Ali ibn Ahmad ibn Abi Bakr Bisotun, who put Saadi’s works in order, 1333–34

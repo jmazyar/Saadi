@@ -10,7 +10,7 @@
 // data/dictionary.json  the meaning of the words of the books, in Persian (see dictionary.js)
 // data/moein.json       the complete Moein dictionary, for the search page
 //
-// Chapters are g0–g8 (Gulistan), b0–b10 (Bustan), d1–d14 (the poems), o1–o4 (tales from the other works) and o5–o7 (the prose in full); 0 is the preface. A section is "g1-7".
+// Chapters are g0–g8 (Gulistan), b0–b10 (Bustan), d1–d14 (the poems), o1–o4 (tales from the other works) and o5–o6 (the prose in full); 0 is the preface. A section is "g1-7".
 // `persian` is a list of blocks: a string is a paragraph of prose, [half, half] a couplet.
 // `english` is a list of paragraphs; the lines of a verse are divided by "\n".
 

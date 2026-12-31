@@ -14,9 +14,9 @@ const books = new Map(index.chapters.map((c) => [c.id, json(`data/book/${c.id}.j
 const sections = new Map([...books.values()].flatMap((c) => c.sections).map((s) => [s.id, s]));
 
 test("the books are there, and the list matches the chapters", () => {
-  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`), [...Array(14).keys()].map((n) => `d${n + 1}`), [...Array(7).keys()].map((n) => `o${n + 1}`)));
+  assert.deepEqual(index.chapters.map((c) => c.id), [...Array(9).keys()].map((n) => `g${n}`).concat([...Array(11).keys()].map((n) => `b${n}`), [...Array(14).keys()].map((n) => `d${n + 1}`), [...Array(6).keys()].map((n) => `o${n + 1}`)));
   for (const c of index.chapters) assert.deepEqual(c.sections.map((s) => s[0]), books.get(c.id).sections.map((s) => s.id));
-  assert.equal(sections.size, 1966);
+  assert.equal(sections.size, 1965);
 });
 
 test("every part has a title in both languages and a text", () => {
