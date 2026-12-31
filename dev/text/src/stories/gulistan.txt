@@ -56,12 +56,12 @@ en.blurb: A king dreams of a dead sultan whose eyes are still awake, and only a 
 en.verse: “The happy name of Nushirvan still lives for the good he did, though long ages have passed since Nushirvan was gone. Do some good, my friend, and count your life as gain, before the cry goes up that you are no more.”
 en.advice: Power passes to others and even our bones turn to dust. Only the good that we have done keeps our name alive.
 en.today: Do one good thing today that you have been leaving for “some day”.
-en.alt: A king lies asleep in a night-blue chamber, and above him in a cloud two wide eyes look out from a crumbling royal figure
+en.alt: A king lies asleep on a couch in a garden at night, and above him in a cloud two wide eyes look out from a crumbling royal figure
 fa.title: چشم‌های سلطان محمود
 fa.blurb: پادشاهی سلطانی درگذشته را به خواب می‌بیند که چشم‌هایش هنوز بیدار است و تنها درویشی راز آن را می‌داند.
 fa.advice: پادشاهی به دیگران می‌رسد و استخوان هم خاک می‌شود. تنها نیکی است که نام آدمی را زنده نگه می‌دارد.
 fa.today: یک کار نیک را که به «روزی دیگر» سپرده‌ای همین امروز انجام بده.
-fa.alt: پادشاهی در اتاقی به رنگ آبیِ شب خوابیده و بالای سرش، میان ابری، دو چشم باز از پیکرِ خاک‌شدهٔ سلطانی نگاه می‌کنند
+fa.alt: پادشاهی شب بر تختی در باغ خوابیده و بالای سرش، میان ابری، دو چشم باز از پیکرِ خاک‌شدهٔ سلطانی نگاه می‌کنند
 One of the kings of Khorasan saw the great Sultan Mahmud, son of Sabuktigin, in a dream. The sultan’s whole body had fallen apart and turned to earth. Only his eyes were left. They were still turning in their sockets and looking around.
 The king asked the wise men what this meant, and none of them could explain it. But a dervish understood at once. “He is still watching anxiously,” he said, “because his kingdom now belongs to others.”
 Many famous people have been laid under the ground, says Saadi, and nothing on the earth shows that they ever lived. The soil has eaten them so completely that not one bone is left.
@@ -183,12 +183,12 @@ en.blurb: Nobody can calm a frightened slave on a boat, until a wise man has him
 en.verse: “You who are full, plain barley bread does not please you. What looks ugly to you is what I love.”
 en.advice: We learn the worth of safety and health when we lose them. It is wiser to be thankful for them now.
 en.today: Name three ordinary things that you would miss badly if they were gone.
-en.alt: People in a ship reach out to two men in the waves, before a rocky shore
+en.alt: People in a ship reach out to men struggling in the waves, before a rocky shore
 fa.title: غلامی که از دریا می‌ترسید
 fa.blurb: هیچ‌کس نمی‌تواند غلام هراسان را در کشتی آرام کند، تا آن که حکیمی او را به آب می‌اندازد.
 fa.advice: ارزش آسودگی و تندرستی را وقتی می‌فهمیم که از دست برود. خردمند آن است که همین حالا سپاسگزارش باشد.
 fa.today: سه چیز ساده را نام ببر که اگر نبودند دلت سخت برایشان تنگ می‌شد.
-fa.alt: سرنشینان کشتی به سوی دو مرد در میان موج‌ها دست دراز کرده‌اند؛ کرانه‌ای سنگی در پشت پیداست
+fa.alt: سرنشینان کشتی به سوی مردانی گرفتار در میان موج‌ها دست دراز کرده‌اند؛ کرانه‌ای سنگی در پشت پیداست
 A king was travelling by boat with a young slave who had never seen the sea. The boy wept and cried, and his whole body shook. They spoke to him gently, but nothing helped, and the king’s journey was spoiled.
 A wise man was on the boat too. “If you allow it,” he said, “I know a way to make him quiet.” “That would be a great kindness,” said the king.
 The wise man had the boy thrown into the sea. He went under a few times. Then they caught him by the hair and pulled him to the boat, and he held on to it with both hands. When he was back on board, he sat down in a corner and was perfectly calm.
@@ -279,12 +279,12 @@ en.blurb: A cruel governor asks a holy man to pray for him, and is startled by w
 en.verse: “You who have power and torment those below you, how long will this market of yours stay busy? What use is it to you to rule the world? It is better that you die than that you hurt people.”
 en.advice: For one who torments people, death is better than power. It is better for him and better for everyone else.
 en.today: Do not use a small power that you have over someone today.
-en.alt: A barefoot dervish raises his hands in prayer before a stern governor, who starts up from his seat
+en.alt: A barefoot dervish raises his hands in prayer before a stern governor, who leans back on his throne and raises a hand
 fa.title: دعای خیر برای حجّاج
 fa.blurb: فرمانروایی ستمگر از درویشی دعای خیر می‌خواهد و از آنچه می‌شنود یکه می‌خورد.
 fa.advice: برای مردم‌آزار مرگ بهتر از فرمانروایی است؛ هم برای خودش بهتر است و هم برای دیگران.
 fa.today: امروز از قدرت کوچکی که بر کسی داری استفاده نکن.
-fa.alt: درویشی پابرهنه پیش فرمانروایی اخمو دست به دعا برداشته و فرمانروا از جا جسته است
+fa.alt: درویشی پابرهنه پیش فرمانروایی اخمو دست به دعا برداشته و فرمانروا بر تخت پس نشسته و دستش را بالا برده است
 In Baghdad there appeared a dervish whose prayers were always answered. Hajjaj, son of Yusuf, was told about him. He sent for him and said: “Say a good prayer for me.”
 “O God,” said the dervish, “take his life!”
 “For God’s sake, what kind of prayer is that?” cried Hajjaj. “It is a good prayer,” said the dervish, “for you and for all Muslims.”
@@ -377,12 +377,12 @@ en.blurb: A dismissed vizier has found peace among the dervishes, and now the ki
 en.verse: “Those who sat down in the corner of safety have shut the teeth of dogs and the mouths of people. They tore up the paper and broke the pen, and escaped from the hands and tongues of faultfinders.”
 en.advice: The favour of the powerful is a fire. Even one who has served it for a hundred years is burnt if he falls into it for a moment. Peace of mind is worth more than high office.
 en.today: Say no to one thing that would bring you honour but cost you your peace.
-en.alt: A king in rich robes offers a tray to a man in a dervish cloak, who turns it away; on the hill behind them a lion rests and a caracal sits at a careful distance
+en.alt: A king in rich robes offers a robe and a pen case to a man in a dervish cloak, who turns it away; on the hill behind them a lion rests and a caracal sits at a careful distance
 fa.title: سیاه‌گوشی که به شیر نزدیک نمی‌شد
 fa.blurb: وزیری برکنارشده میان درویشان آرامش یافته است و حالا شاه او را بازمی‌خواند.
 fa.advice: نزدیکی به قدرتمندان آتش است. کسی هم که صد سال خدمتش کرده باشد، اگر یک دم در آن بیفتد می‌سوزد. آسودگی دل از مقام بلند باارزش‌تر است.
 fa.today: به یک کار که آبرو می‌آورد ولی آرامشت را می‌برد نه بگو.
-fa.alt: پادشاهی با جامهٔ فاخر سینی‌ای به مردی با خرقهٔ درویشی پیش می‌آورد و او نمی‌پذیرد؛ بر تپهٔ پشت سرشان شیری آرمیده و سیاه‌گوشی با فاصله نشسته است
+fa.alt: پادشاهی با جامهٔ فاخر خلعت و قلمدانی به مردی با خرقهٔ درویشی پیش می‌آورد و او نمی‌پذیرد؛ بر تپهٔ پشت سرشان شیری آرمیده و سیاه‌گوشی با فاصله نشسته است
 A vizier lost his post and joined a circle of dervishes. The blessing of their company worked on him, and his mind came to rest. Then the king was pleased with him again and offered him his old work. He would not take it. “To the wise,” he said, “it is better to be dismissed than to be busy.”
 “But we need a man wise enough to run the kingdom,” said the king. “The sign of a man who is wise enough,” he answered, “is that he does not give himself to such work.” The huma is honoured above all birds, says Saadi, because it eats bones and hurts no living thing.
 Someone asked the caracal: “Why did you choose to live near the lion?” “I eat what is left of his prey,” it said, “and in the shelter of his strength I am safe from my enemies.” “You enjoy his protection and you are thankful for his gifts. Why do you not go closer, so that he counts you among his special friends?” “Because I am still not safe from his claws.”
@@ -402,12 +402,12 @@ en.blurb: A poor friend wants a post at court, and Saadi tells him about a frigh
 en.verse: “In the sea there are countless gains, but if you want safety, it is on the shore. Either the merchant fills his lap with gold in both hands, or one day a wave throws him dead upon the beach.”
 en.advice: To serve kings is like a voyage at sea, rich and dangerous. Being honest does not protect you if the envious speak against you and nobody asks for the truth. Do not put your finger into the scorpion’s hole again.
 en.today: Before you accept something tempting, write down what it could cost you.
-en.alt: A fox runs stumbling across a hillside, looking back at men who are rounding up camels, while two friends talk under a tree
+en.alt: A fox runs across a hillside, looking back at men who are rounding up camels, while two friends talk under a tree
 fa.title: روباهی که می‌ترسید شترش بخوانند
 fa.blurb: دوستی تنگدست کاری در دربار می‌خواهد و سعدی داستان روباهی هراسان را برایش می‌گوید.
 fa.advice: خدمت پادشاهان مانند سفر دریاست، هم سودمند و هم خطرناک. اگر حسودان بد بگویند و کسی حقیقت را نجوید، درستکاری هم تو را نجات نمی‌دهد. دوباره انگشت در سوراخ کژدم مکن.
 fa.today: پیش از پذیرفتن یک پیشنهاد وسوسه‌انگیز، بنویس که ممکن است به چه بهایی تمام شود.
-fa.alt: روباهی افتان و خیزان از دامنهٔ تپه می‌گریزد و به مردانی که شترها را می‌گیرند نگاه می‌کند؛ دو دوست زیر درختی سخن می‌گویند
+fa.alt: روباهی از دامنهٔ تپه می‌گریزد و به مردانی که شترها را می‌گیرند نگاه می‌کند؛ دو دوست زیر درختی سخن می‌گویند
 A friend came to Saadi and complained of hard times. He had little income and a large family, and he could no longer bear being poor. He had often thought of moving to another country where nobody would know how he lived. But then his enemies would laugh and say that he had chosen ease for himself and left his wife and children in misery. He was good at accounts. Would Saadi use his influence to find him a post? “Brother,” said Saadi, “the king’s service has two sides: the hope of bread and the fear for your life. The wise do not enter that fear for the sake of that hope.”
 “That does not fit my case,” said his friend. “Only a cheat trembles at the accounts. Be clean, brother, and fear nobody. It is dirty clothes that the washermen beat on the stone.”
 “You are like the fox,” said Saadi, “who was seen running away, falling and getting up again. ‘What has frightened you?’ they asked. ‘I have heard that they are seizing camels for forced work.’ ‘You fool, what have you to do with a camel?’ ‘Be quiet! If the envious say out of spite that I am a camel, and I am caught, who will care enough to look into my case and set me free? Before the antidote comes from Iraq, the man whom the snake bit is dead.’ You are able and honest, but the jealous lie in wait. Keep the kingdom of contentment and give up the wish for rank.”
@@ -533,12 +533,12 @@ en.blurb: A soldier hits a poor man on the head with a stone, and the poor man p
 en.verse: “Whoever wrestles with an arm of steel only hurts his own poor wrist. Wait until fate ties his hands. Then take out his brains, to the joy of your friends.”
 en.advice: Saadi says: if you have no sharp claws, do not fight with wild beasts. Wait until fortune has bound the hands of the wicked.
 en.today: In a quarrel that you cannot win now, keep quiet and wait for a better time.
-en.alt: A dervish kneels at the edge of a dry well with a stone in his hand, and a soldier in chains looks up at him from below
+en.alt: An angry dervish at the edge of a dry well raises a stone to throw it down, and a soldier in chains below shields his head with his hands
 fa.title: سنگی که سال‌ها منتظر ماند
 fa.blurb: سپاهی مردم‌آزاری سنگی بر سر درویشی می‌زند و درویش آن سنگ را برمی‌دارد و نگه می‌دارد.
 fa.advice: سعدی می‌گوید اگر ناخنِ تیز نداری با درندگان نجنگ. صبر کن تا روزگار دست ستمکار را ببندد.
 fa.today: در دعوایی که اکنون از پسش برنمی‌آیی، خاموش بمان و منتظر وقت بهتری باش.
-fa.alt: درویشی با سنگی در دست بر لبهٔ چاهی خشک زانو زده و سربازی در زنجیر از پایین به او نگاه می‌کند
+fa.alt: درویشی خشمگین بر لبهٔ چاهی خشک سنگی را بالا برده تا بر سر سربازی در زنجیر بکوبد و سرباز دست‌ها را سپر سر کرده است
 A soldier who liked to torment people threw a stone at a good man’s head. The poor dervish had no way to take revenge. He kept the stone and waited.
 At last the king grew angry with that soldier and had him put into a well. The dervish came and brought the stone down on his head. “Who are you,” cried the soldier, “and why did you hit me with this stone?”
 “I am the man you know,” said the dervish, “and this is the same stone that you threw at my head on such and such a day.” “Where have you been all this time?” “I was afraid of your high position. Now that I saw you in the pit, I used my chance.”
@@ -752,12 +752,12 @@ en.blurb: An innocent man who is condemned to die gives his king a warning.
 en.verse: “The time of life went by like the desert wind. Bitter and sweet, ugly and lovely, all went by. The tyrant thought that he had done harm to us. It stayed upon his neck, and it passed us by.”
 en.advice: The pain of a wrong soon ends for the one who suffers it, but the guilt stays with the one who did it.
 en.today: When you are angry today, take ten slow breaths before you decide anything.
-en.alt: A bound man speaks calmly to a king whose raised hand begins to sink, while dust blows across the desert outside
+en.alt: A bound man speaks calmly to a seated king who looks up at him and listens, while dust blows across the desert outside
 fa.title: خشم تو بیشتر به خودت آسیب می‌زند
 fa.blurb: بی‌گناهی که به مرگ محکوم شده، به پادشاه هشدار می‌دهد.
 fa.advice: رنج ستم برای ستمدیده زود به سر می‌رسد، اما گناهش بر گردن ستمگر می‌ماند.
 fa.today: امروز اگر خشمگین شدی، پیش از هر تصمیمی ده نفس آرام بکش.
-fa.alt: مردی دست‌بسته آرام با پادشاهی سخن می‌گوید که دست بالا برده‌اش را پایین می‌آورد و بیرون، باد بیابان خاک را می‌برد
+fa.alt: مردی دست‌بسته آرام با پادشاهی سخن می‌گوید که نشسته و به او گوش می‌دهد و بیرون، باد بیابان خاک را می‌برد
 A king ordered the death of a man who had done nothing wrong. “O king,” said the man, “do not harm yourself because of the anger that you have against me. For me this punishment will be over in one breath. But the sin of it will stay on you for ever.”
 The advice did the king good, and he spared the man’s life.
 پادشاهی فرمان داد بی‌گناهی را بکشند. مرد گفت: «ای پادشاه، برای خشمی که بر من داری به خودت آزار مرسان. این مجازات برای من در یک نفس به سر می‌آید، اما گناهش برای همیشه بر تو می‌ماند.»
@@ -938,12 +938,12 @@ en.blurb: The wisest man in the council sits silent while all the others talk.
 en.verse: “When a thing goes well without my meddling, it is not right for me to talk about it. But if I see a blind man and a well before him, it is a sin for me to sit in silence.”
 en.advice: When things are going well without you, be silent. When someone is walking into danger, it is wrong not to speak.
 en.today: In one conversation today, speak only if something needs to be put right.
-en.alt: King Nushirvan sits on a throne in a night-blue garden and wise men sit and stand around him.
+en.alt: King Nushirvan sits on a throne in a dark green garden and wise men sit and stand around him.
 fa.title: چرا بزرگمهر خاموش بود
 fa.blurb: داناترین مرد انجمن خاموش نشسته است و دیگران همه سخن می‌گویند.
 fa.advice: وقتی کاری بی تو درست پیش می‌رود خاموش باش. اما وقتی کسی به سوی خطر می‌رود، خاموش ماندن گناه است.
 fa.today: امروز در یک گفت‌وگو تنها وقتی حرف بزن که چیزی را باید درست کرد.
-fa.alt: انوشیروان در باغی به رنگ شب بر تخت نشسته و خردمندان دور او نشسته و ایستاده‌اند.
+fa.alt: انوشیروان در باغی سبز تیره بر تخت نشسته و خردمندان دور او نشسته و ایستاده‌اند.
 A group of wise men were discussing some matter before King Khosrow. Bozorgmehr, who was the greatest among them, was silent.
 “Why do you not speak with us about this?” they asked.
 “Viziers are like doctors,” he said, “and a doctor gives medicine only to the sick. When I see that your opinion is right, it would not be wise for me to say anything.”
@@ -1028,12 +1028,12 @@ en.blurb: A dervish lays his head on the threshold of the Kaaba and says what he
 en.verse: “At the door of the Kaaba I saw a beggar who spoke and wept sweetly: I do not say, accept my obedience. Draw the pen of pardon through my sins.”
 en.advice: Do not count your good deeds before God like a merchant who wants his price. Come with hope and ask for pardon.
 en.today: Ask someone’s pardon today without adding a word about your own merits.
-en.alt: Pilgrims in white stand with raised hands before the golden door of the Ka’ba, and one of them holds on to its threshold.
+en.alt: Pilgrims, most of them in white, stand with raised hands before the golden door of the Ka’ba, and one of them holds on to its threshold.
 fa.title: گدای درِ کعبه
 fa.blurb: درویشی سر بر آستان کعبه می‌گذارد و می‌گوید با خود چه آورده است.
 fa.advice: کارهای نیکت را پیش خدا مثل بازرگانی که بهای کالایش را می‌خواهد نشمار. با امید بیا و بخشش بخواه.
 fa.today: امروز از کسی عذر بخواه، بی آن که کلمه‌ای از خوبی‌های خودت بگویی.
-fa.alt: زائران سفیدپوش با دست‌های برافراشته روبه‌روی در طلایی کعبه ایستاده‌اند و یکی از آنان به درگاه آن چنگ زده است.
+fa.alt: زائران که بیشترشان سفیدپوش‌اند با دست‌های برافراشته روبه‌روی در طلایی کعبه ایستاده‌اند و یکی از آنان به درگاه آن چنگ زده است.
 Saadi saw a dervish who was rubbing his head on the threshold of the Kaaba. “O you who forgive, O you who are merciful,” he said, “you know what can come from a creature so unjust and so ignorant.”
 He had come to excuse himself for serving badly, for he had no obedience to lean on. Sinners repent of their sins, he said, but those who know God ask pardon even for their worship.
 “The pious want a reward for their obedience, and merchants want the price of their goods. I, your servant, have brought hope and not obedience. I have come to beg and not to trade. Do with me what is worthy of you.”
@@ -1174,12 +1174,12 @@ en.blurb: Everybody in the room is praising a great man, until he lifts his head
 en.verse: “To the eyes of the world I am good to look at, but my head hangs in shame for the ugliness inside me. People praise the peacock for its colours and patterns, and it is ashamed of its own ugly feet.”
 en.advice: Others see only your outside. When they praise you, remember what you know about yourself.
 en.today: When someone praises you today, say thank you, and think quietly of one thing you still have to learn.
-en.alt: A peacock spreads its tail in a garden and looks down at its feet, while men in a pavilion bow towards a quiet old man
+en.alt: A peacock spreads its tail in a garden and looks down at its feet, while men by a pavilion raise their hands in praise of an old man who bows his head
 fa.title: پای زشت طاووس
 fa.blurb: همه در مجلس از مرد بزرگی تعریف می‌کنند، تا آن که سرش را بلند می‌کند.
 fa.advice: دیگران فقط بیرون تو را می‌بینند. وقتی از تو تعریف می‌کنند، به یاد بیاور که خودت از خودت چه می‌دانی.
 fa.today: اگر امروز کسی از تو تعریف کرد، سپاس بگو و در دل به یک چیز فکر کن که هنوز باید یاد بگیری.
-fa.alt: طاووسی در باغ چتر گشوده و به پاهایش نگاه می‌کند و در ایوان مردانی رو به پیری خاموش سر خم کرده‌اند
+fa.alt: طاووسی در باغ چتر گشوده و به پاهایش نگاه می‌کند و کنار ایوان مردانی دست به ستایش پیری برداشته‌اند که سر به زیر انداخته است
 A great man was sitting in a gathering, and the people were praising him. They spoke of his fine qualities and went much too far.
 He raised his head and said: “I am what I know that I am.”
 You who count my good points, says the poem, see only what is outside. You do not know what is hidden.
@@ -1364,12 +1364,12 @@ en.blurb: A good man has a dream in which everything is the other way round.
 en.verse: “Of what use are your cloak, your coarse shirt and your patches? Keep yourself clear of shameful deeds. You have no need to wear a felt cap. Be a dervish in your ways, and wear a Tatar cap.”
 en.advice: Clothes and rank do not decide what a person is worth. It is what the heart leans towards.
 en.today: Ask yourself whose company you seek, and what you hope to get from it.
-en.alt: A sleeping man dreams of a king among flowers and angels in a garden above, and a man in a dervish cloak among flames below
+en.alt: A sleeping man dreams of a king among flowers and angels in a garden above, and a man in a dervish cloak suffering among flames
 fa.title: شاه در بهشت و پارسا در دوزخ
 fa.blurb: مرد نیکی خوابی می‌بیند که در آن همه چیز وارونه است.
 fa.advice: ارزش آدمی به جامه و مقام نیست، به آن است که دلش به کدام سو می‌رود.
 fa.today: از خودت بپرس همنشینی چه کسانی را می‌جویی و از آن چه می‌خواهی.
-fa.alt: مردی خفته در خواب می‌بیند که بالا پادشاهی در باغی میان گل‌ها و فرشتگان است و پایین مردی خرقه‌پوش میان شعله‌ها
+fa.alt: مردی خفته در خواب می‌بیند که بالا پادشاهی در باغی میان گل‌ها و فرشتگان است و مردی خرقه‌پوش میان شعله‌ها در عذاب است
 A good man saw in a dream a king in paradise and a holy man in hell.
 “What lifted this one up, and what brought that one down?” he asked. “People believed the opposite.”
 A voice came: “This king is in paradise because he loved the dervishes. This holy man is in hell because he kept close to kings.”
@@ -1412,12 +1412,12 @@ en.blurb: A hermit invited by the king wants to look thin and holy, and he takes
 en.verse: “The one whom I took to be all kernel, like a pistachio, was skin upon skin, like an onion. Holy men whose faces are turned to people say their prayers with their backs to Mecca.”
 en.advice: Whoever plays the holy man for others has turned his back on God. When you call upon God, know no one but him.
 en.today: Stop once today when you are about to seem better, sicker or busier than you are.
-en.alt: Alone in his cell a hermit lifts a small cup of medicine, a letter with the king’s seal beside him and an onion on the floor
+en.alt: In his cell a hermit drinks a small cup of medicine while a courtier stands at the door, a letter with the king’s seal beside him and an onion on the floor
 fa.title: عابدی مثل پیاز
 fa.blurb: پادشاه عابدی را فرامی‌خواند و او برای لاغر و پارسا نمودن دارویی می‌خورد.
 fa.advice: کسی که برای مردم پارسایی می‌کند پشتش به خداست. وقتی خدا را می‌خوانی، جز او کسی را نشناس.
 fa.today: امروز یک بار که می‌خواهی خودت را بهتر، بیمارتر یا گرفتارتر از آنچه هستی نشان دهی، دست نگه دار.
-fa.alt: عابدی تنها در حجره‌اش جام کوچک دارو را بلند کرده و نامه‌ای با مهر شاه و پیازی کنارش بر زمین است
+fa.alt: عابدی در حجره‌اش جام کوچک دارو را می‌نوشد، درباری‌ای دم در ایستاده و نامه‌ای با مهر شاه و پیازی کنارش بر زمین است
 A king sent for a hermit. “I shall take a medicine that makes me weak,” thought the hermit. “Then perhaps the king will believe in me even more.”
 They say that the medicine was deadly. He took it and died.
 پادشاهی عابدی را به حضور خواست. عابد با خود گفت: «دارویی بخورم تا ناتوان شوم، شاید اعتقاد شاه به من بیشتر شود.»
@@ -1529,12 +1529,12 @@ en.blurb: A man has given up his bad life, but people still talk about him as be
 en.verse: “By excuse and repentance you can escape God’s punishment, but you cannot escape people’s tongues. It is better to be good and be called bad by people than to be bad and be thought good.”
 en.advice: Be glad if you are better than your name. It is much worse when your name is better than you are.
 en.today: Let one false remark about you pass today, and go on doing what is right.
-en.alt: A young man in a new dervish cloak kneels and complains before an old master, while three men whisper at the gate
+en.alt: A young man in a blue robe kneels and complains before an old master, while three men whisper at the gate
 fa.title: بهتر از آن که می‌پندارند
 fa.blurb: مردی زندگی بدش را رها کرده است، اما مردم هنوز مثل پیش از او حرف می‌زنند.
 fa.advice: اگر از نام خودت بهتری، شاد باش. بسیار بدتر آن است که نامت از خودت بهتر باشد.
 fa.today: امروز از کنار یک حرف نادرست دربارهٔ خودت بگذر و کار درستت را ادامه بده.
-fa.alt: جوانی با خرقهٔ نو پیش پیری زانو زده و شکایت می‌کند و سه مرد کنار دروازه پچ‌پچ می‌کنند
+fa.alt: جوانی با جامهٔ آبی پیش پیری زانو زده و شکایت می‌کند و سه مرد کنار دروازه پچ‌پچ می‌کنند
 A man had lost his way in forbidden things. Then God’s mercy held a lamp before his feet, and he found his way into the circle of the dervishes. By their blessing and their honest breath his bad habits turned into good ones.
 He had given up his desires, but the tongues of the gossips were as long as ever. “He is what he always was,” they said. “You cannot trust his piety.”
 At last he could bear it no longer, and he complained to the master. “How can you be thankful enough for this blessing,” answered the master, “that you are better than they think you are?”
@@ -1940,12 +1940,12 @@ en.blurb: Some rough men insult and beat a dervish, and he goes to his master to
 en.verse: “A wide sea is not muddied by a stone. The man of God who takes offence is still shallow water. Brother, since you will be dust one day, become dust before you are dust.”
 en.advice: Whoever wears the cloak of patience must also bear blows. The deeper you are, the less a stone can trouble you.
 en.today: When someone throws a hard word at you, count slowly to ten and let it sink.
-en.alt: A dervish with a torn cloak kneels before his master on the shore, and behind them a stone falls into a great calm sea
+en.alt: A dervish with a torn cloak kneels before his master on the shore, who points to a stone falling into a great calm sea
 fa.title: دریا و سنگ
 fa.blurb: گروهی اوباش به درویشی ناسزا می‌گویند و کتکش می‌زنند و او پیش پیرش شکایت می‌برد.
 fa.advice: هر که خرقهٔ شکیبایی می‌پوشد باید آزار را هم تاب بیاورد. هر چه ژرف‌تر باشی، سنگ کمتر تیره‌ات می‌کند.
 fa.today: اگر کسی حرف تندی به سویت انداخت، آهسته تا ده بشمار و بگذار ته‌نشین شود.
-fa.alt: درویشی با خرقهٔ پاره کنار ساحل پیش پیرش زانو زده و پشت سرشان سنگی در دریایی آرام و بزرگ می‌افتد
+fa.alt: درویشی با خرقهٔ پاره کنار ساحل پیش پیرش زانو زده و پیر سنگی را نشان می‌دهد که در دریایی آرام و بزرگ می‌افتد
 A band of ruffians turned on a dervish. They said shameful things to him, beat him and hurt him.
 He could not bear it, and he went to the master of his order and told him what had happened.
 “My son,” said the master, “the dervish’s cloak is the garment of acceptance. Whoever wears it and cannot bear it when things go against him is a pretender, and the cloak is forbidden to him.”
@@ -2234,7 +2234,7 @@ en.blurb: King Ardashir asks an Arab doctor how much food a person needs in a da
 en.verse: “We eat in order to live and to remember God. You believe that we live in order to eat.”
 en.advice: Food is there for life, not life for food. What you eat beyond your need, you only have to carry.
 en.today: Put a little less on your plate than usual, and notice whether you miss it.
-en.alt: A doctor holds up a small pair of scales with food before King Ardashir on his throne, beside a table full of dishes
+en.alt: A doctor holds up a small pair of scales with food before King Ardashir on his throne, before a cloth spread with dishes
 fa.title: خوراک یک روزِ شاه
 fa.blurb: اردشیر بابکان از حکیمی عرب می‌پرسد آدم روزی چه اندازه باید بخورد.
 fa.advice: خوراک برای زندگی است، نه زندگی برای خوراک. هر چه بیش از نیازت بخوری، فقط بارش را می‌کشی.
@@ -2307,7 +2307,7 @@ en.blurb: Some Sufis owe a grocer money, and every day he comes to shout at them
 en.verse: “It is better to do without the rich man’s kindness than to bear the rudeness of his doorkeepers. It is better to die longing for meat than to face the ugly demands of the butchers.”
 en.advice: It is easier to put off your stomach than a man to whom you owe money. Do without rather than buy on credit.
 en.today: Leave something unbought today that you would have had to pay for later.
-en.alt: An angry grocer with an account book shakes his finger at a row of Sufis who sit with bowed heads
+en.alt: An angry grocer with an account book shakes his finger at a row of Sufis who sit with bowed heads around their old master
 fa.title: بقّال واسط
 fa.blurb: چند صوفی به بقّالی بدهکارند و او هر روز می‌آید و درشتی می‌کند.
 fa.advice: شکم را آسان‌تر می‌شود امروز و فردا کرد تا طلبکار را. چیزی نخوردن بهتر از نسیه خوردن است.
@@ -2570,12 +2570,12 @@ en.blurb: On a winter night a king wants to sleep in a farmer’s house, and his
 en.verse: “The sultan’s rank and splendour lost nothing when he turned to a farmer’s guest room. But the tip of the farmer’s cap reached the sun, because a sultan like you cast his shadow over his head.”
 en.advice: A great person loses nothing by visiting a simple one, but the simple one gains an honour he will never forget.
 en.today: Visit or call someone who would never expect it from you.
-en.alt: In the snow a farmer kisses the ground and offers food to a king and his men beside a small lighted house
+en.alt: In the snow a farmer kneels with a tray of food before a king on horseback and his men; a small lighted house stands on the hill
 fa.title: شاه در خانهٔ دهقان
 fa.blurb: شبی زمستانی شاه می‌خواهد در خانهٔ دهقانی بماند و وزیر مخالف است.
 fa.advice: بزرگ با سر زدن به خانهٔ آدم ساده چیزی از دست نمی‌دهد، اما برای آن آدم افتخاری است که فراموش نمی‌کند.
 fa.today: به کسی سر بزن یا زنگ بزن که هیچ انتظارش را از تو ندارد.
-fa.alt: در برف، دهقانی کنار خانهٔ کوچک و روشنش زمین را می‌بوسد و برای شاه و همراهانش غذا آورده است
+fa.alt: در برف، دهقانی با سینی غذا پیش شاه سواره و همراهانش زانو زده و خانهٔ کوچک و روشنش بر تپه پیداست
 One winter a king was out hunting with a few of his courtiers, and they came far away from any town. When night fell, they saw a farmer’s house. “Let us go there for the night,” said the king, “and be out of the cold.”
 “It does not suit the rank of a king to take shelter in a farmer’s house,” said one of the viziers. “Let us put up our tents here and light a fire.”
 The farmer heard of it. He prepared what food he had, brought it to them and kissed the ground. “The sultan’s high rank would not have sunk,” he said, “but they did not want the farmer’s rank to rise.”
@@ -2595,12 +2595,12 @@ en.blurb: A king asks a rich beggar for a loan, and the beggar has one excuse af
 en.verse: “When a thing cannot be done gently, it ends in harshness, there is no other way. Whoever does not spare anything for himself deserves that no one should spare him.”
 en.advice: Whoever refuses every kind request will in the end be made to give. A miser gets no pity, because he has none, not even for himself.
 en.today: Do at once what someone has asked you kindly to do, before they have to ask again.
-en.alt: A ragged beggar argues with a king on his throne while a servant carries in his chest of coins
+en.alt: A ragged beggar argues with a king on his throne while two servants carry in his chest of coins
 fa.title: گدایی که از شاه داراتر بود
 fa.blurb: شاهی از گدایی ثروتمند وام می‌خواهد و گدا پی‌درپی بهانه می‌آورد.
 fa.advice: کسی که هیچ خواهشِ نرمی را نپذیرد سرانجام به زور می‌دهد. به بخیل کسی رحم نمی‌کند، چون او به خودش هم رحم ندارد.
 fa.today: کاری را که کسی با مهربانی از تو خواسته همین حالا انجام بده، پیش از آن که دوباره بگوید.
-fa.alt: گدایی ژنده‌پوش با شاهی که بر تخت نشسته بگومگو می‌کند و خدمتکاری صندوق سکه‌هایش را می‌آورد
+fa.alt: گدایی ژنده‌پوش با شاهی که بر تخت نشسته بگومگو می‌کند و دو خدمتکار صندوق سکه‌هایش را می‌آورند
 People tell of a dreadful beggar who had piled up great riches. A king said to him: “They say that you have money without end. We have an important matter before us. If you help us with a part of it, we shall pay it back with thanks when the taxes come in.”
 “Lord of the earth,” said the beggar, “it is not worthy of a great king to soil his hand with the money of a beggar like me. I have scraped it together grain by grain.”
 “That does not matter,” said the king. “I am giving it to unbelievers. Unclean things go to the unclean.” Mortar may be dirty too, he told him, but one uses it to stop up the holes of a privy.
@@ -2695,12 +2695,12 @@ en.blurb: A creature with a thousand feet meets a man who has none.
 en.verse: “When the enemy who takes our life comes after us, fate ties the legs of the running horse. In the moment when the enemy has caught up, it is useless to draw even the bow of the Kayanid kings.”
 en.advice: When our hour has come, neither speed nor strength can help us. So do not be too proud of what you can do.
 en.today: Do today the one thing you would be sorry to have left undone.
-en.alt: A man without hands and feet sits on the road beside a millipede, and a holy man stops in wonder
+en.alt: A man without hands and feet sits on the road beside a dead millipede, and a holy man stops in wonder
 fa.title: هزار پا هم بس نبود
 fa.blurb: جانوری با هزار پا به مردی می‌رسد که دست و پا ندارد.
 fa.advice: وقتی اجل برسد، نه تندی به کار می‌آید و نه زور. پس به توانایی خودت زیاد مغرور نباش.
 fa.today: کاری را که اگر نکنی حسرتش را می‌خوری همین امروز انجام بده.
-fa.alt: مردی بی‌دست‌وپا بر راه نشسته و هزارپایی کنار اوست و صاحبدلی با شگفتی ایستاده است
+fa.alt: مردی بی‌دست‌وپا بر راه نشسته و هزارپایی مرده کنار اوست و صاحبدلی با شگفتی ایستاده است
 A man whose hands and feet had been cut off killed a millipede.
 A holy man was passing by. “Glory be to God!” he said. “It had a thousand feet, and yet when its hour came, it could not run away from a man without hands and feet.”
 مردی که دست و پایش بریده بود هزارپایی را کشت.
@@ -2862,12 +2862,12 @@ en.blurb: A clever young man never opens his mouth in learned company, and his f
 en.verse: “Have you not heard that a Sufi was hammering a few nails into his sandals? An officer took hold of his sleeve and said, ‘Come and shoe my horse!’”
 en.advice: Show a little of what you know, and people will expect much more. It is no shame to be quiet when you are not sure.
 en.today: Say calmly once today, “I do not know that.”
-en.alt: A Sufi with a hammer and a sandal in his hand looks up in alarm at an officer who pulls his sleeve and points to a horse
+en.alt: A Sufi with a hammer in his hand and a sandal before him looks up in alarm at an officer who pulls his sleeve and points to a horse
 fa.title: جوانی که در جمع دانایان خاموش بود
 fa.blurb: جوانی دانا در جمع دانشمندان لب باز نمی‌کند و پدرش سبب را می‌پرسد.
 fa.advice: اندکی از دانسته‌هایت را نشان بده تا بسیار بیشتر از تو بخواهند. وقتی مطمئن نیستی، خاموشی ننگ نیست.
 fa.today: امروز یک بار با آرامش بگو: «این را نمی‌دانم.»
-fa.alt: صوفی‌ای با چکش و کفشی در دست، هراسان به سرهنگی نگاه می‌کند که آستینش را می‌کشد و اسبش را نشان می‌دهد
+fa.alt: صوفی‌ای با چکشی در دست و کفشی پیش رو، هراسان به سرهنگی نگاه می‌کند که آستینش را می‌کشد و اسبش را نشان می‌دهد
 A sensible young man had learned a great deal, but he was shy by nature. When he sat among scholars, he did not say a word.
 “My son,” his father said once, “you too should say what you know.”
 “I am afraid,” said the son, “that they will ask me about something I do not know, and that I shall be put to shame.”
@@ -2885,12 +2885,12 @@ en.blurb: A famous scholar argues with a man who has no faith, and then simply w
 en.verse: “If neither the Quran nor the words of the Prophet will free you from a man, the answer to him is that you give him no answer.”
 en.advice: Arguing is useless when the two sides share no common ground. Then silence is the best answer.
 en.today: Leave one argument today that can lead nowhere, without having the last word.
-en.alt: In a mosque courtyard an old scholar with his book under his arm turns away from a man who goes on talking
+en.alt: In a mosque courtyard an old scholar holding his book to his chest turns away from a man who goes on talking
 fa.title: دانشمندی که بحث را رها کرد
 fa.blurb: دانشمندی نامدار با مردی بی‌دین بحث می‌کند و ناگهان برمی‌گردد و می‌رود.
 fa.advice: وقتی دو نفر هیچ پایهٔ مشترکی ندارند، بحث بی‌فایده است. آن وقت خاموشی بهترین پاسخ است.
 fa.today: امروز بحثی را که به جایی نمی‌رسد رها کن، بی آن که حرف آخر را بزنی.
-fa.alt: در حیاط مسجد دانشمندی پیر با کتابی زیر بغل از مردی که همچنان حرف می‌زند روی برمی‌گرداند
+fa.alt: در حیاط مسجد دانشمندی پیر که کتابش را به سینه گرفته از مردی که همچنان حرف می‌زند روی برمی‌گرداند
 A respected scholar got into an argument with a heretic. He could not get the better of him with his proofs, so he gave up the fight and went away.
 “You have so much learning,” someone said to him. “Had you no proof left against a man without faith?”
 “My learning is the Quran, the sayings of the Prophet and the words of the masters,” he answered. “He does not believe in them and does not listen to them. So what use is it to me to listen to his unbelief?”
@@ -3267,12 +3267,12 @@ en.blurb: A learned man suffers insults for the sake of love, and Saadi advises 
 en.verse: “If you cannot live without someone, you must bear it when he hurts you. A friend does not cry for protection from a friend; I have set my heart on whatever pleases him. Whether he calls me to him kindly or drives me off in anger, he knows best.”
 en.advice: For the one who loves, it is easier to bear unkindness than to do without the beloved. Good advice does not change that.
 en.today: Listen to a friend’s trouble today without offering a solution.
-en.alt: A scholar with books beside him gently pushes away Saadi’s hand, while two passers-by whisper about him
+en.alt: A scholar with books beside him raises his palm to stop Saadi, who lays a hand on his arm, while two passers-by whisper about him
 fa.title: دانشمندی که رازش فاش شد
 fa.blurb: مردی دانشمند به خاطر عشق آزار می‌بیند و سعدی پندش می‌دهد که به فکر آبروی خود باشد.
 fa.advice: برای عاشق، تحمل نامهربانی یار آسان‌تر از ندیدن اوست. پند خوب هم این را عوض نمی‌کند.
 fa.today: امروز به درد دل دوستی گوش بده، بی آن که راه‌حلی پیش پایش بگذاری.
-fa.alt: دانشمندی با کتاب‌هایی در کنارش دست سعدی را آرام پس می‌زند و دو رهگذر درباره‌اش پچ‌پچ می‌کنند
+fa.alt: دانشمندی با کتاب‌هایی در کنارش کف دست را پیش سعدی که بازویش را گرفته بالا آورده است و دو رهگذر درباره‌اش پچ‌پچ می‌کنند
 Saadi knew a learned man who had fallen in love, and the secret had come out. He suffered a great deal of harshness and bore it with endless patience.
 Once Saadi said to him gently: “I know that there is nothing base in this love of yours. Even so, it is not worthy of a scholar to let people suspect him and to put up with the insults of the rude.”
 “My friend,” said the man, “stop reproaching me. I have often thought about the advice that you give. But it is easier for me to bear this unkindness than to bear not seeing the one I love. The wise say that it is easier to set your heart on a struggle than to take your eyes from the sight.”
@@ -3542,12 +3542,12 @@ en.blurb: Saadi meets the merriest young man of his circle again after many year
 en.verse: “When you have grown old, leave childhood alone; leave play and jokes to the young. Do not look for a youth’s high spirits in an old man, for water that has flowed away does not come back to the stream.”
 en.advice: Every age has its own time, and what is past does not return. Do not play at being young when you are old.
 en.today: Name one thing that suits your age now and that you could not have done ten years ago.
-en.alt: Saadi speaks to a tired man at the door of his house, with small children pulling at his robe
+en.alt: Saadi in a doorway speaks to a tired man in patched clothes, with small children climbing on him and pulling at his robe
 fa.title: وقتی خنده تمام شد
 fa.blurb: سعدی پس از سال‌ها شادترین جوان جمعشان را دوباره می‌بیند.
 fa.advice: هر سنی وقت خودش را دارد و آنچه گذشت بازنمی‌گردد. در پیری ادای جوانی را درنیاور.
 fa.today: یک چیز را نام ببر که به سن امروزت می‌آید و ده سال پیش از تو برنمی‌آمد.
-fa.alt: سعدی کنار در خانه‌ای با مردی خسته سخن می‌گوید و بچه‌های کوچک دامن مرد را می‌کشند
+fa.alt: سعدی در آستانهٔ دری با مردی خسته و وصله‌پوش سخن می‌گوید و بچه‌های کوچک دامن مرد را می‌کشند
 In the merry circle of Saadi’s friends there was a quick, charming, laughing young man with a sweet tongue. No sorrow of any kind ever came into his heart, and his lips never closed for laughing.
 Some time went by in which they did not meet. When Saadi saw him again, he had taken a wife, and children had come. The root of his joy was cut, and the rose of his desires had withered.
 “How are you?” asked Saadi. “What has happened to you?” “Since I have had children,” he said, “I have not been a child any more.”
@@ -3640,12 +3640,12 @@ en.blurb: A vizier sends his slow-witted son to a learned man to be made clever.
 en.verse: “Wash a dog in all the seven seas: when it gets wet, it only becomes dirtier. Take the donkey of Jesus to Mecca: when it comes back, it is still a donkey.”
 en.advice: Teaching works where there is something for it to work on. Saadi thinks that no polish can make bad iron shine.
 en.today: Stop forcing one thing that does not suit you, and spend that time on something for which you have a gift.
-en.alt: A worn-out scholar throws up his hands before a vizier, while a boy balances a book on his head
+en.alt: A worn-out scholar kneels before a vizier and holds out his hands, while a boy balances a book on his head
 fa.title: آموزگاری که درماند
 fa.blurb: وزیری پسر کودنش را پیش دانشمندی می‌فرستد تا عاقل شود.
 fa.advice: آموزش در کسی اثر می‌کند که مایه‌اش را داشته باشد. به نظر سعدی، آهن بدگوهر با هیچ صیقلی خوب نمی‌شود.
 fa.today: در کاری که به تو نمی‌آید بیهوده زور نزن و آن وقت را صرف کاری کن که استعدادش را داری.
-fa.alt: دانشمندی خسته پیش وزیر دست‌ها را به نشانهٔ درماندگی بالا برده و پسری کتابی را روی سرش گذاشته است
+fa.alt: دانشمندی خسته پیش وزیر زانو زده و دست‌ها را به درماندگی گشوده و پسری کتابی را روی سرش گذاشته است
 A vizier had a dull son. He sent him to a learned man with the words: “Educate this boy, and perhaps he will become clever.”
 The scholar taught him for a long time, but it had no effect. In the end he sent someone to the father with this message: “Your son is not becoming clever, and he has driven me mad.”
 Where the metal is good to begin with, says Saadi, training will leave its mark. But nobody can polish iron that is bad at heart.
@@ -4026,12 +4026,12 @@ en.blurb: A young man who pulls up trees with his hands guards Saadi on a danger
 en.verse: “Not everyone who can split a hair with an arrow that bites through armour will stand his ground on the day the warriors attack. Send a man who knows the work to a heavy task. He will bring a raging lion into the loop of his rope.”
 en.advice: Strength and big words are not the same as experience. For hard work choose someone who has been through it before.
 en.today: Ask somebody with experience about a thing that you have only ever done in your head.
-en.alt: Two robbers with a club and a stone rise from behind a hill; the strong young man drops his bow in fear beside the old poet.
+en.alt: Two robbers with a stick and a mallet rise from behind a hill; the strong young man drops his bow in fear beside the old poet.
 fa.title: پهلوان سایه‌پرورده
 fa.blurb: جوانی که درخت را با دست از جا می‌کند، در راهی پرخطر نگهبان سعدی است.
 fa.advice: زور بازو و لاف زدن با آزمودگی یکی نیست. کار دشوار را به کسی بسپار که پیش‌تر از پس آن برآمده باشد.
 fa.today: دربارهٔ کاری که فقط در خیال انجامش داده‌ای، از آدمی کارآزموده بپرس.
-fa.alt: دو راهزن با چوب و کلوخ از پشت تپه سر برآورده‌اند؛ جوان زورمند از ترس کمانش را انداخته و سعدی کنارش ایستاده است.
+fa.alt: دو راهزن با چوب و کلوخ‌کوب از پشت تپه سر برآورده‌اند؛ جوان زورمند از ترس کمانش را انداخته و سعدی کنارش ایستاده است.
 One year Saadi was travelling from Balkh of Bamiyan, and the road was full of robbers. A young man came along to guard him. He could handle shield, bow and every weapon. Ten strong men together had to string his bow, and no wrestler had ever put his back on the ground. But he had grown up rich and in the shade. He had never heard the war drums or seen the flash of horsemen’s swords.
 The two of them ran along together. Every old wall in his way the young man pushed over, and every big tree he tore up with his hands. “Where is the elephant?” he boasted. “Let it see the shoulders of a hero! Where is the lion? Let it see the grip of a man!”
 Just then two Hindus put their heads up from behind a rock and wanted to kill them. One had a stick in his hand, and the other a mallet for breaking clods under his arm. “What are you waiting for?” said Saadi. “Show us your courage. The enemy has walked to his grave on his own feet!”

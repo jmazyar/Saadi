@@ -1,21 +1,13 @@
 {
- "page": "File:The Traveler and the Dervish.jpg",
+ "page": "abraham-painted.webp",
+ "painted": true,
  "crop": [
-  24,
-  48,
-  1785,
-  2537
+  0,
+  0,
+  1024,
+  1536
  ],
- "panel": null,
- "fresh": 0.5,
- "border": "grey",
- "whole": true,
- "credit": {
-  "title": "The Traveler and the Dervish, from a Gulistan of Sa'di",
-  "artist": "possibly Hajji Muhammad",
-  "date": "1486",
-  "place": "",
-  "licence": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:The_Traveler_and_the_Dervish.jpg"
- }
+ "panel": "tr",
+ "fresh": 0,
+ "border": "grey"
 }

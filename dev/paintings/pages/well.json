@@ -1,21 +1,13 @@
 {
- "page": "File:Rustam Rescues Bizhan from the Pit, Page from a Manuscript of the Shahnama (Book of Kings) LACMA M.73.5.434.jpg",
+ "page": "well-painted.webp",
+ "painted": true,
  "crop": [
-  48,
-  38,
-  3763,
-  4186
+  0,
+  0,
+  1024,
+  1536
  ],
- "panel": null,
- "fresh": 0.5,
- "border": "lapis",
- "whole": true,
- "credit": {
-  "title": "Rustam rescues Bizhan from the pit, page from a Shahnama",
-  "artist": "",
-  "date": "1570-1580",
-  "place": "Los Angeles County Museum of Art, M.73.5.434",
-  "licence": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Rustam_Rescues_Bizhan_from_the_Pit,_Page_from_a_Manuscript_of_the_Shahnama_(Book_of_Kings)_LACMA_M.73.5.434.jpg"
- }
+ "panel": "tl",
+ "fresh": 0,
+ "border": "lapis"
 }

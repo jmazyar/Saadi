@@ -8,12 +8,12 @@ en.blurb: All night the guests take care of the candle, and then the sun comes u
 en.verse: “Now that the true dawn has put the crown of the horizon on its head and given its rays to the world, the candle has no more worth.”
 en.advice: Saadi warns those who burn themselves up for wealth and position: the people who gather round them for it will turn away when it is gone. Gather what stays yours.
 en.today: Spend an hour today on something that nobody pays or praises you for, but that you know is right.
-en.alt: Guests turn away from a candle on a brass stand, as the first light of the sun comes through the arch
+en.alt: A young man blows out a candle on a brass stand, as the first light of the sun comes through the arch
 fa.title: شمع و سپیده‌دم
 fa.blurb: مهمانان همهٔ شب از شمع مراقبت می‌کنند، تا آن که آفتاب می‌دمد.
 fa.advice: سعدی به کسی که خود را برای مال و جاه می‌سوزاند هشدار می‌دهد: آنان که برای این‌ها گردش جمع شده‌اند، وقتی تمام شود روی می‌گردانند. چیزی بیندوز که برایت بماند.
 fa.today: امروز ساعتی را به کاری بده که کسی برایش پول یا آفرین نمی‌دهد، ولی می‌دانی درست است.
-fa.alt: مهمانان از شمعی بر پایه‌ای برنجی روی می‌گردانند و نخستین پرتو آفتاب از طاق به درون می‌تابد
+fa.alt: جوانی شمعی را بر پایه‌ای برنجی خاموش می‌کند و نخستین پرتو آفتاب از طاق به درون می‌تابد
 In his first sermon Saadi asks his listeners to look at a candle. All night it stands on its brass dish like a sultan. People sit around it, enjoy it, and take good care of it.
 Then the true dawn breaks. At once the same people blow at the flame and cut off the candle’s head. “How strange!” someone says to them. “All night you were its servants. What has happened?”
 “The candle was dear to us as long as it burned itself up and gave us light,” they answer. “Now the sun is here. What use is a candle, and what is it to us?”
@@ -60,12 +60,12 @@ en.blurb: A holy man’s knee hurts, and he is alone. Why does he not make himse
 en.verse: “I am not alone, for God, great and glorious, is present.”
 en.advice: How we behave when nobody sees us shows who we are. For the one who knows God, there is no moment without a witness.
 en.today: Do something today just as carefully as if someone were watching.
-en.alt: An old man sits upright on a mat in an empty room, one hand on his aching knee
+en.alt: An old man sits upright on a mat in a bare room, one hand on his aching knee, while a visitor speaks to him from the door
 fa.title: پیری که پایش را دراز نکرد
 fa.blurb: زانوی مرد بزرگی درد می‌کند و تنهاست. پس چرا راحت نمی‌نشیند؟
 fa.advice: رفتار ما وقتی کسی نمی‌بیند نشان می‌دهد که هستیم. برای خداشناس هیچ لحظه‌ای بی‌گواه نیست.
 fa.today: امروز کاری را چنان با دقت انجام بده که انگار کسی تماشایت می‌کند.
-fa.alt: پیرمردی در اتاقی خالی راست بر حصیری نشسته و دست بر زانوی دردمندش گذاشته است
+fa.alt: پیرمردی در اتاقی خالی راست بر حصیری نشسته و دست بر زانوی دردمندش گذاشته است و کسی از در با او سخن می‌گوید
 A great and pious man had a pain in his knee. “Stretch out your leg for a while,” people said to him. “You are alone, after all.”
 “I am not alone,” he answered. “God is here, and I would be ashamed to forget good manners in His presence.”
 مرد بزرگ و پارسایی زانودرد داشت. به او گفتند: «کمی پایت را دراز کن. تو که تنهایی.»
@@ -246,12 +246,12 @@ en.blurb: An arrow hits a bird, and the bird asks it: how could you reach me up 
 en.verse: “Something of yours was put into us, and that is what brought us to you.”
 en.advice: Saadi means that God has put something of Himself into us, and it leads us to Him. Know yourself, and you will find the way.
 en.today: Sit quietly for five minutes today and ask yourself what you really long for.
-en.alt: A white bird in the blue sky turns its head to look at the feathered arrow beside it, above golden hills
+en.alt: A white bird in the evening sky turns its head to look at the feathered arrow that has struck it, and the archer stands on the hills below
 fa.title: مرغ و تیر
 fa.blurb: تیری به مرغی می‌خورد و مرغ می‌پرسد: تو چگونه به من رسیدی؟
 fa.advice: منظور سعدی این است که خدا چیزی از خود در ما نهاده و همان ما را به او می‌رساند. خودت را بشناس تا راه را پیدا کنی.
 fa.today: امروز پنج دقیقه آرام بنشین و از خودت بپرس دلت به راستی در آرزوی چیست.
-fa.alt: مرغی سفید در آسمان آبی سر برگردانده و به تیر پرداری در کنارش نگاه می‌کند، بالای تپه‌های زرین
+fa.alt: مرغی سفید در آسمان غروب سر برگردانده و به تیر پرداری که بر تنش نشسته نگاه می‌کند و تیرانداز پایین بر تپه ایستاده است
 Someone shot an arrow at a bird, and it struck. The bird looked back and asked the arrow: “How could you reach me?”
 “They put something of yours into me,” said the arrow, “and that is what brought me to you. It was you who drew me to yourself.” The arrow was winged with a bird’s feathers.
 So it is with us, says Saadi. God has put a jewel into you, for He breathed His spirit into man. That is the key to His house. When you know yourself, you know Him.
@@ -384,12 +384,12 @@ en.blurb: A ruler sends for a purse of gold that a dead man left behind. The gua
 en.verse: “This gold is not mine; it belongs to this child.”
 en.advice: Kings are the fathers of orphans, says Saadi, and should care for them better than a father. Never take from one who cannot defend himself.
 en.today: Make sure today that someone gets what belongs to them.
-en.alt: A bearded man in a blue robe brings a small boy before a king who sits on a carpet in his palace.
+en.alt: A bearded man in a blue robe brings a boy before a king who sits on a carpet in his palace.
 fa.title: زر یتیم
 fa.blurb: حاکم کیسهٔ زری را می‌خواهد که از مرده‌ای مانده است. وصی زر را می‌آورد و کودک را هم.
 fa.advice: سعدی می‌گوید پادشاهان پدر یتیمان‌اند و باید بهتر از پدر غمخوارشان باشند. هرگز از کسی که نمی‌تواند از خودش دفاع کند چیزی نگیر.
 fa.today: امروز کاری کن که حق کسی به دستش برسد.
-fa.alt: مردی ریش‌دار با جامهٔ آبی پسربچه‌ای را پیش پادشاهی می‌آورد که در کاخش بر فرش نشسته است.
+fa.alt: مردی ریش‌دار با جامهٔ آبی پسری را پیش پادشاهی می‌آورد که در کاخش بر فرش نشسته است.
 A man died and left a purse of gold and a little child. The ruler of that time sent to the guardian and demanded the gold.
 The guardian put the gold into the child’s arms and brought them both to the ruler. “This gold is not mine,” he said. “It belongs to this child. If you want it, take it from him, so that you can give it back to him on the Day of Judgement.”
 The ruler was shaken by these words. He wept and kissed the child’s head and eyes. “How could I bear the burden of such a wrong on that day?” he said. He sent the gold back to the guardian, and ordered bread, clothes and all that the child needed until he was grown.
@@ -518,12 +518,12 @@ en.blurb: A king is worried about the Day of Judgement and asks a hermit what to
 en.verse: “Fear God today, and do not be afraid tomorrow.”
 en.advice: Worry about the future helps nobody. Do what is right now, and you need not be afraid later.
 en.today: Turn one worry about tomorrow into something that you do today.
-en.alt: A prince with a shield sits between two bearded hermits, one with a lute, under a great tree by the water.
+en.alt: A prince with a shield sits between two hermits, one of them with a lute, under a great tree by the water.
 fa.title: امروز بترس
 fa.blurb: پادشاهی نگران روز قیامت است و از زاهدی چاره می‌جوید.
 fa.advice: نگرانی از آینده به درد کسی نمی‌خورد. حالا کار درست را بکن تا بعد نترسی.
 fa.today: امروز یکی از نگرانی‌هایت برای فردا را به یک کار تبدیل کن و انجامش بده.
-fa.alt: شاهزاده‌ای با سپرش زیر درختی بزرگ در کنار آب میان دو زاهد ریش‌دار نشسته که یکی سازی در دست دارد.
+fa.alt: شاهزاده‌ای با سپرش زیر درختی بزرگ در کنار آب میان دو زاهد نشسته که یکی سازی در دست دارد.
 “I am very troubled by the terror of the Day of Judgement,” said a king to a hermit.
 “Fear God today,” said the hermit, “and do not be afraid tomorrow.”
 پادشاهی به زاهدی گفت: «از هول قیامت سخت نگرانم.»
@@ -660,12 +660,12 @@ en.blurb: A vizier sends Saadi five questions and five hundred dinars. On the ro
 en.verse: “Sir, you have sent me an honour and gold. May your wealth increase and your enemy be trodden down! For every dinar may you have a year of life, so that you may stay for three hundred and fifty years.”
 en.advice: Dishonesty comes to light, even without an accusation. A wise man can say it so gently and wittily that everyone understands.
 en.today: If you have to point out someone’s mistake today, find a way that does not shame them.
-en.alt: Saadi sits writing in his dervish house in Shiraz, birds pecking grain around him, while a messenger with a purse looks away
+en.alt: Saadi sits writing on a carpet outside his dervish house in Shiraz, birds pecking grain around him, while a messenger with a purse looks away
 fa.title: پنج پرسش صاحب‌دیوان
 fa.blurb: صاحب‌دیوان پنج پرسش و پانصد دینار برای سعدی می‌فرستد. در راه فکر زیرکانه‌ای به سر پیک می‌زند.
 fa.advice: نادرستی بی آن که کسی فریاد بزند هم آشکار می‌شود. دانا آن را چنان نرم و نکته‌سنج می‌گوید که همه می‌فهمند.
 fa.today: امروز اگر باید اشتباه کسی را بگویی، راهی پیدا کن که شرمنده‌اش نکند.
-fa.alt: سعدی در خانقاهش در شیراز می‌نویسد، پرندگان گردش دانه می‌چینند و پیکی با کیسهٔ زر نگاهش را می‌دزدد
+fa.alt: سعدی بر فرشی بیرون خانقاهش در شیراز می‌نویسد، پرندگان گردش دانه می‌چینند و پیکی با کیسهٔ زر نگاهش را می‌دزدد
 Shams al-Din, the great vizier, sent Saadi a letter with five questions. Which is better, a demon or a man? What should I do with an enemy who will not become my friend? Who is better, one who has made the pilgrimage or one who has not? Who is better, a descendant of Ali or an ordinary man? And will you accept this turban and these five hundred dinars, for your birds?
 In Isfahan the messenger thought: “I have often seen the master send Saadi loads of gold, and he would not take it. He only took a little for the birds’ grain. So let me count as one of the birds!” He took out a hundred and fifty dinars and left them in a merchant’s shop. When Saadi read the letter, he saw what the man had done. He said nothing, and asked him to come for the answer the next day.
 The vizier opened the answer. Demons flee from those who read the Quran, Saadi had written, but beware of the man who would steal it. To an enemy give first advice, then prison, then a chance to repent, then an oath; and fifth, strike off his head, for such a wicked man longs for an evil fate. A pilgrim who hurts people is no pilgrim. That title belongs to his camel, which eats thorns and carries the load. And of a descendant of Ali who drinks and plays dice: “I fear that on the last day the Prophet will be so busy pleading for him that he has no time for us.”
@@ -687,12 +687,12 @@ en.blurb: The Mongol ruler Abaqa sees his mighty viziers bow to a stranger. He w
 en.verse: “The king who watches over his people, may his taxes be lawful for him, for they are a shepherd’s wage. But if he is no shepherd of the people, may they be snake’s poison to him, for whatever he eats is taken from them unjustly.”
 en.advice: A ruler is a shepherd, and the taxes are his wage. A true word may be said even to the mightiest, if it is said well.
 en.today: Ask yourself today whether you are a good shepherd for those who depend on you.
-en.alt: A crowned Mongol khan on his throne, a hand on his chest, listens to a white-bearded scholar who kneels on a carpet before him
+en.alt: A crowned Mongol khan on his throne, a hand on his chest, listens to two bearded scholars who kneel on a carpet before him
 fa.title: سعدی پیش خان مغول
 fa.blurb: آباقا، فرمانروای مغول، می‌بیند وزیران بزرگش به مردی غریب احترام می‌گذارند و می‌خواهد بداند کیست.
 fa.advice: پادشاه چوپان است و خراج مزد چوپانی اوست. حرف راست را به نیرومندترین کس هم می‌شود گفت، اگر خوب گفته شود.
 fa.today: امروز از خودت بپرس برای کسانی که به تو وابسته‌اند چوپان خوبی هستی یا نه.
-fa.alt: خان مغول تاج بر سر بر تخت نشسته، دست بر سینه گذاشته و به دانشمندی ریش‌سفید گوش می‌دهد که روبه‌رویش روی فرش زانو زده است
+fa.alt: خان مغول تاج بر سر بر تخت نشسته، دست بر سینه گذاشته و به دو دانشمند ریش‌دار گوش می‌دهد که روبه‌رویش روی فرش زانو زده‌اند
 On his way home from the pilgrimage Saadi came to Tabriz. He wished to see his old friends, the vizier Shams al-Din and his brother Ala al-Din. They greeted him with such respect that Sultan Abaqa, who was with them, was astonished. “This Shams al-Din has been with me for years,” he said, “and he knows that I am king of the face of the earth. Yet he has never shown me the honour that he showed this man!”
 “Who was that?” he asked, when the brothers were back on their horses. “Lord, he was my father,” said Shams al-Din. “But you told me that your father was dead!” “He is our father and our teacher. The name of Saadi of Shiraz, whose words are famous in the world, must have reached the king.” “Bring him to me,” said Abaqa.
 For days Saadi refused. In the end he went for his friends’ sake. When he was about to leave, the king said: “Give me some advice.” “Nothing can be taken from this world to the next but reward and punishment,” said Saadi. “Now the choice is yours.” “Say it in verse!” said the king.
