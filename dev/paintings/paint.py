@@ -1,7 +1,7 @@
 """Makes the pictures and icons of the app and saves them in web/img and web/icons.
 
     python3 paint.py                 all pictures (several minutes)
-    python3 paint.py boat candle     only these stories (also: hero, icon, maskable, mark)
+    python3 paint.py boat candle     only these stories (also: hero, icon, mark)
 
 pages.py makes the pictures from the recipes in pages/, hero.py the one of the first page; the icons come from pages/icon-painted.webp.
 
@@ -18,11 +18,11 @@ WEB = HERE.parents[1] / "web"
 OUT = HERE / "out"
 OUT.mkdir(exist_ok=True)
 
-ICONS = {"icon": (512, 192), "maskable": (512,), "mark": (96,)}  # the sizes they are saved in
+ICONS = {"icon": (512, 192), "mark": (96,)}  # the sizes they are saved in
 
 
 def icon(name):
-    """Saadi in thought. "maskable" is the same picture, for phones that cut the icon into a circle; "mark" is round, for the top of the page."""
+    """Saadi in thought. "mark" is round, for the top of the page."""
     from PIL import Image, ImageDraw
     head = Image.open(HERE / "pages" / "icon-painted.webp").convert("RGB")
     n = head.width
@@ -43,7 +43,7 @@ def save(name):
     if name in ICONS:
         picture = icon(name)
         for size in ICONS[name]:
-            picture.resize((size, size), Image.LANCZOS).save(WEB / "icons" / f"{name}-{size}.png", optimize=True)
+            picture.resize((size, size), Image.LANCZOS).quantize(256, Image.MEDIANCUT).save(WEB / "icons" / f"{name}-{size}.png", optimize=True)
         return
     picture = Image.open(OUT / f"{name}.png").convert("RGB")
     whole = (0, 0, *picture.size)

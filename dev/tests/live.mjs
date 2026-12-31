@@ -27,14 +27,13 @@ page.on("pageerror", (e) => errors.push(e.message));
 page.on("response", (r) => { if (r.status() >= 400) errors.push(`${r.status()} ${r.url()}`); });
 await page.goto(url);
 await page.waitForSelector("main h1");
-console.log("       ", (await page.locator("#foot > span").last().innerText()));
 const ready = () => page.evaluate(async () => (await navigator.serviceWorker.getRegistration())?.active?.state === "activated");
 const start = Date.now();
 while (!(await ready()) && Date.now() - start < 60000) await page.waitForTimeout(500);
 say(await ready(), `saved for offline use after ${Math.round((Date.now() - start) / 1000)} s`);
 
 await context.setOffline(true);
-for (const [hash, wanted] of [["#/", ".hero h1"], ["#/story/boat", ".tale p"], ["#/read/b8-7", ".couplet"], ["#/pictures", ".gallery img"], ["#/search/دل", "#results li"]]) {
+for (const [hash, wanted] of [["#/", ".hero h1"], ["#/story/boat", ".tale p"], ["#/read/b8-7", ".couplet"], ["#/read/d1-1", ".couplet"], ["#/pictures", ".gallery img"], ["#/search/دل", "#results li"]]) {
   await page.goto(url + hash);
   await page.reload().catch(() => {});
   const there = await page.waitForSelector(wanted, { timeout: 15000 }).then(() => true, () => false);

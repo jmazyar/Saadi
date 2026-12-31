@@ -274,6 +274,26 @@ test("Back returns to the same place", async () => {
   await page.waitForFunction((was) => Math.abs(scrollY - was) < 40, y);
 });
 
+test("Back returns to the place in a long text, and to a book with its chapter still unfolded", async () => {
+  await open("#/read/g3-27");
+  await page.evaluate(() => scrollTo(0, 4000));
+  await page.waitForTimeout(400);
+  const y = await page.evaluate(() => scrollY);
+  assert.ok(y > 2500, `the text is long enough: ${y}`);
+  await page.locator('[data-turn="next"]').evaluate((link) => link.click());
+  await page.waitForFunction(() => !location.hash.includes("g3-27") && scrollY < 100);
+  await page.goBack();
+  await page.waitForFunction((was) => location.hash.includes("g3-27") && Math.abs(scrollY - was) < 40, y);
+
+  await open("#/gulistan");
+  await page.locator(".chapter summary").nth(1).click();
+  await page.locator('.parts a[href="#/read/g1-20"]').click();
+  await page.waitForSelector("article h1");
+  await page.goBack();
+  await page.waitForSelector(".chapter");
+  assert.deepEqual(await page.locator(".chapter details").evaluateAll((all) => all.map((d) => d.open).slice(0, 3)), [false, true, false]);
+});
+
 test("the credits open on a click, one at a time, and the funding link is there", async () => {
   await open();
   assert.equal(await page.locator('#foot a[href="https://github.com/sponsors/jmazyar"]').count(), 1);
@@ -374,6 +394,7 @@ for (const lang of ["fa", "en"]) {
       await page.waitForSelector(hash === "#/nothing" ? "main p" : "main h1");
       const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert.ok(wide <= 0, `${hash}: ${wide}px too wide`);
+      await page.waitForFunction(() => [...document.images].every((i) => i.complete || i.getBoundingClientRect().top > innerHeight));
       const broken = await page.evaluate(() => [...document.images].filter((i) => i.complete && !i.naturalWidth).map((i) => i.src));
       assert.deepEqual(broken, []);
     }

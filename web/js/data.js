@@ -7,7 +7,7 @@
 // data/stories/xx.json  the stories in simple words in one language: { id: { title, blurb, advice, today, alt, text, verse } }
 // data/pictures.json    the old pages that the pictures are from: { id: { title, artist, date, place, licence, url } };
 //                         "hero" is the first page; { painted: true } is a picture painted with AI.
-// data/dictionary.json  the meaning of the words of the two books, in Persian (see dictionary.js)
+// data/dictionary.json  the meaning of the words of the books, in Persian (see dictionary.js)
 // data/moein.json       the complete Moein dictionary, for the search page
 //
 // Chapters are g0–g8 (Gulistan), b0–b10 (Bustan), d1–d14 (the poems), o1–o4 (tales from the other works) and o5–o7 (the prose in full); 0 is the preface. A section is "g1-7".
@@ -28,7 +28,7 @@ function json(path, options) {
   return files.get(path);
 }
 
-let index;
+let index, wanted;
 function connect(data) {
   data.sections = data.chapters.flatMap((c) => c.sections = c.sections.map(([id, fa, en, faStart, enStart]) => ({ id, fa, en, start: { fa: faStart, en: enStart }, chapter: c })));
   data.sectionAt = new Map(data.sections.map((s, i) => [s.id, i]));
@@ -40,15 +40,17 @@ function connect(data) {
 
 /** The index in one language: every chapter and section has a `title`; stories also what data/stories has. */
 export async function loadIndex(lang) {
+  wanted = lang;
   const [data, texts, pictures] = await Promise.all([json("data/index.json"), json(`data/stories/${lang}.json`), json("data/pictures.json")]);
   index ??= connect(data);
+  if (lang !== wanted) return index; // the other language was chosen meanwhile: its titles stay
   index.pictures = pictures;
   for (const item of [...index.chapters, ...index.sections]) item.title = item[lang];
   for (const s of index.stories) Object.assign(s, texts[s.id], { meaning: texts[s.id].verse, verse: s.lines ??= s.verse });
   return index;
 }
 
-/** The meaning of the words of the two books (see dictionary.js). */
+/** The meaning of the words of the books (see dictionary.js). */
 export const loadDictionary = () => json("data/dictionary.json");
 /** The complete dictionary: [[headword, vowels, kind, [meaning, …]], …]. */
 export const loadMoein = () => json("data/moein.json", { priority: "low" }); // 4 MB: after everything else

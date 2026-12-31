@@ -27,7 +27,6 @@ const FILES = [
   "icons/mark-96.png",
   "icons/icon-192.png",
   "icons/icon-512.png",
-  "icons/maskable-512.png",
   "img/hero.avif",
   "img/hero-small.avif",
   "img/band.svg",

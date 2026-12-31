@@ -60,4 +60,4 @@ python3 ../text/pictures.py  # web/data/pictures.json, the credits, and the list
 - `pages/ID-page.webp` is an old page from the site of a museum.
 - `pages/ID-painted.webp` is a new picture, painted with AI. Its recipe says `"painted": true`, and it gets the verse of the story, which `panel.py` writes.
 - `pages/borders/` has the six borders, also painted with AI. Round the old pages `pages.py` draws them narrower. Most old pages are shown whole inside them, with paper round them where they do not fill the border (`"whole": true`), so that nothing is cut; where several stories share one page, each shows its own part.
-- `hero.py` makes the wide picture of the first page. `pages/icon-painted.webp` is the icon, Saadi in thought; `python3 paint.py icon maskable mark` makes its sizes.
+- `hero.py` makes the wide picture of the first page. `pages/icon-painted.webp` is the icon, Saadi in thought; `python3 paint.py icon mark` makes its sizes.

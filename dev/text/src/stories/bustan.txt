@@ -150,10 +150,10 @@ The wise man grew angry. “Enough, Tukla!” he cried. “The path is nothing b
 place: b1-10
 theme: effort
 colour: #3a2a6a
-verse: 5 6 20
+verse: 5 6 7 20
 en.title: The sultan who wept for his kingdom
 en.blurb: The Sultan of Rum has only one castle and one town left, and he weeps before a learned man.
-en.verse: “This much is enough for you as long as you live. When you go, the world is another’s place. Whether your son is wise or a fool, do not grieve for him, for he will bear his own grief. Leave him who bites the back of his hand: his oven was so hot, and he baked no bread.”
+en.verse: “Brother,” he said, “grieve for yourself, for the better and longer part of your life is gone. This much is enough for you as long as you live. When you go, the world is another’s place. Whether your son is wise or a fool, do not grieve for him, for he will bear his own grief. Leave him who bites the back of his hand: his oven was so hot, and he baked no bread.”
 en.advice: Do not wear yourself out over what comes after you. Do good while you can, for only that goes on.
 en.today: Do one good thing today that you have been putting off for “later”.
 en.alt: A weeping sultan sits before a calm scholar in the upper room of a castle, with enemy tents on the plain below
@@ -305,7 +305,7 @@ colour: #3a3a3a
 verse: 9 12
 en.title: The bully in the well
 en.blurb: A man who hurt everybody falls into a well and calls for help all night.
-en.verse: “If you do evil, do not hope for good. A tamarisk never bears grapes. When you scatter seed, expect only the fruit of that seed.”
+en.verse: “If you do evil, do not hope for good. A tamarisk never bears grapes. An oleander never bears dates. When you scatter seed, expect only the fruit of that seed.”
 en.advice: We harvest what we sow. Whoever does evil should not hope for good.
 en.today: Put right one thing in which you were unfair to someone.
 en.alt: A strong man kneels under a plane tree and looks down a hole; deep in the rock below sits a man in chains
@@ -649,7 +649,7 @@ fa.today: اگر امروز کسی چیز کوچکی از تو خواست، بی
 fa.alt: پیری سپیدریش دو سکهٔ زر در دست مردی پرگو می‌گذارد و مریدی پشت سرش اخم کرده است
 A man with a clever tongue came to a holy man. “I am stuck fast in the mud,” he said. “I owe ten dirhams to a miserable fellow, and every penny of it weighs on my heart like a great stone.”
 “All night I am wretched because of him, and all day he follows me like my shadow. You would think that God has given him nothing since his birth but these ten dirhams. The sun is not yet over the mountain when the scoundrel knocks at my door. What generous man will help me against that heart of stone?”
-The kind old man listened and put two gold coins into his sleeve. The storyteller took the gold and went out with a face as bright as the gold itself.
+The kind old man listened and put two gold coins into the man’s sleeve. The storyteller took the gold and went out with a face as bright as the gold itself.
 “Master, do you not know who that is?” someone said. “If he died, nobody would need to weep for him. That beggar could put a saddle on a lion!”
 The holy man grew angry. “Be quiet!” he said. “You are not a man for speaking, so be an ear. If his story was true, I have saved him from shame. If he was a cheat, he did not fool me: I have saved myself from the tongue of such a man.”
 مردی زبان‌آور پیش پیری پاک‌دل آمد و گفت: «سخت در گل مانده‌ام. به آدم پستی ده درم بدهکارم و هر پشیزش مثل سنگی بزرگ بر دلم سنگینی می‌کند.»
@@ -881,7 +881,7 @@ fa.alt: جوانی در راهی سبز می‌رود و گوسفندی آزاد
 On the road Saadi met a young man, and behind him ran a sheep. “It is this rope and this strap,” said Saadi, “that bring the sheep after you.”
 At once the young man took off its collar and chain. He began to run to the left and to the right, and still the sheep ran after him, because it had eaten barley and green corn from his hand.
 When he had finished his happy game, he came back to Saadi. “It is not the rope that makes it follow me,” he said. “Kindness is the noose around its neck.”
-A raging elephant does not attack its keeper, says Saadi, because it remembers his goodness. And the leopard’s teeth are blunt towards the man whose cheese it has licked for two days.
+A raging elephant does not attack its keeper, says Saadi, because it remembers his goodness. And the cheetah’s teeth are blunt towards the man whose cheese it has licked for two days.
 سعدی در راه به جوانی رسید که گوسفندی پشت سرش می‌دوید. گفت: «این ریسمان و بند است که گوسفند را دنبال تو می‌آورد.»
 جوان زود قلاده و زنجیر را باز کرد و به چپ و راست دوید. گوسفند باز هم دنبالش می‌دوید، چون از دست او جو و سبزه خورده بود.
 جوان از بازی و شادی که برگشت، به سعدی گفت: «این ریسمان نیست که او را با من می‌آورد. نیکی کمندی است که بر گردن اوست.»
@@ -1038,7 +1038,7 @@ An old man from Hatim’s camp asked him for ten dirhams’ weight of sugar cand
 “What kind of sense is that?” his wife called from the tent. “The old man needed only ten dirhams’ weight!”
 The famous man of Tayy heard her and laughed. “Light of our camp,” he said, “he asked for what fitted his need. But where would the generosity of Hatim’s house be, if I gave no more than that?”
 Hatim’s good name has lived on in books, says Saadi. And he has only this one piece of advice to leave behind: do as much good as you can.
-پیرمردی از قبیلهٔ حاتم به اندازهٔ ده درم قند از او خواست، یعنی مشتی بیش نه. می‌گویند حاتم یک بار شکر برایش فرستاد.
+پیرمردی از قبیلهٔ حاتم به اندازهٔ ده درم قند از او خواست، یعنی مشتی بیش نه. می‌گویند حاتم یک بارِ کامل شکر برایش فرستاد.
 زنش از چادر گفت: «این چه کاری بود؟ پیرمرد همان ده درم را لازم داشت!»
 نامدار طی این را شنید و خندید: «ای دلارام قبیله، او به اندازهٔ نیاز خودش خواست. اما اگر من هم همان را می‌دادم، جوانمردی خاندان حاتم کجا می‌رفت؟»
 سعدی می‌گوید نام نیک حاتم در کتاب‌ها مانده است. و او هم تنها همین یک سفارش را دارد: هر چه می‌توانی نیکی کن.
@@ -1075,7 +1075,7 @@ place: b2-24
 theme: kindness
 colour: #1f5a3a
 verse: 20 21 22
-en.title: The proud man and the blind beggar’s friend
+en.title: The proud man and the hospitable blind man
 en.blurb: A proud man shuts out a beggar, but a blind man asks him in for supper.
 en.verse: “Feed the sparrow, the partridge and the dove, and one day a homa may fall into your net. If you shoot arrows of humble prayer to every side, you may hope that suddenly you will strike your game. Out of so many shells one pearl comes too, and of a hundred arrows one hits the mark.”
 en.advice: Be good to everyone who comes, for you never know which one brings the blessing. The proud man closes his door on his own luck.
@@ -1236,12 +1236,12 @@ en.blurb: A wife pities the wasps under her roof, and her husband lets the nest 
 en.verse: “How can anyone be kind to the wicked? Patience makes the wicked more wicked. Not everyone deserves riches: one needs wealth, and another needs his ears boxed. If you pet the cat, it carries off the pigeon. If you fatten the wolf, it tears Joseph to pieces.”
 en.advice: Kindness to those who harm others only makes them bolder. Stop the trouble while it is small.
 en.today: Deal today with one small trouble that will grow if you leave it.
-en.alt: A woman runs crying from her door with wasps around her head, and her husband points up at the nest in the ceiling
+en.alt: A woman runs crying from her door with wasps around her head, and her husband points up at the nest under the roof
 fa.title: زنبورهای سقف خانه
 fa.blurb: زنی دلش بر زنبورهای سقف می‌سوزد و شوهرش لانه را به حال خود می‌گذارد.
 fa.advice: نیکی به کسی که مردم را می‌آزارد گستاخ‌ترش می‌کند. جلوی بدی را تا کوچک است بگیر.
 fa.today: امروز به گرفتاری کوچکی برس که اگر رهایش کنی بزرگ می‌شود.
-fa.alt: زنی با فریاد از در خانه بیرون می‌دود و زنبورها گرد سرش می‌چرخند و شوهرش لانه را در سقف نشان می‌دهد
+fa.alt: زنی با فریاد از در خانه بیرون می‌دود و زنبورها گرد سرش می‌چرخند و شوهرش لانه را زیر سقف نشان می‌دهد
 Wasps had built a nest in the roof of a house, and the man of the house was worried. “What do you want of them?” said his wife. “Leave them alone. The poor things will be miserable if they lose their home.”
 So the foolish man went about his work. One day the wasps fell upon his wife with their stings.
 She ran crying from the door to the roof and down the street. “Wife, do not make such a sour face at people,” said her husband. “It was you who told me not to kill the poor wasps!”
@@ -1315,12 +1315,12 @@ en.blurb: A beggar calls at a door without knowing whose house it is, and then h
 en.verse: “I have never gone away from any street without a gift. Why should I leave the door of God with a pale face? Here I will stretch out my begging hand, for I know that I shall not go back empty-handed.”
 en.advice: Whoever seeks must be patient and bear much. Do not leave the door of the generous too soon.
 en.today: Try once more at something for which you were already turned away.
-en.alt: An old beggar sits with raised hands at the door of a great mosque and looks at its hanging lamps and prayer niche
+en.alt: An old beggar sits with raised hands at the door of a great mosque with hanging lamps, and a man bends over him with a small lamp
 fa.title: گدای درِ مسجد
 fa.blurb: گدایی دری را می‌زند و نمی‌داند خانهٔ کیست، و بعد دیگر از آنجا نمی‌رود.
 fa.advice: جوینده باید صبور و بردبار باشد. از درِ بخشنده زود برنگرد.
 fa.today: کاری را که یک بار در آن جواب رد شنیده‌ای، امروز یک بار دیگر امتحان کن.
-fa.alt: گدایی پیر با دست‌های برافراشته بر درِ مسجدی بزرگ نشسته و به قندیل‌ها و محراب نگاه می‌کند
+fa.alt: گدایی پیر با دست‌های برافراشته بر درِ مسجدی بزرگ با قندیل‌های آویخته نشسته و مردی با چراغی کوچک روی او خم شده است
 One morning an old man went out to beg. He saw the door of a mosque and called out. “This is not a house where people live,” someone told him. “Nobody will give you anything here. Do not stand there so boldly!”
 “Whose house is it then,” asked the old man, “that he has no pity on anyone?” “Be quiet, what wicked words are those!” said the other. “The master of this house is our Lord.”
 The beggar looked in and saw the lamps and the prayer niche, and a burning cry came from his heart. “It would be a pity to go any further,” he said. “I have never left any street without a gift. Why should I be ashamed at God’s door? I shall hold out my hand here.”
@@ -1367,15 +1367,15 @@ en.blurb: A son falls asleep before the night prayer, and his father has somethi
 en.verse: “My son, if you are anybody, do not expect that you will ever get anywhere without effort. Hope for gain and be afraid of loss, for those who do not care about loss go without a share.”
 en.advice: Nobody gets anywhere without effort. If you do not care what you lose, you will gain nothing either.
 en.today: Do the small duty that you usually put off until you are too sleepy.
-en.alt: By a lamp in a simple room a father bends over his son, who has fallen asleep beside his prayer mat
+en.alt: By a lamp in a courtyard a father bends over his son, who has fallen asleep beside his prayer mat
 fa.title: حرف پدری در نیشابور
-fa.blurb: پسری پیش از نماز شب خوابش می‌برد و پدرش حرفی با او دارد.
+fa.blurb: پسری پیش از نماز عشا خوابش می‌برد و پدرش حرفی با او دارد.
 fa.advice: بی‌کوشش کسی به جایی نمی‌رسد. اگر از زیان نترسی، از سود هم بهره‌ای نمی‌بری.
 fa.today: وظیفهٔ کوچکی را که همیشه تا وقت خواب‌آلودگی عقب می‌اندازی، امروز زودتر انجام بده.
-fa.alt: پدری در نور چراغ، در اتاقی ساده، روی پسرش خم شده که کنار سجاده خوابش برده است
+fa.alt: پدری در نور چراغ، در حیاط خانه، روی پسرش خم شده که کنار سجاده خوابش برده است
 Do you know what a man in Nishapur said, when his son had fallen asleep without saying the night prayer?
 “My son, do not expect to get anywhere without effort. One who does not take a step is of no use to anybody. It is as if he were not there at all. Wish for gain and be afraid of loss, for those who do not care get no share.”
-می‌دانی مردی در نیشابور چه گفت، وقتی پسرش نماز شب را نخوانده خوابید؟
+می‌دانی مردی در نیشابور چه گفت، وقتی پسرش نماز عشا را نخوانده خوابید؟
 گفت: «پسرم، چشم نداشته باش که بی‌کوشش به جایی برسی. کسی که قدم برنمی‌دارد، بودنش سودی ندارد و با نبودن یکی است. در آرزوی سود باش و از زیان بترس، چون بی‌خیالان بهره‌ای نمی‌برند.»
 
 ## slave-at-market
@@ -1544,7 +1544,7 @@ en.alt: An old dervish sits on his prayer rug on the dark water and floats besid
 fa.title: سجاده بر روی دریا
 fa.blurb: کشتیبان پیری بی‌پول را در ساحل جا می‌گذارد، اما پیر فقط می‌خندد.
 fa.advice: کسی را که در خدا غرق است خدا نگه می‌دارد، مثل کودکی در دست شناگر. اما تو که در خشکی می‌لغزی، پا بر دریا نگذار.
-fa.today: امروز کاری را که در آن کسی مورد اعتمادت هوایت را دارد، بی‌ترس انجام بده.
+fa.today: امروز کاری را که در آن کسی که به او اعتماد داری هوایت را دارد، بی‌ترس انجام بده.
 fa.alt: درویشی پیر روی سجاده‌اش بر آب تیره نشسته و کنار کشتی بادبانی می‌رود و مسافران با شگفتی نگاهش می‌کنند.
 By chance Saadi and an old man from Faryab came to a great water in the west. Saadi had one dirham, so the sailors took him on board. They left the dervish behind. The black crew drove the ship along like smoke, for the captain did not fear God.
 Saadi wept for his companion. But the old man laughed out loud at his tears. “Do not be sad for me, wise friend,” he said. “He who moves the ship will bring me too.”
@@ -1831,7 +1831,7 @@ en.advice: Kind words change a person whom prison and blows could not change. Be
 en.today: Say today in a friendly way something that you were going to say as a reproach.
 en.alt: Servants smash wine jars and a harp in a palace courtyard while a young prince bows before a calm old holy man
 fa.title: شاهزادهٔ گنجه
-fa.blurb: شاهزاده‌ای مست مسجد را به هم می‌ریزد و پارسایی برایش دعایی می‌کند که هیچ‌کس چشمش را نداشت.
+fa.blurb: شاهزاده‌ای مست مسجد را به هم می‌ریزد و پارسایی برایش دعایی می‌کند که هیچ‌کس انتظارش را نداشت.
 fa.advice: حرف نرم کسی را عوض می‌کند که زندان و تندی عوضش نکرده است. با زیردست و بالادست مهربان باش.
 fa.today: حرفی را که می‌خواستی با سرزنش بگویی، امروز با مهربانی بگو.
 fa.alt: خدمتکاران در حیاط کاخ خم‌های شراب و چنگی را می‌شکنند و شاهزادهٔ جوان پیش پارسایی پیر و آرام سر خم کرده است
@@ -2692,7 +2692,7 @@ Be content with little, he tells himself, and you will see that sultan and begga
 place: b6-3
 theme: contentment
 colour: #1f3a6a
-verse: 2 3
+verse: 3 4
 en.title: The son’s question about prayer
 en.blurb: A greedy man throws himself on the ground before the king, and his son asks something simple.
 en.verse: “Did you not say that we turn to Hijaz when we pray? Why did you pray in this direction today? Do not obey the greedy self, for every hour it has another place to bow to.”
@@ -2706,7 +2706,7 @@ fa.today: ببین کجا بیش از آن‌چه در دل داری خوش‌ر
 fa.alt: مردی زردپوش جلوی پادشاهی سرخ‌پوش به خاک افتاده و دامن او را می‌بوسد و خدمتکاران، سربازان و شترها منتظرند.
 Early one morning a very greedy man went to the king of Khwarazm. When he saw him, he bent double and stood up straight, and then he rubbed his face in the dust and rose again.
 “Dear father,” said his son, “I have a hard question for you. Did you not tell me that we face Hijaz when we pray? Then why did you pray in this direction today?”
-Do not obey your greedy self, says Saadi, for every hour it turns to a new place. Greed pours a man’s honour away. If you can drink your fill from the stream, why spill your good name for a little ice? Roll up the scroll of greed, and you need not sign yourself “your slave and servant” to anyone.
+Do not obey your greedy self, says Saadi, for every hour it turns to a new place. Greed pours a man’s honour away. If you can drink your fill from the stream, why spill your good name for a little snow? Roll up the scroll of greed, and you need not sign yourself “your slave and servant” to anyone.
 بامدادی زود، مردی پرطمع پیش خوارزمشاه رفت. او را که دید دوتا شد و راست ایستاد، بعد روی بر خاک مالید و برخاست.
 پسرش گفت: «پدر جان، مشکلی دارم که می‌پرسم. مگر نگفتی قبله به سوی حجاز است؟ پس چرا امروز رو به این سو نماز خواندی؟»
 سعدی می‌گوید از نفس فرمان نبر که هر ساعت قبلهٔ دیگری دارد. طمع آبروی آدم را می‌ریزد. وقتی می‌توانی از آب جوی سیراب شوی، چرا برای کمی برف آبرویت را بریزی؟ کسی که دفتر طمع را ببندد، لازم نیست برای هیچ‌کس بنویسد بنده و خدمتگزار توام.
@@ -3355,7 +3355,7 @@ When nothing helped, she brought him his old cradle. “You whose love is weak a
 place: b8-4
 theme: gratitude
 colour: #1c3a50
-verse: 9
+verse: 10
 en.title: The prince who turned his neck away
 en.blurb: A doctor from Greece heals a prince’s neck, and the prince soon forgets it.
 en.verse: “Do not do it! Do not turn your neck away from thanking the one who did you good, or you will raise your head for nothing on the last day.”
@@ -3947,7 +3947,7 @@ A pious man came past and said: “If he had carried his burning heart to the go
 So it is with God, says Saadi. Nobody will be ashamed on the Day of Judgment who has carried his burning heart to His door by night. If you still want peace, why be afraid? The Generous One does not shut the door on those who ask for pardon. He brought you from nothing into being. It would be strange if He did not take your hand when you fall.
 If you are His servant, raise your hands in need. If you are ashamed, weep. Nobody ever came to that door for pardon whose sin was not washed away by the flood of his remorse.
 مهتر دامغان کسی را چنان با چوگان زد که فریادش مثل طبل بلند شد. آن شب مرد از درد و بی‌قراری خوابش نبرد.
-پارسایی از کنارش گذشت و گفت: «اگر شبانه سوز دلش را پیش شحنه برده بود، گناه روزِ روشن آبرویش را نمی‌برد.»
+پارسایی از کنارش گذشت و گفت: «اگر شبانه سوز دلش را پیش شحنه برده بود، گناهش در روز آبرویش را نمی‌برد.»
 سعدی می‌گوید کار با خدا هم چنین است. کسی که شب‌ها سوز دل به درگاه او می‌برد، روز محشر شرمنده نمی‌شود. اگر هنوز سر آشتی داری، چه ترسی داری؟ خدای کریم در را به روی عذرخواهان نمی‌بندد. او تو را از نیستی به هستی آورد. شگفت است اگر بیفتی و دستت را نگیرد.
 اگر بنده‌ای، دست نیاز بلند کن. اگر شرمنده‌ای، اشک حسرت بریز. کسی برای عذرخواهی به این در نیامد مگر آن که سیل پشیمانی گناهش را شست.
 
@@ -4058,5 +4058,5 @@ Joseph suffered so much, and when he came to power he forgave his brothers and d
 مؤذن گریبانش را گرفت: «هی! سگ و مسجد؟ ای بی‌خبر از عقل و دین، چه کار شایسته‌ای کرده‌ای که بهشت می‌خواهی؟ با این روی زشت، ناز به تو نمی‌آید.»
 مست گریست و گفت: «مستم. دست از من بدار، ای خواجه! از لطف پروردگار تعجب می‌کنی که گنهکاری امیدوار باشد؟ به تو نمی‌گویم عذرم را بپذیر. درِ توبه باز است و خدا دستگیر. من از لطف آن کریم شرم دارم که گناهم را پیش بخشش او بزرگ بخوانم.»
 گفت: «کسی را که پیری از پا درآورده، اگر دستش را نگیری از جا بلند نمی‌شود. من همان پیر از پا افتاده‌ام. خدایا، به فضل خودت دستم را بگیر! نمی‌گویم بزرگی و جاهم بده. درماندگی و گناهم را ببخش. مردم از بیرون هیاهو می‌کنند و تو با بنده در پرده‌ای و پرده‌پوشی.»
-سعدی هم با او دعا می‌کند. اگر خدا به اندازهٔ کرمش ببخشد، گنهکاری نمی‌ماند. اگر به اندازهٔ گناه خشم بگیرد، بی‌ترازو به دوزخ بفرستد. گاهی دلش به او امید می‌دهد که خدا از موی سپید شرم دارد. و باز در شگفت می‌ماند، چون او خودش از خودش شرم ندارد.
+سعدی هم با او دعا می‌کند. اگر خدا به اندازهٔ کرمش ببخشد، گنهکاری نمی‌ماند. اگر به اندازهٔ گناه خشم بگیرد، می‌تواند ما را بی‌ترازو به دوزخ بفرستد. گاهی دلش به او امید می‌دهد که خدا از موی سپید شرم دارد. و باز در شگفت می‌ماند، چون او خودش از خودش شرم ندارد.
 یوسف آن همه رنج و زندان دید و وقتی به قدرت رسید، برادرانش را بخشید و کالای ناچیزشان را پس نفرستاد. سعدی هم همین چشم را دارد: «جز امید چیزی نیاورده‌ام. خدایا، از بخشایشت ناامیدم نکن.»

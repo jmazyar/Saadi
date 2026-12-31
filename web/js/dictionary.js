@@ -1,4 +1,4 @@
-// dictionary.js — the meaning of the words of the two books, in Persian.
+// dictionary.js — the meaning of the words of the books, in Persian.
 //
 // data/dictionary.json, for the words of the books: { words: [[headword, vowels, kind, [meaning, …], 1 if written for this app], …],
 //                         forms: { word as in the text: [number in words, counted from 1; 0 for a name], … } }

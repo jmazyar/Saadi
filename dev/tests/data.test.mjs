@@ -108,3 +108,15 @@ test("the complete Moein dictionary is there", () => {
   const found = lookUpComplete(moein, "درویش", lookUp(dictionary, "درویش"));
   assert.ok(found.words.length);
 });
+
+test("the stories of the app are the newest ones (after a change: python3 dev/text/export.py)", () => {
+  const told = { en: json("data/stories/en.json"), fa: json("data/stories/fa.json") };
+  for (const file of ["gulistan", "bustan", "other"]) for (const block of readFileSync(new URL(`../text/src/stories/${file}.txt`, import.meta.url), "utf8").split(/^## /m).slice(1)) {
+    const [id, ...lines] = block.trim().split("\n");
+    for (const line of lines) {
+      const [, lang, field, words] = line.match(/^(en|fa)\.(\w+): (.*)$/) ?? [];
+      if (lang) assert.equal(told[lang][id][field], words.trim(), `${id}, ${lang}.${field}`);
+      else if (line.trim() && !/^\w+: /.test(line)) assert.ok([...told.en[id].text, ...told.fa[id].text].includes(line.trim()), `${id}: ${line.slice(0, 60)}`);
+    }
+  }
+});

@@ -377,12 +377,12 @@ en.blurb: A dismissed vizier has found peace among the dervishes, and now the ki
 en.verse: “Those who sat down in the corner of safety have shut the teeth of dogs and the mouths of people. They tore up the paper and broke the pen, and escaped from the hands and tongues of faultfinders.”
 en.advice: The favour of the powerful is a fire. Even one who has served it for a hundred years is burnt if he falls into it for a moment. Peace of mind is worth more than high office.
 en.today: Say no to one thing that would bring you honour but cost you your peace.
-en.alt: A lion eats on a green hillside while a caracal with black ears sits at a careful distance; behind them a man in a dervish cloak speaks to a king
+en.alt: A king in rich robes offers a tray to a man in a dervish cloak, who turns it away; on the hill behind them a lion rests and a caracal sits at a careful distance
 fa.title: سیاه‌گوشی که به شیر نزدیک نمی‌شد
 fa.blurb: وزیری برکنارشده میان درویشان آرامش یافته است و حالا شاه او را بازمی‌خواند.
 fa.advice: نزدیکی به قدرتمندان آتش است. کسی هم که صد سال خدمتش کرده باشد، اگر یک دم در آن بیفتد می‌سوزد. آسودگی دل از مقام بلند باارزش‌تر است.
 fa.today: به یک کار که آبرو می‌آورد ولی آرامشت را می‌برد نه بگو.
-fa.alt: شیری بر تپه‌ای سبز شکارش را می‌خورد و سیاه‌گوشی با فاصله نشسته است؛ پشت سرشان مردی با خرقهٔ درویشی با پادشاهی سخن می‌گوید
+fa.alt: پادشاهی با جامهٔ فاخر سینی‌ای به مردی با خرقهٔ درویشی پیش می‌آورد و او نمی‌پذیرد؛ بر تپهٔ پشت سرشان شیری آرمیده و سیاه‌گوشی با فاصله نشسته است
 A vizier lost his post and joined a circle of dervishes. The blessing of their company worked on him, and his mind came to rest. Then the king was pleased with him again and offered him his old work. He would not take it. “To the wise,” he said, “it is better to be dismissed than to be busy.”
 “But we need a man wise enough to run the kingdom,” said the king. “The sign of a man who is wise enough,” he answered, “is that he does not give himself to such work.” The huma is honoured above all birds, says Saadi, because it eats bones and hurts no living thing.
 Someone asked the caracal: “Why did you choose to live near the lion?” “I eat what is left of his prey,” it said, “and in the shelter of his strength I am safe from my enemies.” “You enjoy his protection and you are thankful for his gifts. Why do you not go closer, so that he counts you among his special friends?” “Because I am still not safe from his claws.”
@@ -533,12 +533,12 @@ en.blurb: A soldier hits a poor man on the head with a stone, and the poor man p
 en.verse: “Whoever wrestles with an arm of steel only hurts his own poor wrist. Wait until fate ties his hands. Then take out his brains, to the joy of your friends.”
 en.advice: Saadi says: if you have no sharp claws, do not fight with wild beasts. Wait until fortune has bound the hands of the wicked.
 en.today: In a quarrel that you cannot win now, keep quiet and wait for a better time.
-en.alt: A dervish stands at the edge of a dry well holding up a stone, and a soldier in chains looks up at him from below
+en.alt: A dervish kneels at the edge of a dry well with a stone in his hand, and a soldier in chains looks up at him from below
 fa.title: سنگی که سال‌ها منتظر ماند
 fa.blurb: سپاهی مردم‌آزاری سنگی بر سر درویشی می‌زند و درویش آن سنگ را برمی‌دارد و نگه می‌دارد.
 fa.advice: سعدی می‌گوید اگر ناخنِ تیز نداری با درندگان نجنگ. صبر کن تا روزگار دست ستمکار را ببندد.
 fa.today: در دعوایی که اکنون از پسش برنمی‌آیی، خاموش بمان و منتظر وقت بهتری باش.
-fa.alt: درویشی با سنگی در دست بر لبهٔ چاهی خشک ایستاده و سربازی در زنجیر از پایین به او نگاه می‌کند
+fa.alt: درویشی با سنگی در دست بر لبهٔ چاهی خشک زانو زده و سربازی در زنجیر از پایین به او نگاه می‌کند
 A soldier who liked to torment people threw a stone at a good man’s head. The poor dervish had no way to take revenge. He kept the stone and waited.
 At last the king grew angry with that soldier and had him put into a well. The dervish came and brought the stone down on his head. “Who are you,” cried the soldier, “and why did you hit me with this stone?”
 “I am the man you know,” said the dervish, “and this is the same stone that you threw at my head on such and such a day.” “Where have you been all this time?” “I was afraid of your high position. Now that I saw you in the pit, I used my chance.”
@@ -796,12 +796,12 @@ en.blurb: A stranger with long braids tells the king three splendid lies, and th
 en.verse: “If a stranger brings you yoghurt, it is two measures of water and one spoon of buttermilk. If you want the truth, hear it from me: a man who has seen the world tells many lies.”
 en.advice: Do not believe everything that travellers and strangers tell about themselves. Those who have seen much of the world tell many lies.
 en.today: Tell one story about yourself today without adding anything to it.
-en.alt: A man with long braids and a paper in his hand stands before a laughing king while courtiers point at him
+en.alt: A man with long braids and a paper in his hand stands before a laughing king, while a courtier holds up an open book
 fa.title: حاجیِ دروغین و شعر دزدی
 fa.blurb: غریبه‌ای گیس‌بافته سه دروغ بزرگ به پادشاه می‌گوید و بعد یک حرف راست.
 fa.advice: هر چه غریبه‌ها و مسافران از خودشان می‌گویند باور نکن. جهاندیده بسیار دروغ می‌گوید.
 fa.today: امروز چیزی از خودت تعریف کن بی آن که ذره‌ای به آن بیفزایی.
-fa.alt: مردی با گیسوان بافته و کاغذی در دست پیش پادشاهی خندان ایستاده و درباریان به او اشاره می‌کنند
+fa.alt: مردی با گیسوان بافته و کاغذی در دست پیش پادشاهی خندان ایستاده و یکی از درباریان کتابی باز را نشان می‌دهد
 A swindler braided his hair and said that he was a descendant of Ali. He came into a city with the caravan from the Hejaz and claimed that he was returning from the pilgrimage. He also brought the king a long poem and said that he had written it himself.
 The king gave him many gifts and honoured him. But one of the courtiers had come back that year from a sea journey. “I saw this man in Basra on the Feast of Sacrifice,” he said. So he was no pilgrim, for on that day the pilgrims are at Mecca. “His father was a Christian in Malatya,” said another. “How can he be a descendant of Ali?” And they found his poem in the book of the poet Anvari.
 The king ordered them to beat him and drive him out for telling so many lies. “Lord of the whole earth,” said the man, “let me say one more thing. If it is not true, I deserve any punishment you like.” “What is it?” asked the king. And the man told him about the stranger’s yoghurt, which is mostly water.
@@ -1028,7 +1028,7 @@ en.blurb: A dervish lays his head on the threshold of the Kaaba and says what he
 en.verse: “At the door of the Kaaba I saw a beggar who spoke and wept sweetly: I do not say, accept my obedience. Draw the pen of pardon through my sins.”
 en.advice: Do not count your good deeds before God like a merchant who wants his price. Come with hope and ask for pardon.
 en.today: Ask someone’s pardon today without adding a word about your own merits.
-en.alt: Pilgrims in white stand with raised hands before the golden door of the Ka'ba, and one of them holds on to its threshold.
+en.alt: Pilgrims in white stand with raised hands before the golden door of the Ka’ba, and one of them holds on to its threshold.
 fa.title: گدای درِ کعبه
 fa.blurb: درویشی سر بر آستان کعبه می‌گذارد و می‌گوید با خود چه آورده است.
 fa.advice: کارهای نیکت را پیش خدا مثل بازرگانی که بهای کالایش را می‌خواهد نشمار. با امید بیا و بخشش بخواه.
@@ -1061,7 +1061,7 @@ Abd al-Qadir of Gilan was a famous man of God. People once saw him in the sanctu
 “O Lord, forgive me,” he was saying. “But if I do deserve punishment, then raise me up blind on the day of resurrection, so that I need not be ashamed before the faces of the good.”
 Every morning when the dawn wind blows, says Saadi, he speaks with his face on the ground to the one whom he never forgets, and asks whether he is remembered too.
 عبدالقادر گیلانی مرد خدا و نام‌آور بود. روزی او را در حرم کعبه دیدند که روی بر سنگریزه‌ها گذاشته بود.
-می‌گفت: «خداوندا، مرا ببخش. و اگر سزاوار کیفرم، روز قیامت نابینا برانگیزم تا در روی نیکان شرمسار نشوم.»
+می‌گفت: «خداوندا، مرا ببخش. و اگر سزاوار کیفرم، مرا روز قیامت نابینا برانگیز تا در روی نیکان شرمسار نشوم.»
 سعدی می‌گوید هر سحر که باد می‌آید، روی بر خاک با کسی سخن می‌گوید که هرگز فراموشش نمی‌کند، و می‌پرسد آیا او هم از بنده‌اش یاد می‌کند.
 
 ## thief
@@ -1106,7 +1106,7 @@ fa.advice: خرقه کسی را پارسا نمی‌کند. و یک همراه �
 fa.today: پیش از آن که به ظاهر آراستهٔ کسی اعتماد کنی، به یکی از کارهایش نگاه کن.
 fa.alt: شب است و مردی در خرقهٔ وصله‌دار با آفتابه‌ای در دست از کنار همراهان خفته‌اش به سوی برج دژ می‌رود
 Some travellers had joined together on the road and shared both trouble and comfort. Saadi wanted to go with them, but they refused. “It is not like good men to turn away from the poor,” he said. “I am strong and quick enough to be a help to you and not a burden.”
-“Do not take it to heart,” said one of them. “Not long ago a thief came to us in the dress of a dervish. Who knows what is in the house? Only the writer knows what is in the letter. Because dervishes are harmless people, nobody was suspicious, and we took him as a friend.
+“Do not take it to heart,” said one of them. “Not long ago a thief came to us in the dress of a dervish. Who knows who is in the house? Only the writer knows what is in the letter. Because dervishes are harmless people, nobody was suspicious, and we took him as a friend.
 “One day we walked until night and lay down to sleep under a fortress. The thief picked up a companion’s water jug, as if he were going to wash for prayer. But he was going to steal. He climbed a tower and took a box of jewels. By daybreak he was far away, and his innocent friends were still asleep. In the morning they were all dragged into the fortress, beaten and put in prison. Since that day we have given up company. Safety is in being alone.”
 Saadi thanked God. “I could not travel with you,” he said, “but I have not gone without the blessing of dervishes. This story will serve people like me all our lives.” For one rough fellow in a gathering hurts the hearts of many wise men. Fill a whole pool with rose water, and if a dog falls in, it becomes foul.
 چند مسافر با هم همراه شده بودند و در رنج و راحت شریک بودند. سعدی خواست با آنان برود، اما نپذیرفتند. گفت: «از بزرگواری دور است که از بینوایان رو بگردانید. من آن‌قدر زور و چابکی دارم که یار شما باشم، نه بار شما.»
@@ -1514,7 +1514,7 @@ fa.blurb: عابدی هر شب کوهی از غذا می‌خورد و تا سح
 fa.advice: نماز بسیار پرخوری را جبران نمی‌کند. آن که کمتر می‌خورد روشن‌تر می‌بیند.
 fa.today: امروز کمی پیش از سیر شدن دست از غذا بکش.
 fa.alt: عابدی فربه در نور چراغ پیش ظرف‌های خالی با قرآنی گشوده نشسته و مردی لاغر کنار در نیم نانی در دست دارد
-They tell of a hermit who ate ten man of food in one night, and then recited the whole Quran in his prayers before dawn.
+They tell of a hermit who ate ten man of food every night, and then recited the whole Quran in his prayers before dawn.
 A man of insight heard about it. “If he had eaten half a loaf and gone to sleep,” he said, “he would have been a much better man.”
 از عابدی می‌گویند که شبی ده من غذا می‌خورد و تا سحر در نماز قرآن را ختم می‌کرد.
 صاحبدلی شنید و گفت: «اگر نیم نانی می‌خورد و می‌خوابید، بسیار بهتر از این بود.»
@@ -1696,12 +1696,12 @@ en.blurb: An important man has a rumbling belly in the middle of good company.
 en.verse: “The belly is a prison for wind, wise man, and no sensible person keeps wind in chains. When a sour-faced, disagreeable companion wants to leave, do not hold out a hand to stop him.”
 en.advice: Nobody is too grand to have a body. What you cannot help is no sin, so say it simply and laugh about it.
 en.today: When something embarrassing happens to you or someone else today, make it small with a smile.
-en.alt: A dignified man in a large turban holds his belly and lifts a hand in apology while his friends on the carpet hide their smiles behind their sleeves
+en.alt: A dignified man in a large turban holds his belly and lifts a hand in apology, while his friends sit around him on the carpet
 fa.title: شکم مرد بزرگ
 fa.blurb: مرد محترمی در جمع دوستان دل‌پیچه می‌گیرد.
 fa.advice: هیچ‌کس آن‌قدر بزرگ نیست که تن نداشته باشد. آنچه به اختیار آدم نیست گناه نیست، پس ساده بگو و بخند.
 fa.today: اگر امروز برای خودت یا دیگری پیشامدی خجالت‌آور رخ داد، با لبخندی کوچکش کن.
-fa.alt: مردی موقر با دستار بزرگ دست بر شکم گذاشته و با دست دیگر عذر می‌خواهد و دوستانش خنده را پشت آستین پنهان می‌کنند
+fa.alt: مردی موقر با دستار بزرگ دست بر شکم گذاشته و با دست دیگر عذر می‌خواهد و دوستانش بر فرش گرد او نشسته‌اند
 A contrary wind began to turn in the belly of a great man. He had no strength to hold it, and it escaped him against his will.
 “Friends,” he said, “I had no choice in what I did. No sin was written down against me, and it has brought me relief. Be generous and excuse me too.”
 When wind twists in your belly, let it go, says Saadi. Wind in the belly is a load on the heart.
@@ -1846,12 +1846,12 @@ en.blurb: A tired dervish comes among witty men, and they ask him to entertain t
 en.verse: “I am hungry, and before me is a cloth spread with bread. I am like a bachelor at the door of the women’s bath. Let there be no kofta on my cloth. To a hungry man plain bread is kofta.”
 en.advice: Feed a hungry guest before you ask him to be amusing. To someone who is truly hungry, plain bread is a feast.
 en.today: Offer something to eat or drink to whoever comes through your door, before you ask them anything.
-en.alt: A dusty dervish sits among elegant men with cups and books and points to a cloth with bread, while a cook stirs a pot behind
+en.alt: A dusty dervish stands before elegant men with cups and books and points to a cloth with bread, while a cook stirs a pot behind
 fa.title: یک بیت از مرد گرسنه
 fa.blurb: درویشی خسته به جمع مردانی بذله‌گو می‌رسد و از او هم می‌خواهند چیزی بگوید.
 fa.advice: پیش از آن که از مهمان گرسنه سخن شیرین بخواهی، سیرش کن. برای گرسنهٔ واقعی نان خالی هم مهمانی است.
 fa.today: امروز به هر که از در درآمد، پیش از هر پرسشی چیزی برای خوردن یا نوشیدن تعارف کن.
-fa.alt: درویشی خاک‌آلود میان مردانی آراسته با جام و کتاب نشسته و سفرهٔ نان را نشان می‌دهد و آشپزی پشت سر دیگ را هم می‌زند
+fa.alt: درویشی خاک‌آلود پیش مردانی آراسته با جام و کتاب ایستاده و سفرهٔ نان را نشان می‌دهد و آشپزی پشت سر دیگ را هم می‌زند
 A dervish came to a house whose owner was a generous man. Learned and eloquent people were sitting with him, and each of them told something witty. The dervish had crossed the desert. He was worn out and had eaten nothing.
 “You must say something too,” one of them joked. “I have no learning and no fine manners like the others,” said the dervish, “and I have read nothing. Be content with a single verse from me.” “Say it!” they all cried.
 So he recited that he was hungry before a cloth full of bread, like a bachelor at the door of the women’s bath. Then his friends understood how weak he was, and they put the food before him.
@@ -2040,12 +2040,12 @@ en.blurb: A doctor who can heal the blind comes to town, but one father does not
 en.verse: “The husband of an ugly woman is better blind.”
 en.advice: Costly cloth does not make an unlovely bride lovely. And some people, says Saadi, live more quietly when they do not see everything.
 en.today: Leave one small flaw in someone at home unmentioned, and see how little it matters.
-en.alt: A scholar in a white turban raises his hand to refuse a travelling doctor, while his blind son-in-law sits behind him with a stick
+en.alt: A scholar in a white turban raises his hand to refuse a travelling doctor, while his blind son-in-law sits in front of him with a stick
 fa.title: داماد نابینای فقیه
 fa.blurb: پزشکی به شهر می‌آید که نابینایان را بینا می‌کند، اما پدری سراغ او نمی‌رود.
 fa.advice: پارچهٔ گران‌بها عروس نازیبا را زیبا نمی‌کند. سعدی می‌گوید گاهی ندیدنِ همه چیز زندگی را آرام‌تر نگه می‌دارد.
 fa.today: امروز یک عیب کوچکِ یکی از اهل خانه را به رویش نیاور و ببین چه کم‌اهمیت بود.
-fa.alt: فقیهی با دستار سفید با دست به پزشکی مسافر پاسخ رد می‌دهد و داماد نابینایش عصا به دست پشت سر او نشسته است
+fa.alt: فقیهی با دستار سفید با دست به پزشکی مسافر پاسخ رد می‌دهد و داماد نابینایش عصا به دست جلوی او نشسته است
 A scholar of the law had a daughter who was very ugly. She was a grown woman now, and although she had a rich dowry, nobody wanted to marry her. Brocade and silk look ugly too, says Saadi, when the bride who wears them has no beauty.
 In the end there was no other way, and they married her to a blind man.
 Just then a doctor came from Serendib who could give blind people back their sight. “Why do you not have your son-in-law cured?” people asked the scholar.
@@ -2181,7 +2181,7 @@ colour: #5a2a1c
 verse: 0 2
 en.title: The dervish who sewed his own patches
 en.blurb: A poor man hears of a generous helper in the town, but he goes on sewing.
-en.verse: “Let us be content with dry bread and a patched cloak, for the load of our own hardship is better than the load of people’s favours. In truth it is as bad as the torment of hell to walk into paradise on a neighbour’s feet.”
+en.verse: “Let us be content with dry bread and a patched cloak, for the load of our own hardship is better than the load of people’s favours. In truth it is as bad as the torment of hell to walk into paradise with a neighbour’s help.”
 en.advice: Your own hardship is easier to carry than a debt of thanks to others. It is better, says Saadi, to go without than to beg.
 en.today: Mend something that is torn or broken yourself, instead of asking for a new one.
 en.alt: A thin dervish sits by a bare wall and sews a patch on his cloak, while a well-dressed man points towards the town
@@ -2355,12 +2355,12 @@ en.blurb: A scholar with many mouths to feed asks a great admirer for help.
 en.verse: “My bread increased and my honour shrank. To have nothing is better than the shame of asking.”
 en.advice: Asking may bring you a little more and still cost you a friend’s respect. If you must go to someone, go with a cheerful face.
 en.today: When you need something from someone today, go to them with a smile and not with a complaint.
-en.alt: A scholar sits before a great man who hands him a small purse and turns his face away
+en.alt: A scholar in a worn robe stands bowed before a great man, who hands him a small purse and turns his face away
 fa.title: نانِ بیشتر، آبروی کمتر
 fa.blurb: دانشمندی پرخرج از بزرگی که دوستدار اوست کمک می‌خواهد.
 fa.advice: خواستن شاید اندکی بر مالت بیفزاید و احترامت را پیش دوست کم کند. اگر ناچاری پیش کسی بروی، با روی خوش برو.
 fa.today: اگر امروز از کسی چیزی می‌خواهی، با لبخند پیشش برو نه با گله.
-fa.alt: دانشمندی پیش بزرگی نشسته که کیسه‌ای کوچک به او می‌دهد و رویش را برمی‌گرداند
+fa.alt: دانشمندی با جامهٔ کهنه سر خم کرده پیش بزرگی ایستاده که کیسه‌ای کوچک به او می‌دهد و رویش را برمی‌گرداند
 A scholar had many mouths to feed and only a small income. He told this to a great man who thought very highly of him. The great man frowned. That a learned person should come and ask seemed ugly to him.
 Do not go to a dear friend with a face made sour by bad luck, says Saadi, or you will make his life bitter too. If you go to ask for something, go fresh and smiling. A cheerful face does not find its way barred.
 The great man raised the scholar’s allowance a little, and lowered his affection a great deal.
@@ -2526,12 +2526,12 @@ en.blurb: A lost traveller has money in his belt, and writes his last thought in
 en.verse: “A man may have all the finest gold, but without food he cannot take one step. In the desert, to a poor man burnt by the sun, a boiled turnip is better than pure silver.”
 en.advice: Money cannot be eaten. What you really need has a worth that no gold can replace.
 en.today: Put some food and water in your bag before you next set out, enough for yourself and one other.
-en.alt: Travellers stand before words written in the sand, with a few silver coins lying beside them
+en.alt: In the desert travellers mourn beside a dead man, with a few silver coins and strokes in the sand before him
 fa.title: نقره در بیابان
 fa.blurb: مسافری گم‌شده سکه بر کمر دارد و آخرین اندیشه‌اش را بر خاک می‌نویسد.
 fa.advice: پول را نمی‌شود خورد. چیزی که به آن نیاز واقعی داری ارزشی دارد که هیچ زری جایش را نمی‌گیرد.
 fa.today: پیش از آن که راه بیفتی، به اندازهٔ خودت و یک نفر دیگر خوراک و آب در کیفت بگذار.
-fa.alt: چند مسافر پیش نوشته‌ای بر ریگ ایستاده‌اند و چند سکهٔ نقره کنار آن افتاده است
+fa.alt: در بیابان چند مسافر کنار مردی مرده سوگوارند و پیش او چند سکهٔ نقره و خط‌هایی بر ریگ است
 Another traveller had lost his way on a wide plain. His food and his strength were at an end, but he had a few dirhams in his belt. He wandered about for a long time and found no road, and so he died miserably.
 Some people came that way. They saw the coins laid out in front of his face, and beside them some words written in the dust. All the gold in the world, he had written, does not help a man who has nothing to eat.
 مسافری دیگر در دشتی پهناور گم شده بود. توشه و توانش به پایان رسیده بود، اما چند درم بر کمر داشت. بسیار گشت و راه به جایی نبرد و سرانجام به سختی جان داد.
@@ -3217,7 +3217,7 @@ verse: 1
 en.title: Better missed than tiresome
 en.blurb: “Where have you been?” a man asks a friend he has not seen for ages, and gets a clever answer.
 en.verse: “A beloved who is seen only once in a long while: is that not better, after all, than one who is seen until one has had enough?”
-en.advice: It is better to be longed for than to be tiresome. Longing keeps love fresh, but jealousy can kill it.
+en.advice: It is better to be longed for than to be tiresome. Longing keeps love fresh, but jealousy can kill the lover.
 en.today: End one visit or phone call today a little early, while both of you would still like to go on.
 en.alt: Two friends meet in a flowering garden, and one takes hold of the other’s robe
 fa.title: مشتاقی بهتر از ملولی
@@ -3388,7 +3388,7 @@ en.blurb: On a burning summer day young Saadi hides in the shadow of a wall, and
 en.verse: “Happy is the fortunate one whose eye falls on such a face every morning. He who is drunk with wine wakes at midnight; he who is drunk with the cupbearer wakes on the morning of Judgement Day.”
 en.advice: A kindness that comes when we need it most stays with us for a lifetime. Often it is the hand that gives which we remember, more than the gift.
 en.today: Bring someone a cool or a warm drink today before they ask for one.
-en.alt: A woman in red stands in a doorway and holds out a cool drink to the poet Sa'di, who comes in from the hot street.
+en.alt: A woman in red stands in a doorway and holds out a cool drink to the poet Sa’di, who comes in from the hot street.
 fa.title: کاسه‌ای آب برف
 fa.blurb: در روزی سوزان از تابستان، سعدی جوان به سایهٔ دیواری پناه می‌برد و دری باز می‌شود.
 fa.advice: مهربانی به‌هنگام همهٔ عمر در یاد می‌ماند. بیشتر وقت‌ها دستی که می‌بخشد از خود بخشش ماندگارتر است.
@@ -3453,7 +3453,7 @@ So the two lovers lived and died. Listen to one who knows, says Saadi, for he kn
 جوانی بود پاکباز و پاک‌رفتار که دل به پاکیزه‌رویی سپرده بود. سعدی خوانده است که آن دو در دریای بزرگ با هم در گردابی افتادند.
 ملاحی آمد تا دست جوان را بگیرد و نگذارد بمیرد. جوان از میان موج و هراس فریاد زد: «مرا رها کن و دست یارم را بگیر!»
 همین را می‌گفت که جهان بر او تیره شد. شنیدند که در دم جان دادن می‌گفت: «داستان عشق را از کسی نشنو که در سختی یارش را فراموش می‌کند.»
-آن دو یار چنین زیستند و مردند. سعدی می‌گوید از کارافتاده‌ای بشنو تا بدانی، که من راه و رسم عشق را چنان می‌دانم که در بغداد زبان عربی را. اگر مجنون زنده می‌شد، داستان عشق را از روی همین دفتر می‌نوشت.
+آن دو یار چنین زیستند و مردند. سعدی می‌گوید از کارآزموده‌ای بشنو تا بدانی، که من راه و رسم عشق را چنان می‌دانم که در بغداد زبان عربی را. اگر مجنون زنده می‌شد، داستان عشق را از روی همین دفتر می‌نوشت.
 
 ## hundred-and-fifty
 place: g6-1
@@ -3495,7 +3495,7 @@ en.today: Do something today in memory of a parent or grandparent, such as visit
 en.alt: A bent old man and a young man stand under a huge old plane tree
 fa.title: درختی که پسر بخشید
 fa.blurb: پیری توانگر از دعاهایش زیر درختی مقدس می‌گوید و پسرش زیر لب چیزی به دوستانش می‌گوید.
-fa.advice: از فرزندت بیش از آن که خودت به پدر و مادرت داده‌ای چشم نداشته باش. فرزندان از رفتار ما یاد می‌گیرند.
+fa.advice: از فرزندت بیش از آنچه خودت به پدر و مادرت داده‌ای چشم نداشته باش. فرزندان از رفتار ما یاد می‌گیرند.
 fa.today: امروز به یاد پدر، مادر یا یکی از پدربزرگ‌ها و مادربزرگ‌ها کاری بکن؛ به مزارش برو یا خاطره‌ای از او بگو.
 fa.alt: پیرمردی خمیده و جوانی زیر چناری بسیار بزرگ ایستاده‌اند
 In Diyarbakir Saadi was the guest of an old man who had great wealth and a handsome son.
@@ -3711,7 +3711,7 @@ en.blurb: A cruel schoolmaster is driven out, and a kind one takes his place. Th
 en.verse: “A king sent his son to school and laid a silver tablet in his lap. On the tablet was written in gold: ‘The harshness of the teacher is better than the love of the father.’”
 en.advice: In Saadi’s view a teacher who frightens nobody teaches nobody. Too much gentleness lets children throw away their time.
 en.today: Keep to one rule today that you have been too soft about, with yourself or with others.
-en.alt: A teacher in blue sits with a long stick while a helper holds up a boy's feet for a beating and another boy reads his tablet.
+en.alt: A teacher in blue sits with a long stick while a helper holds up a boy’s feet for a beating and another boy reads his tablet.
 fa.title: معلم مهربان و معلم سخت‌گیر
 fa.blurb: معلمی ستمگر را بیرون می‌کنند و مردی مهربان جایش را می‌گیرد. سپس سعدی دوباره از آنجا می‌گذرد.
 fa.advice: به نظر سعدی، معلمی که هیچ‌کس از او حساب نبرد به کسی چیزی یاد نمی‌دهد. نرمی بیش از اندازه وقت کودکان را هدر می‌دهد.

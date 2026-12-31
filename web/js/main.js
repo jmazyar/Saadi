@@ -28,7 +28,7 @@ if (location.search) { // ?lang=en comes from the plain pages of the stories (de
 }
 let turn = 0; // counts page changes, so a slow page never replaces a newer one
 let shown; // the page on the screen
-let daily; // the story whose advice is on the first page
+let daily, dailyOn; // the story whose advice is on the first page, and the day it was chosen
 let installPrompt;
 const closeMeaning = explainWordsIn(main, $("#meaning"), () => state.lang);
 
@@ -43,12 +43,15 @@ function route() {
   return { page, id: text, more, at: 1 };
 }
 
+/** Where the reader is on a page: how far down, and which chapters of a book are unfolded. */
+const place = () => ({ y: scrollY, open: [...main.querySelectorAll(".chapter details")].map((d) => d.open) });
+
 /** Shows the page of the current address. With keepPlace, the page stays scrolled where it is (language or view changed). */
 async function show({ keepPlace = false } = {}) {
   const mine = ++turn;
   closeMeaning();
   const { page, id, more, at: listPage } = route();
-  const back = keepPlace ? { y: scrollY } : history.state?.place; // reached again with Back or Forward, or loaded again
+  const back = keepPlace ? place() : history.state?.place; // reached again with Back or Forward, or loaded again
   const { lang } = state;
   let view = state.view || (lang === "fa" ? "fa" : "both"); // until the reader chooses: Persian alone, or both next to each other
   if (page === "read" && more && !keepPlace && view === (more[0] === "e" ? "fa" : "en")) view = "both"; // the place is in the other language
@@ -62,7 +65,7 @@ async function show({ keepPlace = false } = {}) {
   try {
     const index = await loadIndex(lang);
     if (mine !== turn) return;
-    if (page === "" || page === "install") { daily = daily ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = () => offerInstall(id); } }
+    if (page === "" || page === "install") { const day = new Date().toDateString(); daily = daily && dailyOn === day ? index.stories.find((s) => s.id === daily.id) : views.storyOfDay(index.stories); dailyOn = day; html = views.home({ index, lang, today: daily }); if (page) { tab = ""; after = () => offerInstall(id); } }
     else if (page === "stories" && (!id || views.BOOKS.includes(id) || index.themes.includes(id) || index.stories.some((s) => s.section.chapter.id === id))) { html = views.stories({ index, lang, only: id, at: listPage }); title = t.stories; }
     else if (page === "advice" && (!id || index.themes.includes(id))) { html = views.advice({ index, lang, only: id }); title = t.adviceTitle; }
     else if (page === "pictures" && (!id || views.KINDS.includes(id))) { html = views.pictures({ index, lang, kind: id, at: listPage }); title = t.gallery; }
@@ -107,13 +110,13 @@ async function show({ keepPlace = false } = {}) {
   const target = page === "read" && more && !keepPlace ? document.getElementById(`p${more}`) : null;
   target?.classList.add("target");
   for (const now of main.querySelectorAll(":is(.filter, .numbers) [aria-current]")) now.scrollIntoView({ block: "nearest", inline: "center" }); // on a phone these rows are wider than the screen
-  if (back) scrollTo(0, back.y);
+  if (back) { main.querySelectorAll(".chapter details").forEach((d, i) => { d.open = Boolean(back.open?.[i]); }); scrollTo(0, back.y); }
   else if (target) target.scrollIntoView({ block: "center" });
   else scrollTo(0, 0);
 }
 
 // The place is kept with the page in the browser's history, for coming back to it.
-const rememberPlace = () => { try { history.replaceState({ place: { y: scrollY } }, ""); } catch { /* too often: the one before stays */ } };
+const rememberPlace = () => { try { history.replaceState({ place: place() }, ""); } catch { /* too often: the one before stays */ } };
 let scrolled;
 addEventListener("scroll", () => { clearTimeout(scrolled); const mine = turn; scrolled = setTimeout(() => { if (mine === turn) rememberPlace(); }, 200); }, { passive: true });
 
@@ -210,6 +213,7 @@ async function install() {
 function installWindow(lang = state.lang) {
   const dialog = $("#install-help");
   dialog.lang = lang;
+  dialog.setAttribute("aria-label", WORDS[lang].helpTitle);
   dialog.dir = lang === "fa" ? "rtl" : "ltr";
   dialog.innerHTML = views.installHelp(lang, Boolean(installPrompt));
   if (!dialog.open) dialog.showModal();

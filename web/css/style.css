@@ -98,7 +98,6 @@ article h1 { font-size: clamp(30px, 3.4vw, 42px); } article section h2 { font-si
 .blurb { margin: 6px 0 12px; font-size: 19px; }
 .where { margin: 0; color: var(--red); } :lang(fa) article .where { margin-bottom: 10px; }
 .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px 40px; padding: 18px 0; border-bottom: 1px solid #cdb27a; }
-.row { content-visibility: auto; contain-intrinsic-size: auto 1200px; } /* rows far away are not drawn: a long story opens at once */
 .target { background: #f8dfa0; box-shadow: 0 0 0 6px #f8dfa0; }
 .persian { font-family: var(--nastaliq); font-size: 19px; line-height: 2.2; }
 .couplet { margin: 0 0 4px; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0 18px; }

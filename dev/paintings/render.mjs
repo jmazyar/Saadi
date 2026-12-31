@@ -21,7 +21,7 @@ async function work() {
       return k < 1;
     });
     if (smaller) console.log(`${name}: a long verse, written smaller`);
-    await page.screenshot({ path: new URL(`${name}.png`, out).pathname, omitBackground: name.endsWith("-panel") });  // the verse panel is laid on an old page
+    await page.screenshot({ path: new URL(`${name}.png`, out).pathname, omitBackground: name.endsWith("-panel") });  // the verse panel is laid on a new picture
     await page.close();
   }
 }

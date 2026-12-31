@@ -1,4 +1,4 @@
-// search.js — finds words in both books, in Persian or English.
+// search.js — finds words in the books, in Persian or English.
 
 /** Text in the form it is compared in: no accents or vowel marks, one form of each Persian letter, no half-spaces. */
 export function plain(text) {
@@ -23,25 +23,29 @@ const OLD_NAMES = {
   vizier: "vezier", viziers: "veziers", saadi: "sadi", fereydun: "faridun", ferdowsi: "firdausi", king: "padshah", judge: "qazi",
 };
 
+/** The words of some texts, each after a space, as a test looks through them. */
+const spaced = (texts) => texts.map((text) => ` ${plain(text)}`).join("");
+
 /** A test for one query: whether every word of it begins a word of a text (or its older spelling does, or its parts at a half-space, written apart). */
 export function matcher(query) {
   const wanted = query.split(/\s+/).flatMap((typed) => plain(typed).split(" ").filter(Boolean)
     .map((w) => [w, OLD_NAMES[w], typed.includes("\u200c") && plain(typed.replaceAll("\u200c", " "))].filter(Boolean).map((form) => ` ${form}`)));
-  return (...texts) => {
-    if (!wanted.length) return false;
-    const padded = texts.map((text) => ` ${plain(text)}`).join("");
-    return wanted.every((forms) => forms.some((form) => padded.includes(form)));
-  };
+  const test = (words) => wanted.length > 0 && wanted.every((forms) => forms.some((form) => words.includes(form)));
+  return Object.assign((...texts) => test(spaced(texts)), { test });
 }
+
+const ready = new WeakMap(); // the blocks of a text in the form they are searched in: made once, as this takes most of the time
+const searchable = (blocks) => ready.get(blocks) ?? ready.set(blocks, blocks.map((block) => spaced([block].flat()))).get(blocks);
 
 /** Places in one chapter that hold every word: { section, block, lang, text }. `block`: which paragraph or couplet of the section, as in addresses. */
 export function searchChapter(chapter, query) {
-  const test = matcher(query);
+  const { test } = matcher(query);
   const persian = /[\u0600-\u06ff]/.test(query); // each language is only looked for in its own text
   const found = [];
   for (const section of chapter.sections) {
-    (persian ? section.persian : section.english).forEach((block, i) => {
-      if (test(...[block].flat())) found.push({ section, block: persian ? `${i}` : `e${i}`, lang: persian ? "fa" : "en", text: block });
+    const blocks = persian ? section.persian : section.english;
+    searchable(blocks).forEach((words, i) => {
+      if (test(words)) found.push({ section, block: persian ? `${i}` : `e${i}`, lang: persian ? "fa" : "en", text: blocks[i] });
     });
   }
   return found;

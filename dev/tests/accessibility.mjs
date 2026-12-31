@@ -6,7 +6,7 @@ import { createRequire } from "node:module";
 import { startServer } from "../serve.mjs";
 
 const axe = await readFile(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
-const pages = ["#/", "#/stories", "#/advice", "#/story/boat", "#/story/boat/original", "#/gulistan", "#/read/g1-10", "#/pictures", "#/search", "#/search/درویش"];
+const pages = ["#/", "#/stories", "#/advice", "#/story/boat", "#/story/boat/original", "#/gulistan", "#/read/g1-10", "#/divan", "#/read/d1-1", "#/pictures", "#/pictures/boat", "#/other", "#/install", "#/search", "#/search/درویش"];
 const server = await startServer(0);
 const url = `http://127.0.0.1:${server.address().port}/`;
 const browser = await chromium.launch();

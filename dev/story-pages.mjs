@@ -140,8 +140,7 @@ ${mine.map((c) => `<h2>${esc(c.fa)}</h2>\n<ul>${c.sections.map(([id, fa, , start
   parts.push(`${book}.html`);
 }
 
-const today = new Date().toISOString().slice(0, 10);
-const entry = (at, more = "") => `<url><loc>${at}</loc><lastmod>${today}</lastmod>${more}</url>`;
+const entry = (at, more = "") => `<url><loc>${at}</loc>${more}</url>`;
 const both = (file) => Object.keys(LANGS).map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${address(l, file)}"/>`).join("");
 const urls = [entry(SITE), ...Object.keys(LANGS).flatMap((lang) => files.map((file) => entry(address(lang, file), both(file)))), ...parts.map((file) => entry(`${SITE}${folder}${file}`))];
 writeFileSync(join(root, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
